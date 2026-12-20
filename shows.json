@@ -1,6 +1,6 @@
 {
 "sample": false,
-"updated": "2026-12-20T12:59+00:00",
+"updated": "2026-12-20T22:16+00:00",
 "coverage": {
 "none": [],
 "partial": {
@@ -635,7 +635,14 @@
 "Arundel Emporium": "Not updated automatically yet, so these listings may be out of date.",
 "Clwb  Crown": "Not updated automatically yet, so these listings may be out of date.",
 "Disgraceland": "Not updated automatically yet, so these listings may be out of date.",
-"STACK Lincoln": "Not updated automatically yet, so these listings may be out of date."
+"STACK Lincoln": "Not updated automatically yet, so these listings may be out of date.",
+"Handyman Supermarket": "Not updated automatically yet, so these listings may be out of date.",
+"Union Chapel": "Not updated automatically yet, so these listings may be out of date.",
+"The Victoria": "Not updated automatically yet, so these listings may be out of date.",
+"Madam Lola's Cabaret And Vaudeville": "Not updated automatically yet, so these listings may be out of date.",
+"Foxtails Chorley": "Not updated automatically yet, so these listings may be out of date.",
+"St Georges Hall": "Not updated automatically yet, so these listings may be out of date.",
+"Oslo Hackney London": "Not updated automatically yet, so these listings may be out of date."
 }
 },
 "shows": [
@@ -1187,15 +1194,6 @@
 "url": "https://www.mandsbankarena.com/whats-on/cinderella/"
 },
 {
-"title": "Crafty Christmas: Fabulous Festive Shadow Lanterns",
-"theatre": "Brighton Dome",
-"genre": "",
-"start": "2026-12-12",
-"end": "2026-12-20",
-"url": "https://brightondome.org/whats-on/LMz-crafty-christmas-fabulous-festive-shadow-lanterns/",
-"added": "2026-12-05"
-},
-{
 "title": "Pinocchio",
 "theatre": "Exeter Corn Exchange",
 "genre": "",
@@ -1327,39 +1325,12 @@
 "added": "2026-12-04"
 },
 {
-"title": "A Christmas Cracker",
-"theatre": "Cheltenham Town Hall",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://cheltenhamtownhall.org.uk/event/a-christmas-cracker/",
-"added": "2026-12-10"
-},
-{
-"title": "ABBA-Merry Christmas",
-"theatre": "The Anvil",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.anvilarts.org.uk/events/abba-merry-christmas",
-"added": "2026-12-02"
-},
-{
 "title": "ALADDIN",
 "theatre": "Shrewsbury Theatre Severn",
 "genre": "Pantomime",
 "start": "2026-12-20",
 "end": "2027-01-03",
 "url": "https://www.theatresevern.co.uk/whats-on/aladdin//",
-"gsrc": "guess"
-},
-{
-"title": "Aladdin",
-"theatre": "The Hawth",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2026-12-31",
-"url": "https://www.parkwoodtheatres.co.uk/the-hawth/whats-on/aladdin",
 "gsrc": "guess"
 },
 {
@@ -1380,15 +1351,6 @@
 "url": "https://exeternorthcott.co.uk/events/an-evening-with-eric-and-ern-at-christmas/",
 "gsrc": "guess",
 "added": "2026-11-26"
-},
-{
-"title": "Anton Du Beke",
-"theatre": "Royal Concert Hall",
-"genre": "Dance",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.trch.co.uk/whats-on/anton-du-beke-8dqs",
-"tm": "https://www.ticketmaster.co.uk/anton-du-beke-anton-at-christmas-nottingham-20-12-2026/event/1F00651A1AB6AD9E"
 },
 {
 "title": "Art Sundays",
@@ -1418,40 +1380,12 @@
 "gsrc": "tm"
 },
 {
-"title": "Baydos Residents Presents Derby State of Mind: A Night of Live Rap and Dancehall Jna Man (AKA Jerkz) + B Casa + Reggiimental + Bandi + D’vybrant + Jace",
-"theatre": "Dubrek Studios",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://dubrek.co.uk/event/baydos-residents-presents-derby-state-of-mind-a-night-of-live-rap-and-dancehall-jna-man-aka-jerkz-b-casa-reggiimental-bandi-dvybrant-jace/",
-"added": "2026-12-02"
-},
-{
 "title": "Beauty And The Beast",
 "theatre": "De Montfort Hall",
 "genre": "Pantomime",
 "start": "2026-12-20",
 "end": "2027-01-03",
 "url": "https://www.demontforthall.co.uk/event/beauty-and-the-beast"
-},
-{
-"title": "Beauty And The Beast",
-"theatre": "New Theatre Cardiff",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2027-01-03",
-"url": "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/pantomime/beauty-and-the-beast-tickets",
-"added": "2026-11-15"
-},
-{
-"title": "Beauty and the Beast",
-"theatre": "The Anvil",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.anvilarts.org.uk/events/beauty-the-beast",
-"gsrc": "guess",
-"added": "2026-11-21"
 },
 {
 "title": "Beetlejuice",
@@ -1483,16 +1417,6 @@
 "gsrc": "tm"
 },
 {
-"title": "Carl Frampton: Live in Conversation",
-"theatre": "Belfast Waterfront Hall",
-"genre": "Talk",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.waterfront.co.uk/what-s-on/carl-frampton/",
-"gsrc": "guess",
-"added": "2026-12-19"
-},
-{
 "title": "Christmas Carol Goes Wrong",
 "theatre": "Wyndham's Theatre",
 "genre": "Comedy",
@@ -1501,15 +1425,6 @@
 "url": "https://www.delfontmackintosh.co.uk/whats-on/christmas-carol-goes-wrong",
 "gsrc": "tm",
 "tm": "https://www.ticketmaster.co.uk/christmas-carol-goes-wrong-london-20-12-2026/event/Zor9uZKbZL4ZefkGjZk"
-},
-{
-"title": "Christmas Craft and Chat: Fabulous Festive Shadow Lantern",
-"theatre": "Brighton Dome",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://brightondome.org/whats-on/LnP-christmas-craft-and-chat-fabulous-festive-shadow-lantern/",
-"added": "2026-12-13"
 },
 {
 "title": "Christmas Film Screening: ELF",
@@ -1521,15 +1436,6 @@
 "tm": "https://www.universe.com/events/christmas-film-screening-elf-tickets-JHM0LS?ref=ticketmaster"
 },
 {
-"title": "Christmas with Sir Karl Jenkins",
-"theatre": "Symphony Hall",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.thsh.co.uk/events/christmas-with-sir-karl-jenkins",
-"added": "2026-12-13"
-},
-{
 "title": "Christmas with Sol & The Gang",
 "theatre": "The O2 Arena",
 "genre": "",
@@ -1537,62 +1443,6 @@
 "end": "2026-12-20",
 "url": "https://www.theo2.co.uk/events/detail/sol-the-gang-christmas",
 "added": "2026-12-19"
-},
-{
-"title": "Cinderella",
-"theatre": "London Palladium",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2027-01-10",
-"url": "https://lwtheatres.co.uk/whats-on/cinderella/"
-},
-{
-"title": "Cinderella",
-"theatre": "Aberdeen Music Hall",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2026-12-23",
-"url": "https://www.aberdeenperformingarts.com/whats-on/cinderella-3/#book",
-"gsrc": "guess",
-"added": "2026-11-26"
-},
-{
-"title": "Cinderella",
-"theatre": "The Orchard Theatre",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.orchardtheatre.co.uk/orchard-theatre-dartford/en-GB/event/pantomime/cinderella-tickets"
-},
-{
-"title": "Cinderella",
-"theatre": "Devonshire Park Theatre",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.eastbournetheatres.co.uk/eastbourne-theatres-eastbourne/en-GB/event/pantomime/cinderella-tickets",
-"gsrc": "guess",
-"added": "2026-11-22"
-},
-{
-"title": "Cinderella",
-"theatre": "Eden Court Theatre",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://eden-court.co.uk/event/cinderella",
-"gsrc": "guess",
-"added": "2026-11-12"
-},
-{
-"title": "Cinderella",
-"theatre": "Theatre Royal Plymouth",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2027-01-03",
-"url": "https://theatreroyal.com/whats-on/cinderella-2026/",
-"gsrc": "guess",
-"added": "2026-11-06"
 },
 {
 "title": "Cirque Alice",
@@ -1635,17 +1485,6 @@
 "gsrc": "tm"
 },
 {
-"title": "Disney On Ice",
-"theatre": "AO Arena",
-"genre": "Event",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.ao-arena.com/events/detail/disney-on-ice-2026",
-"gsrc": "tm",
-"added": "2026-11-01",
-"tm": "https://www.ticketmaster.co.uk/disney-on-ice-presents-discover-the-manchester-20-12-2026/event/1F0064CB0A84382F"
-},
-{
 "title": "Disney's The Lion King",
 "theatre": "Lyceum Theatre",
 "genre": "Musical",
@@ -1666,34 +1505,14 @@
 "added": "2026-11-19"
 },
 {
-"title": "Echo & the Bunnymen",
+"title": "Echo and the Bunnymen",
 "theatre": "Barrowland Ballroom",
 "genre": "Music",
 "start": "2026-12-20",
 "end": "2026-12-22",
-"url": "https://www.ticketmaster.co.uk/echo-the-bunnymen-glasgow-20-12-2026/event/3600649E8DB51B46",
-"tm": "https://www.ticketmaster.co.uk/echo-the-bunnymen-glasgow-20-12-2026/event/3600649E8DB51B46",
+"url": "https://www.ticketmaster.co.uk/echo-and-the-bunnymen-glasgow-20-12-2026/event/3600649E8DB51B46",
+"tm": "https://www.ticketmaster.co.uk/echo-and-the-bunnymen-glasgow-20-12-2026/event/3600649E8DB51B46",
 "gsrc": "tm"
-},
-{
-"title": "Elephant Sessions plus special guests",
-"theatre": "Aberdeen Music Hall",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.aberdeenperformingarts.com/whats-on/elephant-sessions-plus-special-guests-2026/",
-"gsrc": "tm",
-"added": "2026-12-12",
-"tm": "https://www.ticketmaster.co.uk/elephant-sessions-aberdeen-20-12-2026/event/3600648F939D3587"
-},
-{
-"title": "Families Together at Christmas 2026",
-"theatre": "Symphony Hall",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.thsh.co.uk/events/families-together-at-christmas-2026",
-"added": "2026-12-10"
 },
 {
 "title": "Fascinating Aida: Bawdacious!",
@@ -1706,14 +1525,6 @@
 "gsrc": "tm"
 },
 {
-"title": "Flying High… Beauty & the Beast",
-"theatre": "Bonington Theatre",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-22",
-"url": "https://www.boningtontheatre.co.uk/whatson-event/flying-high-beauty-the-beast/"
-},
-{
 "title": "GirlyPop Live's Xmas Era",
 "theatre": "Edinburgh Corn Exchange",
 "genre": "Music",
@@ -1722,26 +1533,6 @@
 "url": "https://www.ticketmaster.co.uk/girlypop-lives-xmas-era-edinburgh-20-12-2026/event/3E006513EF7446AD",
 "tm": "https://www.ticketmaster.co.uk/girlypop-lives-xmas-era-edinburgh-20-12-2026/event/3E006513EF7446AD",
 "gsrc": "tm"
-},
-{
-"title": "Goldilocks and the Three Bears",
-"theatre": "Aberdeen Music Hall",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2027-01-03",
-"url": "https://www.aberdeenperformingarts.com/whats-on/goldilocks/#book",
-"gsrc": "guess",
-"added": "2026-11-21"
-},
-{
-"title": "Hallé Orchestra - Carol Concert",
-"theatre": "Bridgewater Hall",
-"genre": "Classical",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.bridgewater-hall.co.uk/whats-on/halle-201226-3pm/",
-"gsrc": "guess",
-"added": "2026-12-12"
 },
 {
 "title": "Hamilton",
@@ -1755,25 +1546,6 @@
 "tm": "https://theatre.ticketmaster.co.uk/book/1H1YN-hamilton/#perf=1H1YN-23B&date=2026-12-21&time=7.30PM"
 },
 {
-"title": "Hansel And Gretel - The Christmas Escape",
-"theatre": "Churchill Theatre",
-"genre": "Family",
-"start": "2026-12-20",
-"end": "2026-12-22",
-"url": "https://trafalgartickets.com/churchill-theatre-bromley/en-GB/event/family/hansel-and-gretel-the-christmas-escape-tickets",
-"added": "2026-11-22"
-},
-{
-"title": "Home Alone 2 Lost in New York Live in Concert - More Info",
-"theatre": "The Glasshouse, Gateshead",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://theglasshouseicm.org/whats-on/home-alone-2-in-concert/",
-"gsrc": "guess",
-"added": "2026-12-15"
-},
-{
 "title": "Hootenanny 2026",
 "theatre": "Empire Music Hall",
 "genre": "Music",
@@ -1784,40 +1556,12 @@
 "gsrc": "tm"
 },
 {
-"title": "Hothouse Flowers",
-"theatre": "Aberdeen Music Hall",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.aberdeenperformingarts.com/whats-on/hothouse-flowers-2026/",
-"added": "2026-12-10"
-},
-{
 "title": "Into The Woods",
 "theatre": "Noël Coward Theatre",
 "genre": "",
 "start": "2026-12-20",
 "end": "2027-01-09",
 "url": "https://www.delfontmackintosh.co.uk/whats-on/into-the-woods"
-},
-{
-"title": "It's A Wonderful Life....Mostly",
-"theatre": "Oran Mor",
-"genre": "Play",
-"start": "2026-12-20",
-"end": "2027-01-03",
-"url": "https://www.universe.com/events/its-a-wonderful-life-mostly-tickets-CYW185?ref=ticketmaster",
-"tm": "https://www.universe.com/events/its-a-wonderful-life-mostly-tickets-CYW185?ref=ticketmaster",
-"gsrc": "tm"
-},
-{
-"title": "It's a Wonderful Life",
-"theatre": "Leeds Grand Theatre",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-24",
-"url": "https://leedsheritagetheatres.com/whats-on/its-a-wonderful-life-2026/",
-"added": "2026-12-04"
 },
 {
 "title": "Jack & The Beanstalk",
@@ -1858,15 +1602,6 @@
 "tm": "https://www.ticketmaster.co.uk/jamie-t-brighton-20-12-2026/event/3E006515AA171FE9"
 },
 {
-"title": "Jez Lowe and the Bad Pennies Defrosted! - More Info",
-"theatre": "The Glasshouse, Gateshead",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://theglasshouseicm.org/whats-on/jez-lowe-and-the-bad-pennies-defrosted/",
-"added": "2026-12-16"
-},
-{
 "title": "Jools Holland and His Rhythm and Blues Orchestra",
 "theatre": "Utilita Arena Cardiff",
 "genre": "Music",
@@ -1896,14 +1631,6 @@
 "end": "2027-10-02",
 "url": "https://www.delfontmackintosh.co.uk/whats-on/les-miserables",
 "gsrc": "guess"
-},
-{
-"title": "Little Lyric",
-"theatre": "Lyric Hammersmith Theatre",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://lyric.co.uk/seasons/little-lyric/"
 },
 {
 "title": "Live At Christmas",
@@ -1936,17 +1663,6 @@
 "tm": "https://theatre.ticketmaster.co.uk/book/1H4KU-mamma-mia-sept-25/#perf=1H4KU-20J&date=2026-12-21&time=3.00PM"
 },
 {
-"title": "Man In The Mirror - A Tribute to Michael Jackson",
-"theatre": "O2 City Hall Newcastle",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-21",
-"url": "https://www.academymusicgroup.com/o2cityhallnewcastle/events/man-in-the-mirror-a-tribute-to-michael-jackson-tickets-ae1501401",
-"gsrc": "tm",
-"added": "2026-11-07",
-"tm": "https://www.ticketmaster.co.uk/man-in-the-mirror-a-tribute-newcastle-upon-tyne-20-12-2026/event/3E00654CB3703D95"
-},
-{
 "title": "Matthew Bourne's New Adventures - Cinderella",
 "theatre": "Sadler's Wells Theatre",
 "genre": "Dance",
@@ -1957,36 +1673,6 @@
 "added": "2026-11-29"
 },
 {
-"title": "Merry Christmas Aubrey Flint",
-"theatre": "Leeds Grand Theatre",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-25",
-"url": "https://leedsheritagetheatres.com/whats-on/merry-christmas-aubrey-flint-2026/",
-"added": "2026-12-16"
-},
-{
-"title": "My Neighbour Totoro",
-"theatre": "Gillian Lynne Theatre",
-"genre": "Play",
-"start": "2026-12-20",
-"end": "2027-01-03",
-"url": "https://lwtheatres.co.uk/whats-on/my-neighbour-totoro/",
-"gsrc": "tm",
-"added": "2026-11-16",
-"tm": "https://theatre.ticketmaster.co.uk/book/1G7HA-my-neighbour-totoro/#perf=1G7HA-20P&date=2026-12-20&time=2.00PM"
-},
-{
-"title": "Northern Ballet's Cinderella",
-"theatre": "Leeds Grand Theatre",
-"genre": "Dance",
-"start": "2026-12-20",
-"end": "2027-01-02",
-"url": "https://leedsheritagetheatres.com/whats-on/nb-cinderella-2026/",
-"gsrc": "guess",
-"added": "2026-12-06"
-},
-{
 "title": "Oliver!",
 "theatre": "Gielgud Theatre",
 "genre": "Musical",
@@ -1995,14 +1681,6 @@
 "url": "https://www.atgtickets.com/shows/oliver/gielgud-theatre/",
 "gsrc": "tm",
 "tm": "https://theatre.ticketmaster.co.uk/book/1H4KN-oliver/#perf=1H4KN-22I&date=2026-12-21&time=2.30PM"
-},
-{
-"title": "One Tiny Penguin",
-"theatre": "Birmingham Hippodrome",
-"genre": "Family & Pantomime, Musicals",
-"start": "2026-12-20",
-"end": "2027-01-03",
-"url": "https://www.birminghamhippodrome.com/calendar/one-tiny-penguin/"
 },
 {
 "title": "Operation Mincemeat: A New Musical",
@@ -2025,25 +1703,6 @@
 "gsrc": "tm"
 },
 {
-"title": "Peter Pan",
-"theatre": "Wycombe Swan",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.wycombeswan.co.uk/wycombe-swan-theatre/en-GB/event/pantomime/peter-pan-tickets",
-"gsrc": "guess"
-},
-{
-"title": "Peter Pan",
-"theatre": "Mayflower Theatre",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2026-12-31",
-"url": "https://www.mayflower.org.uk/whats-on/peter-pan-2026/",
-"gsrc": "guess",
-"added": "2026-11-14"
-},
-{
 "title": "Phantom of the Opera",
 "theatre": "His Majesty's Theatre",
 "genre": "Musical",
@@ -2052,25 +1711,6 @@
 "url": "https://www.delfontmackintosh.co.uk/whats-on/phantom-of-the-opera",
 "gsrc": "tm",
 "tm": "https://theatre.ticketmaster.co.uk/book/1FU7R-the-phantom-of-the-opera/#perf=1FU7R-380&date=2027-01-04&time=7.30PM"
-},
-{
-"title": "Pinocchio",
-"theatre": "Theatr Clwyd",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.theatrclwyd.com/event/pinocchio",
-"added": "2026-11-05"
-},
-{
-"title": "Pinocchio: Adult Panto",
-"theatre": "Lancaster Grand Theatre",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://lancastergrand.co.uk/shows/pinocchio-adult-panto/2026-12-20/4/",
-"gsrc": "guess",
-"added": "2026-11-29"
 },
 {
 "title": "RED (A Red Christmas)",
@@ -2092,15 +1732,6 @@
 "gsrc": "guess"
 },
 {
-"title": "RSNO Season 26-27: Christmas Concert featuring The Snowman",
-"theatre": "Usher Hall",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.usherhall.co.uk/events/rsno-season-26-27-christmas-concert-featuring-the-snowman",
-"added": "2026-12-08"
-},
-{
 "title": "Rakkas Entertainment & Diva Events Present: Ahmet Kaya ile Kardeş Türküler",
 "theatre": "O2 Forum Kentish Town",
 "genre": "",
@@ -2108,61 +1739,6 @@
 "end": "2026-12-20",
 "url": "https://www.academymusicgroup.com/o2forumkentishtown/events/ahmet-kaya-ile-kardeş-türküler-tickets-ae1688705",
 "added": "2026-12-12"
-},
-{
-"title": "Rapunzel: The Rock 'n' Roll Panto",
-"theatre": "Leeds Grand Theatre",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2027-01-10",
-"url": "https://leedsheritagetheatres.com/whats-on/the-rock-n-roll-panto-2026-27/",
-"gsrc": "guess",
-"added": "2026-11-12"
-},
-{
-"title": "Raymond Briggs' Father Christmas",
-"theatre": "Theatre Royal Plymouth",
-"genre": "Christmas",
-"start": "2026-12-20",
-"end": "2026-12-27",
-"url": "https://theatreroyal.com/whats-on/father-christmas-2026/"
-},
-{
-"title": "Robin Hood",
-"theatre": "Mayflower Theatre",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2027-01-03",
-"url": "https://www.mayflower.org.uk/whats-on/robin-hood-2026/",
-"gsrc": "guess",
-"added": "2026-11-14"
-},
-{
-"title": "Robin Hood: Family Panto",
-"theatre": "Lancaster Grand Theatre",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2026-12-24",
-"url": "https://lancastergrand.co.uk/shows/robin-hood-family-panto/2026-12-24/7/",
-"gsrc": "guess",
-"added": "2026-11-08"
-},
-{
-"title": "Sadler's Wells East",
-"theatre": "Sadler's Wells Theatre",
-"genre": "",
-"start": "2026-12-20",
-"end": "2027-03-11",
-"url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/#book"
-},
-{
-"title": "Santa's Best Ever Christmas!",
-"theatre": "Aylesbury Waterside Theatre",
-"genre": "Family",
-"start": "2026-12-20",
-"end": "2026-12-24",
-"url": "https://www.atgtickets.com/shows/santas-best-ever-christmas/norman-bragg-studio-aylesbury/",
-"added": "2026-11-07"
 },
 {
 "title": "Scrooge the Musical",
@@ -2174,15 +1750,6 @@
 "gsrc": "tm",
 "added": "2026-12-06",
 "tm": "https://www.ticketmaster.co.uk/scrooge-the-musical-glasgow-20-12-2026/event/3600636BAC9677F3"
-},
-{
-"title": "Scrooge! Cirque Extravaganza",
-"theatre": "Bradford Live",
-"genre": "Family",
-"start": "2026-12-20",
-"end": "2026-12-21",
-"url": "https://trafalgartickets.com/bradford-live-bradford/en-GB/event/family/scrooge-cirque-extravaganza-tickets",
-"added": "2026-12-02"
 },
 {
 "title": "Sex Pistols feat. Frank Carter | Postponed",
@@ -2200,23 +1767,6 @@
 "start": "2026-12-20",
 "end": "2026-12-20",
 "url": "https://vaillantlive.co.uk/event/showaddywaddys-christmas-cracker/144/"
-},
-{
-"title": "Sleeping Beauty",
-"theatre": "Birmingham Hippodrome",
-"genre": "Family & Pantomime",
-"start": "2026-12-20",
-"end": "2027-01-31",
-"url": "https://www.birminghamhippodrome.com/calendar/sleeping-beauty/"
-},
-{
-"title": "Sleeping Beauty",
-"theatre": "Churchill Theatre",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2027-01-03",
-"url": "https://trafalgartickets.com/churchill-theatre-bromley/en-GB/event/pantomime/sleeping-beauty-tickets",
-"added": "2026-11-23"
 },
 {
 "title": "Sleeping Beauty",
@@ -2239,30 +1789,12 @@
 "gsrc": "tm"
 },
 {
-"title": "Snow White and the Seven Dwarfs",
-"theatre": "Cliffs Pavilion",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://southendtheatres.org.uk/southend-theatres/en-GB/event/pantomime/snow-white-and-the-seven-dwarfs-tickets",
-"gsrc": "guess"
-},
-{
 "title": "Snow White – A Wickedly Fun Family Pantomime",
 "theatre": "White Rock Theatre",
 "genre": "Pantomime",
 "start": "2026-12-20",
 "end": "2027-01-03",
 "url": "https://www.whiterocktheatre.org.uk/whats-on/event/snow-white-2026/"
-},
-{
-"title": "Snowy",
-"theatre": "Aberdeen Music Hall",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-23",
-"url": "https://www.aberdeenperformingarts.com/whats-on/snowy-lemon-tree-christmas-show-2026/#book",
-"added": "2026-11-20"
 },
 {
 "title": "Stained Glass Painting: Christmas Baubles",
@@ -2290,15 +1822,6 @@
 "end": "2026-12-20",
 "url": "https://www.yorkbarbican.co.uk/whats-on/step-into-christmas-2026/",
 "tm": "https://www.ticketmaster.co.uk/step-into-christmas-venue-premium-tickets-york-20-12-2026/event/3600639098453C85"
-},
-{
-"title": "Step into Christmas",
-"theatre": "Caird Hall",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.leisureandculturedundee.com/events/event/35029",
-"added": "2026-11-14"
 },
 {
 "title": "Stone Foundation",
@@ -2331,15 +1854,6 @@
 "gsrc": "tm"
 },
 {
-"title": "The Adventures of Prince Achmed and Lotte Reiniger Fairytale Films",
-"theatre": "Leeds Grand Theatre",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-27",
-"url": "https://leedsheritagetheatres.com/whats-on/the-adventures-of-prince-achmed-2026/",
-"added": "2026-12-17"
-},
-{
 "title": "The Adventures of the Little Red Hen",
 "theatre": "Brighton Dome",
 "genre": "",
@@ -2347,16 +1861,6 @@
 "end": "2026-12-23",
 "url": "https://brightondome.org/whats-on/LXQ-the-adventures-of-the-little-red-hen/",
 "added": "2026-12-13"
-},
-{
-"title": "The All New Adventures of Peter Pan Pantomime 2026",
-"theatre": "Norwich Theatre Royal",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2027-01-03",
-"url": "https://norwichtheatre.org/whats-on/peter-pan/",
-"gsrc": "guess",
-"added": "2026-11-13"
 },
 {
 "title": "The Big Christmas Sing-A-Long",
@@ -2388,15 +1892,6 @@
 "tm": "https://www.ticketmaster.co.uk/the-bootleg-beatles-bristol-20-12-2026/event/37006436F72D4BA6"
 },
 {
-"title": "The City of Glasgow Chorus: Christmas Cracker",
-"theatre": "Glasgow Royal Concert Hall",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.glasgowlife.org.uk/event/3/the-city-of-glasgow-chorus-christmas-cracker",
-"added": "2026-12-09"
-},
-{
 "title": "The D-Day Darlings: A Christmas to Remember",
 "theatre": "Century Theatre",
 "genre": "Music",
@@ -2423,15 +1918,6 @@
 "added": "2026-12-12"
 },
 {
-"title": "The Nightmare Before Christmas",
-"theatre": "Eden Court Theatre",
-"genre": "",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://eden-court.co.uk/event/the-nightmare-before-christmas",
-"added": "2026-12-16"
-},
-{
 "title": "The Smartest Giant in Town",
 "theatre": "St Martin's Theatre",
 "genre": "Family",
@@ -2453,32 +1939,6 @@
 "tm": "https://www.ticketmaster.co.uk/the-snowman-london-20-12-2026/event/Z3r9uZKbZL4Zef18AZee"
 },
 {
-"title": "The Snowman: Film with Live Orchestra",
-"theatre": "Symphony Hall",
-"genre": "Classical",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.thsh.co.uk/events/the-snowman-film-with-live-orchestra",
-"gsrc": "guess",
-"added": "2026-12-10"
-},
-{
-"title": "Titaníque",
-"theatre": "Criterion Theatre",
-"genre": "",
-"start": "2026-12-20",
-"end": "2027-01-03",
-"url": "https://www.criterion-theatre.co.uk/titanique?eventid=11601"
-},
-{
-"title": "Treasure Island",
-"theatre": "Wolverhampton Grand Theatre",
-"genre": "Pantomime",
-"start": "2026-12-20",
-"end": "2027-01-03",
-"url": "https://www.grandtheatre.co.uk/whats-on/treasure-island/"
-},
-{
 "title": "Udit Narayan & Aditya Narayan - Venue Premium Tickets",
 "theatre": "OVO Arena Wembley",
 "genre": "Music",
@@ -2487,16 +1947,6 @@
 "url": "https://www.ticketmaster.co.uk/udit-narayan-aditya-narayan-venue-premium-london-20-12-2026/event/370064F4B1341F12",
 "tm": "https://www.ticketmaster.co.uk/udit-narayan-aditya-narayan-venue-premium-london-20-12-2026/event/370064F4B1341F12",
 "gsrc": "tm"
-},
-{
-"title": "Ulster Orchestra: The Magic Of Christmas",
-"theatre": "Belfast Waterfront Hall",
-"genre": "Classical",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.waterfront.co.uk/what-s-on/the-magic-of-christmas-6/",
-"gsrc": "guess",
-"added": "2026-12-19"
 },
 {
 "title": "Venue Tour",
@@ -2517,14 +1967,6 @@
 "gsrc": "tm",
 "added": "2026-11-01",
 "tm": "https://theatre.ticketmaster.co.uk/book/1DU1L-apollo-victoria-london-wicked/#perf=1DU1L-626&date=2026-12-20&time=2.30PM"
-},
-{
-"title": "Xmas on the Dancefloor - Starring Strictly's Gorka Márquez",
-"theatre": "Victoria Hall",
-"genre": "Dance",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.atgtickets.com/shows/xmas-on-the-dancefloor-starring-strictlys-gorka-marquez/victoria-hall/"
 },
 {
 "title": "A (little) Christmas Carol",
@@ -2571,6 +2013,25 @@
 "end": "2026-12-21",
 "url": "https://www.usherhall.co.uk/events/bbc-sso-26-27-christmas-at-the-movies",
 "added": "2026-12-08"
+},
+{
+"title": "Beauty And The Beast",
+"theatre": "New Theatre Cardiff",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2027-01-03",
+"url": "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/pantomime/beauty-and-the-beast-tickets",
+"added": "2026-11-15"
+},
+{
+"title": "Beauty and the Beast",
+"theatre": "The Anvil",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2026-12-21",
+"url": "https://www.anvilarts.org.uk/events/beauty-the-beast",
+"gsrc": "guess",
+"added": "2026-11-21"
 },
 {
 "title": "Beauty and the Beast 2026",
@@ -2641,6 +2102,42 @@
 "gsrc": "tm"
 },
 {
+"title": "Cinderella",
+"theatre": "London Palladium",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2027-01-10",
+"url": "https://lwtheatres.co.uk/whats-on/cinderella/"
+},
+{
+"title": "Cinderella",
+"theatre": "The Orchard Theatre",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2026-12-21",
+"url": "https://www.orchardtheatre.co.uk/orchard-theatre-dartford/en-GB/event/pantomime/cinderella-tickets"
+},
+{
+"title": "Cinderella",
+"theatre": "Devonshire Park Theatre",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2026-12-21",
+"url": "https://www.eastbournetheatres.co.uk/eastbourne-theatres-eastbourne/en-GB/event/pantomime/cinderella-tickets",
+"gsrc": "guess",
+"added": "2026-11-22"
+},
+{
+"title": "Cinderella",
+"theatre": "Theatre Royal Plymouth",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2027-01-03",
+"url": "https://theatreroyal.com/whats-on/cinderella-2026/",
+"gsrc": "guess",
+"added": "2026-11-06"
+},
+{
 "title": "Comedy Crackers",
 "theatre": "Symphony Hall",
 "genre": "Comedy",
@@ -2700,6 +2197,24 @@
 "tm": "https://www.ticketmaster.co.uk/florian-henckel-von-donnersmarcks-the-lives-london-21-12-2026/event/Z3r9uZKbZL4Zef7a5Zdk"
 },
 {
+"title": "Flying High… Beauty & the Beast",
+"theatre": "Bonington Theatre",
+"genre": "",
+"start": "2026-12-21",
+"end": "2026-12-22",
+"url": "https://www.boningtontheatre.co.uk/whatson-event/flying-high-beauty-the-beast/"
+},
+{
+"title": "Goldilocks and the Three Bears",
+"theatre": "Aberdeen Music Hall",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2027-01-03",
+"url": "https://www.aberdeenperformingarts.com/whats-on/goldilocks/#book",
+"gsrc": "guess",
+"added": "2026-11-21"
+},
+{
 "title": "Home Alone in Concert",
 "theatre": "Royal Concert Hall",
 "genre": "Family",
@@ -2717,6 +2232,25 @@
 "url": "https://www.ticketmaster.co.uk/hothouse-flowers-glasgow-21-12-2026/event/36006454C11C82C6",
 "tm": "https://www.ticketmaster.co.uk/hothouse-flowers-glasgow-21-12-2026/event/36006454C11C82C6",
 "gsrc": "tm"
+},
+{
+"title": "It's A Wonderful Life....Mostly",
+"theatre": "Oran Mor",
+"genre": "Play",
+"start": "2026-12-21",
+"end": "2027-01-03",
+"url": "https://www.universe.com/events/its-a-wonderful-life-mostly-tickets-CYW185?ref=ticketmaster",
+"tm": "https://www.universe.com/events/its-a-wonderful-life-mostly-tickets-CYW185?ref=ticketmaster",
+"gsrc": "tm"
+},
+{
+"title": "It's a Wonderful Life",
+"theatre": "Leeds Grand Theatre",
+"genre": "",
+"start": "2026-12-21",
+"end": "2026-12-24",
+"url": "https://leedsheritagetheatres.com/whats-on/its-a-wonderful-life-2026/",
+"added": "2026-12-04"
 },
 {
 "title": "Jesus Christ Superstar",
@@ -2749,13 +2283,21 @@
 "added": "2026-12-06"
 },
 {
+"title": "Little Lyric",
+"theatre": "Lyric Hammersmith Theatre",
+"genre": "",
+"start": "2026-12-21",
+"end": "2026-12-21",
+"url": "https://lyric.co.uk/seasons/little-lyric/"
+},
+{
 "title": "Love Actually in Concert",
 "theatre": "Brighton Centre",
 "genre": "Classical",
 "start": "2026-12-21",
 "end": "2026-12-21",
 "url": "https://brightoncentre.co.uk/whats-on/2026/love-actually-in-concert/",
-"tm": "https://www.ticketmaster.co.uk/love-actually-live-in-concert-brighton-21-12-2026/event/3E00637BB39A685A"
+"tm": "https://www.ticketmaster.co.uk/love-actually-in-concert-the-film-brighton-21-12-2026/event/3E00637BB39A685A"
 },
 {
 "title": "Lunchtime Organ Concert 2026/27: Sing Carols with the City Organist",
@@ -2794,6 +2336,25 @@
 "added": "2026-12-02"
 },
 {
+"title": "Peter Pan",
+"theatre": "Wycombe Swan",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2026-12-21",
+"url": "https://www.wycombeswan.co.uk/wycombe-swan-theatre/en-GB/event/pantomime/peter-pan-tickets",
+"gsrc": "guess"
+},
+{
+"title": "Peter Pan",
+"theatre": "Mayflower Theatre",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2026-12-31",
+"url": "https://www.mayflower.org.uk/whats-on/peter-pan-2026/",
+"gsrc": "guess",
+"added": "2026-11-14"
+},
+{
 "title": "Rachel Tucker - Coming Home For Christmas",
 "theatre": "Waterfront Hall Auditorium",
 "genre": "Music",
@@ -2802,6 +2363,37 @@
 "url": "https://www.ticketmaster.ie/rachel-tucker-coming-home-for-christmas-belfast-21-12-2026/event/38006553D60D19D8",
 "tm": "https://www.ticketmaster.ie/rachel-tucker-coming-home-for-christmas-belfast-21-12-2026/event/38006553D60D19D8",
 "gsrc": "tm"
+},
+{
+"title": "Rachel Tucker: Coming Home For Christmas",
+"theatre": "Belfast Waterfront Hall",
+"genre": "Music",
+"start": "2026-12-21",
+"end": "2026-12-21",
+"url": "https://www.waterfront.co.uk/what-s-on/rachel-tucker/",
+"added": "2026-12-20",
+"tm": "https://www.ticketmaster.ie/rachel-tucker-coming-home-for-christmas-belfast-21-12-2026/event/38006553D60D19D8",
+"gsrc": "tm"
+},
+{
+"title": "Rapunzel: The Rock 'n' Roll Panto",
+"theatre": "Leeds Grand Theatre",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2027-01-10",
+"url": "https://leedsheritagetheatres.com/whats-on/the-rock-n-roll-panto-2026-27/",
+"gsrc": "guess",
+"added": "2026-11-12"
+},
+{
+"title": "Robin Hood",
+"theatre": "Mayflower Theatre",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2027-01-03",
+"url": "https://www.mayflower.org.uk/whats-on/robin-hood-2026/",
+"gsrc": "guess",
+"added": "2026-11-14"
 },
 {
 "title": "Robyn & the Book Monster",
@@ -2838,6 +2430,32 @@
 "added": "2026-12-16"
 },
 {
+"title": "Scrooge! Cirque Extravaganza",
+"theatre": "Bradford Live",
+"genre": "Family",
+"start": "2026-12-21",
+"end": "2026-12-21",
+"url": "https://trafalgartickets.com/bradford-live-bradford/en-GB/event/family/scrooge-cirque-extravaganza-tickets",
+"added": "2026-12-02"
+},
+{
+"title": "Sleeping Beauty",
+"theatre": "Birmingham Hippodrome",
+"genre": "Family & Pantomime",
+"start": "2026-12-21",
+"end": "2027-01-31",
+"url": "https://www.birminghamhippodrome.com/calendar/sleeping-beauty/"
+},
+{
+"title": "Sleeping Beauty",
+"theatre": "Churchill Theatre",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2027-01-03",
+"url": "https://trafalgartickets.com/churchill-theatre-bromley/en-GB/event/pantomime/sleeping-beauty-tickets",
+"added": "2026-11-23"
+},
+{
 "title": "Snow White",
 "theatre": "Portsmouth Guildhall",
 "genre": "Pantomime",
@@ -2846,6 +2464,15 @@
 "url": "https://portsmouthguildhall.org.uk/whats-on/event/snow-white/",
 "gsrc": "guess",
 "added": "2026-11-17"
+},
+{
+"title": "Snow White and the Seven Dwarfs",
+"theatre": "Cliffs Pavilion",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2026-12-21",
+"url": "https://southendtheatres.org.uk/southend-theatres/en-GB/event/pantomime/snow-white-and-the-seven-dwarfs-tickets",
+"gsrc": "guess"
 },
 {
 "title": "Step into the Story: A (little) Christmas Carol",
@@ -2883,6 +2510,16 @@
 "end": "2026-12-21",
 "url": "https://www.anvilarts.org.uk/events/the-albion-christmas-band",
 "added": "2026-12-06"
+},
+{
+"title": "The All New Adventures of Peter Pan Pantomime 2026",
+"theatre": "Norwich Theatre Royal",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2027-01-03",
+"url": "https://norwichtheatre.org/whats-on/peter-pan/",
+"gsrc": "guess",
+"added": "2026-11-13"
 },
 {
 "title": "The Loneliest Snowball",
@@ -2949,6 +2586,14 @@
 "added": "2026-12-08"
 },
 {
+"title": "Treasure Island",
+"theatre": "Wolverhampton Grand Theatre",
+"genre": "Pantomime",
+"start": "2026-12-21",
+"end": "2027-01-03",
+"url": "https://www.grandtheatre.co.uk/whats-on/treasure-island/"
+},
+{
 "title": "Ulster Orchestra - Magic of Christmas",
 "theatre": "Millennium Forum",
 "genre": "Classical",
@@ -2996,6 +2641,15 @@
 "added": "2026-12-06"
 },
 {
+"title": "Aladdin",
+"theatre": "The Hawth",
+"genre": "Pantomime",
+"start": "2026-12-22",
+"end": "2026-12-31",
+"url": "https://www.parkwoodtheatres.co.uk/the-hawth/whats-on/aladdin",
+"gsrc": "guess"
+},
+{
 "title": "Belfast Giants vs Sheffield Steelers",
 "theatre": "SSE Arena Belfast",
 "genre": "",
@@ -3033,6 +2687,26 @@
 "added": "2026-12-14"
 },
 {
+"title": "Cinderella",
+"theatre": "Aberdeen Music Hall",
+"genre": "Pantomime",
+"start": "2026-12-22",
+"end": "2026-12-23",
+"url": "https://www.aberdeenperformingarts.com/whats-on/cinderella-3/#book",
+"gsrc": "guess",
+"added": "2026-11-26"
+},
+{
+"title": "Cinderella",
+"theatre": "Eden Court Theatre",
+"genre": "Pantomime",
+"start": "2026-12-22",
+"end": "2026-12-22",
+"url": "https://eden-court.co.uk/event/cinderella",
+"gsrc": "guess",
+"added": "2026-11-12"
+},
+{
 "title": "Definitely Mightbe (A Tribute to Oasis)",
 "theatre": "O2 City Hall Newcastle",
 "genre": "Music",
@@ -3061,6 +2735,15 @@
 "url": "https://theglasshouseicm.org/whats-on/the-muppet-christmas-carol-in-concert/",
 "gsrc": "guess",
 "added": "2026-12-18"
+},
+{
+"title": "Hansel And Gretel - The Christmas Escape",
+"theatre": "Churchill Theatre",
+"genre": "Family",
+"start": "2026-12-22",
+"end": "2026-12-22",
+"url": "https://trafalgartickets.com/churchill-theatre-bromley/en-GB/event/family/hansel-and-gretel-the-christmas-escape-tickets",
+"added": "2026-11-22"
 },
 {
 "title": "It's A Wonderful Life Rating U. rating-u Created with Sketch.",
@@ -3100,6 +2783,35 @@
 "added": "2026-11-19"
 },
 {
+"title": "My Neighbour Totoro",
+"theatre": "Gillian Lynne Theatre",
+"genre": "Play",
+"start": "2026-12-22",
+"end": "2027-01-03",
+"url": "https://lwtheatres.co.uk/whats-on/my-neighbour-totoro/",
+"gsrc": "tm",
+"added": "2026-11-16",
+"tm": "https://theatre.ticketmaster.co.uk/book/1G7HA-my-neighbour-totoro/#perf=1G7HA-20Q&date=2026-12-22&time=2.00PM"
+},
+{
+"title": "Northern Ballet's Cinderella",
+"theatre": "Leeds Grand Theatre",
+"genre": "Dance",
+"start": "2026-12-22",
+"end": "2027-01-02",
+"url": "https://leedsheritagetheatres.com/whats-on/nb-cinderella-2026/",
+"gsrc": "guess",
+"added": "2026-12-06"
+},
+{
+"title": "One Tiny Penguin",
+"theatre": "Birmingham Hippodrome",
+"genre": "Family & Pantomime, Musicals",
+"start": "2026-12-22",
+"end": "2027-01-03",
+"url": "https://www.birminghamhippodrome.com/calendar/one-tiny-penguin/"
+},
+{
 "title": "PAW Patrol Live!",
 "theatre": "First Direct Arena",
 "genre": "Family",
@@ -3119,6 +2831,15 @@
 "added": "2026-11-17"
 },
 {
+"title": "Pinocchio",
+"theatre": "Theatr Clwyd",
+"genre": "",
+"start": "2026-12-22",
+"end": "2026-12-22",
+"url": "https://www.theatrclwyd.com/event/pinocchio",
+"added": "2026-11-05"
+},
+{
 "title": "RSNO Season 26-27: Home Alone 2 - Lost in New York in Concert",
 "theatre": "Usher Hall",
 "genre": "Music",
@@ -3129,6 +2850,33 @@
 "added": "2026-12-09"
 },
 {
+"title": "Raymond Briggs' Father Christmas",
+"theatre": "Theatre Royal Plymouth",
+"genre": "Christmas",
+"start": "2026-12-22",
+"end": "2026-12-27",
+"url": "https://theatreroyal.com/whats-on/father-christmas-2026/"
+},
+{
+"title": "Robin Hood: Family Panto",
+"theatre": "Lancaster Grand Theatre",
+"genre": "Pantomime",
+"start": "2026-12-22",
+"end": "2026-12-27",
+"url": "https://lancastergrand.co.uk/shows/robin-hood-family-panto/2026-12-27/9/",
+"gsrc": "guess",
+"added": "2026-11-08"
+},
+{
+"title": "Rock N Christmas",
+"theatre": "Belfast Waterfront Hall",
+"genre": "",
+"start": "2026-12-22",
+"end": "2026-12-22",
+"url": "https://www.waterfront.co.uk/what-s-on/rock-n-christmas/",
+"added": "2026-12-20"
+},
+{
 "title": "STAGECRAFT – Frozen Special",
 "theatre": "Middlesbrough Town Hall",
 "genre": "",
@@ -3136,6 +2884,14 @@
 "end": "2026-12-22",
 "url": "https://boxoffice.middlesbrough.gov.uk/event/stagecraft-frozen-special/",
 "added": "2026-12-03"
+},
+{
+"title": "Sadler's Wells East",
+"theatre": "Sadler's Wells Theatre",
+"genre": "",
+"start": "2026-12-22",
+"end": "2027-03-11",
+"url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/#book"
 },
 {
 "title": "Santa's Grotto and Enchanted Forest",
@@ -3154,6 +2910,15 @@
 "url": "https://www.universe.com/events/sing-a-song-a-tribute-to-the-carpenters-at-christmas-tickets-WSG1C3?ref=ticketmaster",
 "tm": "https://www.universe.com/events/sing-a-song-a-tribute-to-the-carpenters-at-christmas-tickets-WSG1C3?ref=ticketmaster",
 "gsrc": "tm"
+},
+{
+"title": "Snowy",
+"theatre": "Aberdeen Music Hall",
+"genre": "",
+"start": "2026-12-22",
+"end": "2026-12-23",
+"url": "https://www.aberdeenperformingarts.com/whats-on/snowy-lemon-tree-christmas-show-2026/#book",
+"added": "2026-11-20"
 },
 {
 "title": "Springfield Cambridge Festival Chorus and Orchestra",
@@ -3224,6 +2989,14 @@
 "end": "2026-12-22",
 "url": "https://www.yorkbarbican.co.uk/whats-on/the-snowman-2026/",
 "tm": "https://www.ticketmaster.co.uk/the-snowman-film-with-live-orchestra-york-22-12-2026/event/360064C3DD06D11F"
+},
+{
+"title": "Titaníque",
+"theatre": "Criterion Theatre",
+"genre": "",
+"start": "2026-12-22",
+"end": "2027-01-03",
+"url": "https://www.criterion-theatre.co.uk/titanique?eventid=11601"
 },
 {
 "title": "Tommy Reilly's All Star Christmas 2026",
@@ -3621,6 +3394,15 @@
 "added": "2026-12-10"
 },
 {
+"title": "Merry Christmas Aubrey Flint",
+"theatre": "Leeds Grand Theatre",
+"genre": "",
+"start": "2026-12-25",
+"end": "2026-12-25",
+"url": "https://leedsheritagetheatres.com/whats-on/merry-christmas-aubrey-flint-2026/",
+"added": "2026-12-16"
+},
+{
 "title": "Belfast Giants vs Glasgow Clan",
 "theatre": "SSE Arena Belfast",
 "genre": "",
@@ -3840,6 +3622,15 @@
 "gsrc": "guess"
 },
 {
+"title": "The Adventures of Prince Achmed and Lotte Reiniger Fairytale Films",
+"theatre": "Leeds Grand Theatre",
+"genre": "",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"url": "https://leedsheritagetheatres.com/whats-on/the-adventures-of-prince-achmed-2026/",
+"added": "2026-12-17"
+},
+{
 "title": "The Comedians' Comedy 2026",
 "theatre": "SSE Arena Belfast",
 "genre": "Comedy",
@@ -3934,6 +3725,17 @@
 "added": "2026-11-17"
 },
 {
+"title": "Christmas Rocks: Day 2",
+"theatre": "O2 City Hall Newcastle",
+"genre": "Music",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"url": "https://www.academymusicgroup.com/o2cityhallnewcastle/events/christmas-rocks-tickets-ae1116891",
+"added": "2026-12-20",
+"tm": "https://www.ticketmaster.co.uk/christmas-rocks-day-2-newcastle-upon-tyne-28-12-2026/event/3E006451B758403E",
+"gsrc": "tm"
+},
+{
 "title": "Christmas with the Country Stars",
 "theatre": "Millennium Forum",
 "genre": "",
@@ -4026,6 +3828,17 @@
 "added": "2026-12-16"
 },
 {
+"title": "Christmas Rocks: Day 3",
+"theatre": "O2 City Hall Newcastle",
+"genre": "Music",
+"start": "2026-12-29",
+"end": "2026-12-29",
+"url": "https://www.academymusicgroup.com/o2cityhallnewcastle/events/christmas-rocks-tickets-ae1116891",
+"added": "2026-12-20",
+"tm": "https://www.ticketmaster.co.uk/christmas-rocks-day-3-newcastle-upon-tyne-29-12-2026/event/3E006451B8A040E0",
+"gsrc": "tm"
+},
+{
 "title": "Glenn Miller Orchestra",
 "theatre": "Glasgow Royal Concert Hall",
 "genre": "Classical",
@@ -4044,6 +3857,15 @@
 "url": "https://www.bridgewater-hall.co.uk/whats-on/halle-291226/",
 "gsrc": "guess",
 "added": "2026-12-17"
+},
+{
+"title": "Karawane Takeover - Festive House Party Session!",
+"theatre": "Eden Court Theatre",
+"genre": "",
+"start": "2026-12-29",
+"end": "2026-12-29",
+"url": "https://eden-court.co.uk/event/karawane-takeover-festive-house-party-session",
+"added": "2026-12-20"
 },
 {
 "title": "Katzeye - The Tribute Experience",
@@ -4749,6 +4571,26 @@
 "url": "https://exeternorthcott.co.uk/events/sleeping-beauty-no-kids-allowed/",
 "gsrc": "guess",
 "added": "2026-11-18"
+},
+{
+"title": "Snow White",
+"theatre": "Bridgewater Hall",
+"genre": "Pantomime",
+"start": "2027-01-02",
+"end": "2027-01-02",
+"url": "https://www.bridgewater-hall.co.uk/whats-on/snow-white-020127/",
+"gsrc": "guess",
+"added": "2026-12-20"
+},
+{
+"title": "The Nutcracker",
+"theatre": "Bridgewater Hall",
+"genre": "Dance",
+"start": "2027-01-02",
+"end": "2027-01-02",
+"url": "https://www.bridgewater-hall.co.uk/whats-on/the-nutcracker-020127/",
+"gsrc": "guess",
+"added": "2026-12-20"
 },
 {
 "title": "Viennese New Year's Concert - More Info",
@@ -6731,6 +6573,15 @@
 "tm": "https://theatre.ticketmaster.co.uk/book/1J4UG-back-to-the-future-the-musical/#perf=1J4UG-2&date=2027-01-12&time=7.30PM"
 },
 {
+"title": "By Royal Appointment",
+"theatre": "Aberdeen Music Hall",
+"genre": "",
+"start": "2027-01-12",
+"end": "2027-01-16",
+"url": "https://www.aberdeenperformingarts.com/whats-on/by-royal-appointment/#book",
+"added": "2026-12-20"
+},
+{
 "title": "Come From Away",
 "theatre": "Exeter Northcott Theatre",
 "genre": "",
@@ -6902,6 +6753,16 @@
 "start": "2027-01-12",
 "end": "2027-01-12",
 "url": "https://www.wycombeswan.co.uk/wycombe-swan-theatre/en-GB/event/other/the-psychology-of-serial-killers-tickets",
+"added": "2026-12-20"
+},
+{
+"title": "Trainspotting: The Musical (cancelled)",
+"theatre": "Aberdeen Music Hall",
+"genre": "Musical",
+"start": "2027-01-12",
+"end": "2027-01-16",
+"url": "https://www.aberdeenperformingarts.com/whats-on/trainspotting-the-musical/#book",
+"gsrc": "guess",
 "added": "2026-12-20"
 },
 {
@@ -7890,6 +7751,16 @@
 "added": "2026-11-14"
 },
 {
+"title": "Bristol Classical Players: Elgar Cello Concerto; Tchaikovsky Symphony No. 5",
+"theatre": "Cheltenham Town Hall",
+"genre": "Classical",
+"start": "2027-01-16",
+"end": "2027-01-16",
+"url": "https://cheltenhamtownhall.org.uk/event/bristol-classical-players-elgar-cello-concerto-tchaikovsky-symphony-no-5/",
+"gsrc": "guess",
+"added": "2026-12-20"
+},
+{
 "title": "COLOURSFEST: Scooter",
 "theatre": "SEC Armadillo",
 "genre": "",
@@ -8268,6 +8139,15 @@
 "added": "2026-11-16"
 },
 {
+"title": "Tea and Tracks: Back To Black - More Info",
+"theatre": "The Glasshouse, Gateshead",
+"genre": "",
+"start": "2027-01-16",
+"end": "2027-01-16",
+"url": "https://theglasshouseicm.org/whats-on/tea-tracks-on-stage/",
+"added": "2026-12-20"
+},
+{
 "title": "The Chris Stapleton Experience",
 "theatre": "O2 Academy Oxford",
 "genre": "Music",
@@ -8435,6 +8315,15 @@
 "url": "https://www.universe.com/events/celtic-connections-presents-damien-dempsey-and-ellie-beaton-tickets-NYB7LD?ref=ticketmaster",
 "tm": "https://www.universe.com/events/celtic-connections-presents-damien-dempsey-and-ellie-beaton-tickets-NYB7LD?ref=ticketmaster",
 "gsrc": "tm"
+},
+{
+"title": "Come & Try Fiddle with Jamie Smith",
+"theatre": "Glasgow Royal Concert Hall",
+"genre": "",
+"start": "2027-01-17",
+"end": "2027-01-17",
+"url": "https://www.glasgowlife.org.uk/event/6/come-try-fiddle-with-jamie-smith",
+"added": "2026-12-20"
 },
 {
 "title": "Dave Hause",
@@ -8677,6 +8566,15 @@
 "gsrc": "tm",
 "added": "2026-12-18",
 "tm": "https://www.ticketmaster.co.uk/the-classic-rock-show-birmingham-17-01-2027/event/1F0064CFB7929EF4"
+},
+{
+"title": "The Elvis Years",
+"theatre": "Usher Hall",
+"genre": "",
+"start": "2027-01-17",
+"end": "2027-01-17",
+"url": "https://www.usherhall.co.uk/events/the-elvis-years-",
+"added": "2026-12-20"
 },
 {
 "title": "The Eternal Shame of Sue Perkins",
@@ -9673,6 +9571,15 @@
 "added": "2026-12-12"
 },
 {
+"title": "Free Jazz Fridays: Warriors Rise: Christ-Stephane Boizi Quintet",
+"theatre": "Symphony Hall",
+"genre": "",
+"start": "2027-01-22",
+"end": "2027-01-22",
+"url": "https://www.thsh.co.uk/events/free-jazz-fridays-warriors-rise-christ-stephane-boizi-quintet",
+"added": "2026-12-20"
+},
+{
 "title": "House of Fun",
 "theatre": "Portsmouth Guildhall",
 "genre": "",
@@ -9812,6 +9719,17 @@
 "url": "https://www.ticketmaster.co.uk/prohibition-party-manchester-22-01-2027/event/3E0064C4B5FA5A7E",
 "tm": "https://www.ticketmaster.co.uk/prohibition-party-manchester-22-01-2027/event/3E0064C4B5FA5A7E",
 "gsrc": "tm"
+},
+{
+"title": "Queen of the Night: A Tribute to Whitney Houston",
+"theatre": "Symphony Hall",
+"genre": "Music",
+"start": "2027-01-22",
+"end": "2027-01-22",
+"url": "https://www.thsh.co.uk/events/queen-of-the-night-a-tribute-to-whitney-houston",
+"gsrc": "tm",
+"added": "2026-12-20",
+"tm": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-birmingham-22-01-2027/event/1F006495AC26389E"
 },
 {
 "title": "Rep Supper Club",
@@ -13154,6 +13072,14 @@
 "gsrc": "tm"
 },
 {
+"title": "The Show Must Go On Queen 2027",
+"theatre": "Doncaster Dome",
+"genre": "",
+"start": "2027-01-30",
+"end": "2027-01-30",
+"url": "https://www.dclt.co.uk/tickets/?EventInstanceId=452402&iframe=chooseseats"
+},
+{
 "title": "This Is The Kit",
 "theatre": "Bristol Beacon",
 "genre": "",
@@ -13241,6 +13167,17 @@
 "end": "2027-01-31",
 "url": "https://www.manchesteracademy.net/order/gateway/13380970/fireworks-manchester-academy-3-2027-01-31-19-00-00",
 "added": "2026-12-04"
+},
+{
+"title": "Hamza Yassin: My Life Behind the Lens",
+"theatre": "Brighton Dome",
+"genre": "Family",
+"start": "2027-01-31",
+"end": "2027-01-31",
+"url": "https://brightondome.org/whats-on/LZr-hamza-yassin-my-life-behind-the-lens/",
+"added": "2026-12-20",
+"tm": "https://www.ticketmaster.co.uk/hamza-yassin-my-life-behind-the-brighton-31-01-2027/event/1F0064AF8E873973",
+"gsrc": "tm"
 },
 {
 "title": "ICCA UK & International Quarter final",
@@ -14442,6 +14379,16 @@
 "added": "2026-11-06"
 },
 {
+"title": "Queen of the Night - A Tribute to Whitney Houston",
+"theatre": "Pyramid and Parr Hall",
+"genre": "Music",
+"start": "2027-02-04",
+"end": "2027-02-04",
+"url": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-warrington-04-02-2027/event/370064A694382DE8",
+"tm": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-warrington-04-02-2027/event/370064A694382DE8",
+"gsrc": "tm"
+},
+{
 "title": "REVIVING HER",
 "theatre": "Leeds Playhouse",
 "genre": "",
@@ -14571,16 +14518,6 @@
 "end": "2027-02-04",
 "url": "https://www.atgtickets.com/shows/wearing-cheryl-baker/norman-bragg-studio-aylesbury/",
 "added": "2026-11-24"
-},
-{
-"title": "Whitney Queen of the Night",
-"theatre": "Pyramid and Parr Hall",
-"genre": "Music",
-"start": "2027-02-04",
-"end": "2027-02-04",
-"url": "https://www.ticketmaster.co.uk/whitney-queen-of-the-night-warrington-04-02-2027/event/370064A694382DE8",
-"tm": "https://www.ticketmaster.co.uk/whitney-queen-of-the-night-warrington-04-02-2027/event/370064A694382DE8",
-"gsrc": "tm"
 },
 {
 "title": "A Night at the Musicals",
@@ -14840,6 +14777,17 @@
 "gsrc": "tm"
 },
 {
+"title": "Joanne McNally: Pinotphile",
+"theatre": "Brighton Dome",
+"genre": "Comedy",
+"start": "2027-02-05",
+"end": "2027-02-06",
+"url": "https://brightondome.org/whats-on/bcw-joanne-mcnally-pinotphile/",
+"added": "2026-12-20",
+"tm": "https://www.ticketmaster.co.uk/joanne-mcnally-pinotphile-brighton-05-02-2027/event/1F00655C9DDB2E0C",
+"gsrc": "tm"
+},
+{
 "title": "Lions and Tigers and Bears with Gordon Buchanan",
 "theatre": "Venue Cymru",
 "genre": "Family",
@@ -14938,6 +14886,15 @@
 "url": "https://www.universe.com/events/shy-fx-tickets-48GVQT?ref=ticketmaster",
 "tm": "https://www.universe.com/events/shy-fx-tickets-48GVQT?ref=ticketmaster",
 "gsrc": "tm"
+},
+{
+"title": "Sherfield School",
+"theatre": "The Anvil",
+"genre": "",
+"start": "2027-02-05",
+"end": "2027-02-05",
+"url": "https://www.anvilarts.org.uk/events/sherfield-school-a-midsummer-nights-dream",
+"added": "2026-12-20"
 },
 {
 "title": "Siobhan Miller Band",
@@ -18647,6 +18604,15 @@
 "start": "2027-02-14",
 "end": "2027-02-14",
 "url": "https://www.theatresevern.co.uk/whats-on/katzeye-the-tribute-experience//"
+},
+{
+"title": "Manchester Storm vs Cardiff Devils",
+"theatre": "AO Arena",
+"genre": "",
+"start": "2027-02-14",
+"end": "2027-02-14",
+"url": "https://www.ao-arena.com/events/detail/storm-vs-devils-feb-2027",
+"tm": "https://www.ticketmaster.co.uk/manchester-storm-vs-cardiff-devils-venue-manchester-14-02-2027/event/1F00653D83D616E9"
 },
 {
 "title": "One Night of Elvis - Lee Memphis King",
@@ -27698,6 +27664,15 @@
 "tm": "https://www.ticketmaster.co.uk/benidorm-the-reunion-edinburgh-12-03-2027/event/36006563D762A202"
 },
 {
+"title": "Blazin’ Fiddles with Natalie MacMaster & Donnell Leahy",
+"theatre": "Caird Hall",
+"genre": "",
+"start": "2027-03-12",
+"end": "2027-03-12",
+"url": "https://www.leisureandculturedundee.com/events/event/35711",
+"added": "2026-12-20"
+},
+{
 "title": "Blue Rose Code",
 "theatre": "Dundee Rep Theatre",
 "genre": "",
@@ -32102,13 +32077,13 @@
 "url": "https://www.utilitaarenabham.co.uk/events/detail/chase-and-status"
 },
 {
-"title": "Chase & Status",
+"title": "Chase and Status",
 "theatre": "Utilita Arena Birmingham",
 "genre": "Music",
 "start": "2027-03-26",
 "end": "2027-03-27",
-"url": "https://www.ticketmaster.co.uk/chase-status-birmingham-26-03-2027/event/230065301FD426D7",
-"tm": "https://www.ticketmaster.co.uk/chase-status-birmingham-26-03-2027/event/230065301FD426D7",
+"url": "https://www.ticketmaster.co.uk/chase-and-status-birmingham-26-03-2027/event/230065301FD426D7",
+"tm": "https://www.ticketmaster.co.uk/chase-and-status-birmingham-26-03-2027/event/230065301FD426D7",
 "gsrc": "tm"
 },
 {
@@ -33284,7 +33259,7 @@
 "url": "https://www.atgtickets.com/shows/bianca-del-rio/the-alexandra-theatre-birmingham/"
 },
 {
-"title": "Bjorn Again",
+"title": "Björn Again",
 "theatre": "The Glasshouse International Centre for Music",
 "genre": "Music",
 "start": "2027-04-01",
@@ -34230,7 +34205,7 @@
 "added": "2026-12-20"
 },
 {
-"title": "Bjorn Again",
+"title": "Björn Again",
 "theatre": "Pavilion Theatre Glasgow",
 "genre": "Music",
 "start": "2027-04-04",
@@ -34256,6 +34231,16 @@
 "start": "2027-04-04",
 "end": "2027-04-04",
 "url": "https://www.capitaltheatres.com/shows/fascinating-aida/"
+},
+{
+"title": "Fisherman's Friends",
+"theatre": "Victoria Hall",
+"genre": "Concert",
+"start": "2027-04-04",
+"end": "2027-04-04",
+"url": "https://www.atgtickets.com/shows/fishermans-friends/victoria-hall/",
+"added": "2026-12-20",
+"tm": "https://www.ticketmaster.co.uk/fishermans-friends-stokeontrent-04-04-2027/event/370064B4A3821E4A"
 },
 {
 "title": "Francis Rossi - Songbook: Quo – Past, Present, Future",
@@ -37595,13 +37580,13 @@
 "added": "2026-11-25"
 },
 {
-"title": "A Question of Yorkshire",
+"title": "A Question of All Sorts",
 "theatre": "Doncaster Dome",
 "genre": "",
 "start": "2027-04-17",
 "end": "2027-04-17",
 "url": "https://www.dclt.co.uk/tickets/?EventInstanceId=477402&iframe=chooseseats",
-"added": "2026-12-18"
+"added": "2026-12-20"
 },
 {
 "title": "Amadeus",
@@ -41048,6 +41033,16 @@
 "url": "https://www.capitaltheatres.com/shows/phil-wang-uh-oh/"
 },
 {
+"title": "Queen of the Night - A Tribute to Whitney Houston",
+"theatre": "Kings Theatre Glasgow",
+"genre": "Music",
+"start": "2027-05-02",
+"end": "2027-05-02",
+"url": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-glasgow-02-05-2027/event/370065889D821F04",
+"tm": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-glasgow-02-05-2027/event/370065889D821F04",
+"gsrc": "tm"
+},
+{
 "title": "Rare Americans",
 "theatre": "O2 Academy Bristol",
 "genre": "Music",
@@ -41123,16 +41118,6 @@
 "gsrc": "tm",
 "added": "2026-12-16",
 "tm": "https://www.ticketmaster.co.uk/the-wildhearts-london-02-05-2027/event/3E00658B0836A077"
-},
-{
-"title": "Whitney Queen of the Night",
-"theatre": "Kings Theatre Glasgow",
-"genre": "Music",
-"start": "2027-05-02",
-"end": "2027-05-02",
-"url": "https://www.ticketmaster.co.uk/whitney-queen-of-the-night-glasgow-02-05-2027/event/370065889D821F04",
-"tm": "https://www.ticketmaster.co.uk/whitney-queen-of-the-night-glasgow-02-05-2027/event/370065889D821F04",
-"gsrc": "tm"
 },
 {
 "title": "A Play, A Pie and A Pint: Leave Only Footprints",
@@ -43881,6 +43866,16 @@
 "gsrc": "tm"
 },
 {
+"title": "Queen of the Night - A Tribute to Whitney Houston",
+"theatre": "Chelmsford Theatre",
+"genre": "Music",
+"start": "2027-05-16",
+"end": "2027-05-16",
+"url": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-chelmsford-16-05-2027/event/3500656ACD1963F6",
+"tm": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-chelmsford-16-05-2027/event/3500656ACD1963F6",
+"gsrc": "tm"
+},
+{
 "title": "Rend Collective",
 "theatre": "Corn Exchange Ipswich",
 "genre": "Music",
@@ -43888,16 +43883,6 @@
 "end": "2027-05-16",
 "url": "https://www.ticketmaster.co.uk/rend-collective-ipswich-16-05-2027/event/1F00655DC01959A4",
 "tm": "https://www.ticketmaster.co.uk/rend-collective-ipswich-16-05-2027/event/1F00655DC01959A4",
-"gsrc": "tm"
-},
-{
-"title": "Whitney Queen of the Night",
-"theatre": "Chelmsford Theatre",
-"genre": "Music",
-"start": "2027-05-16",
-"end": "2027-05-16",
-"url": "https://www.ticketmaster.co.uk/whitney-queen-of-the-night-chelmsford-16-05-2027/event/3500656ACD1963F6",
-"tm": "https://www.ticketmaster.co.uk/whitney-queen-of-the-night-chelmsford-16-05-2027/event/3500656ACD1963F6",
 "gsrc": "tm"
 },
 {
@@ -44210,7 +44195,7 @@
 "gsrc": "tm"
 },
 {
-"title": "Mon Rovia",
+"title": "Mon Rovîa",
 "theatre": "Manchester New Century Hall",
 "genre": "Music",
 "start": "2027-05-19",
@@ -44394,7 +44379,7 @@
 "gsrc": "tm"
 },
 {
-"title": "Mon Rovia",
+"title": "Mon Rovîa",
 "theatre": "Barrowland Ballroom",
 "genre": "Music",
 "start": "2027-05-20",
@@ -46045,7 +46030,8 @@
 "genre": "Tribute",
 "start": "2027-05-30",
 "end": "2027-05-30",
-"url": "https://www.grandtheatre.co.uk/whats-on/queen-of-the-night-2/"
+"url": "https://www.grandtheatre.co.uk/whats-on/queen-of-the-night-2/",
+"tm": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-wolverhampton-30-05-2027/event/3700655093E42494"
 },
 {
 "title": "Sensational 60s",
@@ -46424,7 +46410,7 @@
 "added": "2026-11-24"
 },
 {
-"title": "Roni Size & Reprazent",
+"title": "Roni Size Reprazent",
 "theatre": "O2 Academy Bournemouth",
 "genre": "Music",
 "start": "2027-06-03",
@@ -52674,16 +52660,6 @@
 "gsrc": "tm"
 },
 {
-"title": "The Abba Tribute - Fever",
-"theatre": "Doncaster Dome",
-"genre": "Tribute",
-"start": "2027-10-01",
-"end": "2027-10-01",
-"url": "https://www.dclt.co.uk/tickets/?EventInstanceId=476602&iframe=chooseseats",
-"gsrc": "guess",
-"added": "2026-12-10"
-},
-{
 "title": "The Copolice - Friday 1 October 2027",
 "theatre": "Hertford Corn Exchange",
 "genre": "",
@@ -54935,13 +54911,13 @@
 "gsrc": "tm"
 },
 {
-"title": "Nashville Live",
+"title": "Nashville",
 "theatre": "O2 Academy Bournemouth",
 "genre": "Music",
 "start": "2027-10-23",
 "end": "2027-10-23",
-"url": "https://www.ticketmaster.co.uk/nashville-live-bournemouth-23-10-2027/event/3E006572C283701E",
-"tm": "https://www.ticketmaster.co.uk/nashville-live-bournemouth-23-10-2027/event/3E006572C283701E",
+"url": "https://www.ticketmaster.co.uk/nashville-bournemouth-23-10-2027/event/3E006572C283701E",
+"tm": "https://www.ticketmaster.co.uk/nashville-bournemouth-23-10-2027/event/3E006572C283701E",
 "gsrc": "tm"
 },
 {
@@ -56090,7 +56066,7 @@
 "url": "https://www.academymusicgroup.com/o2shepherdsbushempire/events/devon-allman-tickets-ae1732030",
 "gsrc": "tm",
 "added": "2026-12-15",
-"tm": "https://www.ticketmaster.co.uk/the-devon-allman-band-london-07-11-2027/event/3E00658BD5B56B80"
+"tm": "https://www.ticketmaster.co.uk/devon-allman-london-07-11-2027/event/3E00658BD5B56B80"
 },
 {
 "title": "Fisherman's Friends",
@@ -57841,6 +57817,16 @@
 "gsrc": "tm"
 },
 {
+"title": "Lightning Seeds",
+"theatre": "Barrowland Ballroom",
+"genre": "Music",
+"start": "2027-12-05",
+"end": "2027-12-05",
+"url": "https://www.ticketmaster.co.uk/lightning-seeds-glasgow-05-12-2027/event/36006557DF1A9522",
+"tm": "https://www.ticketmaster.co.uk/lightning-seeds-glasgow-05-12-2027/event/36006557DF1A9522",
+"gsrc": "tm"
+},
+{
 "title": "Love Actually Live in Concert - Film with Orchestra",
 "theatre": "Eventim Apollo",
 "genre": "Classical",
@@ -57868,16 +57854,6 @@
 "url": "https://www.yorkbarbican.co.uk/whats-on/christmas-sing-a-long/",
 "gsrc": "tm",
 "tm": "https://www.ticketmaster.co.uk/the-big-christmas-sing-along-with-york-05-12-2027/event/3600658B350E3CD7"
-},
-{
-"title": "The Lightning Seeds",
-"theatre": "Barrowland Ballroom",
-"genre": "Music",
-"start": "2027-12-05",
-"end": "2027-12-05",
-"url": "https://www.ticketmaster.co.uk/the-lightning-seeds-glasgow-05-12-2027/event/36006557DF1A9522",
-"tm": "https://www.ticketmaster.co.uk/the-lightning-seeds-glasgow-05-12-2027/event/36006557DF1A9522",
-"gsrc": "tm"
 },
 {
 "title": "Walter Trout",
@@ -57975,6 +57951,16 @@
 "added": "2026-12-10"
 },
 {
+"title": "Lightning Seeds",
+"theatre": "O2 Academy Oxford",
+"genre": "Music",
+"start": "2027-12-09",
+"end": "2027-12-09",
+"url": "https://www.ticketmaster.co.uk/lightning-seeds-oxford-09-12-2027/event/3E006557B9CD6226",
+"tm": "https://www.ticketmaster.co.uk/lightning-seeds-oxford-09-12-2027/event/3E006557B9CD6226",
+"gsrc": "tm"
+},
+{
 "title": "Peter Hook and The Light",
 "theatre": "O2 Academy Glasgow",
 "genre": "Music",
@@ -57994,16 +57980,6 @@
 "gsrc": "tm",
 "added": "2026-12-16",
 "tm": "https://www.ticketmaster.co.uk/the-big-christmas-sing-along-with-newcastle-upon-tyne-09-12-2027/event/3E00658ABCCE486C"
-},
-{
-"title": "The Lightning Seeds",
-"theatre": "O2 Academy Oxford",
-"genre": "Music",
-"start": "2027-12-09",
-"end": "2027-12-09",
-"url": "https://www.ticketmaster.co.uk/the-lightning-seeds-oxford-09-12-2027/event/3E006557B9CD6226",
-"tm": "https://www.ticketmaster.co.uk/the-lightning-seeds-oxford-09-12-2027/event/3E006557B9CD6226",
-"gsrc": "tm"
 },
 {
 "title": "The Nutcracker",
@@ -58199,6 +58175,16 @@
 "tm": "https://www.ticketmaster.co.uk/jimmy-carr-killing-jokes-venue-premium-york-16-12-2027/event/36006553D02D6C0F"
 },
 {
+"title": "Lightning Seeds",
+"theatre": "O2 Institute Birmingham",
+"genre": "Music",
+"start": "2027-12-16",
+"end": "2027-12-16",
+"url": "https://www.ticketmaster.co.uk/lightning-seeds-birmingham-16-12-2027/event/3E006557B4945C7F",
+"tm": "https://www.ticketmaster.co.uk/lightning-seeds-birmingham-16-12-2027/event/3E006557B4945C7F",
+"gsrc": "tm"
+},
+{
 "title": "Relaxed Performance: The Nutcracker",
 "theatre": "Edinburgh Festival Theatre",
 "genre": "Dance",
@@ -58216,16 +58202,6 @@
 "end": "2027-12-16",
 "url": "https://www.atgtickets.com/shows/snow-white-and-the-seven-dwarfs-pantomime-relaxed-performance/bristol-hippodrome/",
 "added": "2026-12-04"
-},
-{
-"title": "The Lightning Seeds",
-"theatre": "O2 Institute Birmingham",
-"genre": "Music",
-"start": "2027-12-16",
-"end": "2027-12-16",
-"url": "https://www.ticketmaster.co.uk/the-lightning-seeds-birmingham-16-12-2027/event/3E006557B4945C7F",
-"tm": "https://www.ticketmaster.co.uk/the-lightning-seeds-birmingham-16-12-2027/event/3E006557B4945C7F",
-"gsrc": "tm"
 },
 {
 "title": "A Ticket to Ride: Christmas Special",
@@ -59790,15 +59766,6 @@
 "url": "https://www.thenec.co.uk/events/interplas-2029/"
 },
 {
-"title": "Pete Williams & His Band - Afternoon Christmas Shindig",
-"theatre": "Hare And Hounds Kings Heath",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Birmingham/Hare-And-Hounds-Kings-Heath/Pete-Williams--His-Band---Afternoon-Christmas-Shindig/42483058/",
-"src": "skiddle"
-},
-{
 "title": "The Deadlians",
 "theatre": "Hare And Hounds Kings Heath",
 "genre": "Music",
@@ -60276,12 +60243,12 @@
 "src": "skiddle"
 },
 {
-"title": "Hot Box Blues Jam",
-"theatre": "Hot Box Live",
+"title": "Rhapsody in Blue by Candlelight",
+"theatre": "St Mary Le Strand",
 "genre": "Music",
-"start": "2026-12-20",
-"end": "2027-01-17",
-"url": "https://www.skiddle.com/whats-on/Chelmsford/Hot-Box-Live/Hot-Box-Blues-Jam/43167499/",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/London/St-Mary-Le-Strand/Rhapsody-in-Blue-by-Candlelight/42719230/",
 "src": "skiddle"
 },
 {
@@ -60411,6 +60378,15 @@
 "src": "skiddle"
 },
 {
+"title": "Hot Box Blues Jam",
+"theatre": "Hot Box Live",
+"genre": "Music",
+"start": "2027-01-17",
+"end": "2027-01-17",
+"url": "https://www.skiddle.com/whats-on/Chelmsford/Hot-Box-Live/Hot-Box-Blues-Jam/43167514/",
+"src": "skiddle"
+},
+{
 "title": "Battle Of The Bands Heat Four",
 "theatre": "Hot Box Live",
 "genre": "Music",
@@ -60501,15 +60477,6 @@
 "src": "skiddle"
 },
 {
-"title": "Michael Shafar: \"INAPPROPRIATE\" STAND UP COMEDY TOUR | Creatures",
-"theatre": "Creatures Comedy Club",
-"genre": "Comedy",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Manchester/Creatures-Comedy-Club/Michael-Shafar-INAPPROPRIATE-STAND-UP-COMEDY-TOUR--Creatures/42308871/",
-"src": "skiddle"
-},
-{
 "title": "Hatched|| Creatures Comedy Club",
 "theatre": "Creatures Comedy Club",
 "genre": "Comedy",
@@ -60541,7 +60508,7 @@
 "theatre": "Creatures Comedy Club",
 "genre": "Comedy",
 "start": "2026-12-22",
-"end": "2027-02-09",
+"end": "2027-02-23",
 "url": "https://www.skiddle.com/whats-on/Manchester/Creatures-Comedy-Club/Easy-Comedy--Creatures-Comedy-Club/42499074/",
 "src": "skiddle"
 },
@@ -60550,7 +60517,7 @@
 "theatre": "Creatures Comedy Club",
 "genre": "Comedy",
 "start": "2026-12-23",
-"end": "2027-02-10",
+"end": "2027-02-24",
 "url": "https://www.skiddle.com/whats-on/Manchester/Creatures-Comedy-Club/One-Pound-Comedy-Wednesday--Creatures-Comedy-Club/42501439/",
 "src": "skiddle"
 },
@@ -60870,6 +60837,15 @@
 "src": "skiddle"
 },
 {
+"title": "ABBAesque",
+"theatre": "Dolans Warehouse",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Ireland/Dolans-Warehouse/ABBAesque/43249435/",
+"src": "skiddle"
+},
+{
 "title": "David O'Doherty (comedy)",
 "theatre": "Dolans Warehouse",
 "genre": "Comedy",
@@ -61047,15 +61023,6 @@
 "start": "2027-02-18",
 "end": "2027-02-18",
 "url": "https://www.skiddle.com/whats-on/Milton-Keynes/MK11-LIVE-MUSIC-VENUE/MK11-Comedy-Nick-Helm/42737381/",
-"src": "skiddle"
-},
-{
-"title": "Popkids Milton Keynes - Christmas Wonderland",
-"theatre": "MK11 LIVE MUSIC VENUE",
-"genre": "Family",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Milton-Keynes/MK11-LIVE-MUSIC-VENUE/Popkids-Milton-Keynes---Christmas-Wonderland/42821743/",
 "src": "skiddle"
 },
 {
@@ -61536,15 +61503,6 @@
 "src": "skiddle"
 },
 {
-"title": "Sunday Night Comedy, 8PM, Covent Garden",
-"theatre": "JK Comedy Club Covent Garden",
-"genre": "Comedy",
-"start": "2026-12-20",
-"end": "2027-02-21",
-"url": "https://www.skiddle.com/whats-on/London/JK-Comedy-Club-Covent-Garden/Sunday-Night-Comedy-8PM-Covent-Garden/42714677/",
-"src": "skiddle"
-},
-{
 "title": "Monday Night Comedy, 8PM, Covent Garden",
 "theatre": "JK Comedy Club Covent Garden",
 "genre": "Comedy",
@@ -61558,7 +61516,7 @@
 "theatre": "JK Comedy Club Covent Garden",
 "genre": "Comedy",
 "start": "2026-12-22",
-"end": "2027-02-16",
+"end": "2027-02-23",
 "url": "https://www.skiddle.com/whats-on/London/JK-Comedy-Club-Covent-Garden/Tuesday-Night-Comedy-8PM-Covent-Garden/43122633/",
 "src": "skiddle"
 },
@@ -61569,6 +61527,15 @@
 "start": "2026-12-23",
 "end": "2027-02-17",
 "url": "https://www.skiddle.com/whats-on/London/JK-Comedy-Club-Covent-Garden/Wednesday-Night-Comedy-8PM-Covent-Garden/42715170/",
+"src": "skiddle"
+},
+{
+"title": "Sunday Night Comedy, 8PM, Covent Garden",
+"theatre": "JK Comedy Club Covent Garden",
+"genre": "Comedy",
+"start": "2026-12-27",
+"end": "2027-02-21",
+"url": "https://www.skiddle.com/whats-on/London/JK-Comedy-Club-Covent-Garden/Sunday-Night-Comedy-8PM-Covent-Garden/42714678/",
 "src": "skiddle"
 },
 {
@@ -61644,102 +61611,102 @@
 "src": "skiddle"
 },
 {
-"title": "Elvis Performed LIVE in Liverpool -Vegas Years Christmas Special",
-"theatre": "Camp And Furnace",
+"title": "JohnsysShots Presents: Dads club",
+"theatre": "The Jacaranda Club",
 "genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Elvis-Performed-LIVE-in-Liverpool--Vegas-Years-Christmas-Special/42700016/",
+"start": "2026-12-22",
+"end": "2026-12-22",
+"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/JohnsysShots-Presents-Dads-club/43161812/",
 "src": "skiddle"
 },
 {
-"title": "Madness, The Specials & Ian Dury performed LIVE in Liverpool!",
-"theatre": "Camp And Furnace",
+"title": "JohnsysShots Presents:",
+"theatre": "The Jacaranda Club",
 "genre": "Music",
-"start": "2027-01-09",
-"end": "2027-01-09",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Madness-The-Specials--Ian-Dury-performed-LIVE-in-Liverpool/42624623/",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/JohnsysShots-Presents/43223082/",
 "src": "skiddle"
 },
 {
-"title": "What's My Age Again?! - Emo & Pop Punk Night",
-"theatre": "Camp And Furnace",
+"title": "Jake Kijewski With Special Guests",
+"theatre": "The Jacaranda Club",
+"genre": "Music",
+"start": "2027-01-13",
+"end": "2027-01-13",
+"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Jake-Kijewski-With-Special-Guests/43208693/",
+"src": "skiddle"
+},
+{
+"title": "Yee Loi: Album Launch Show",
+"theatre": "The Jacaranda Club",
 "genre": "Music",
 "start": "2027-01-15",
-"end": "2027-01-16",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Whats-My-Age-Again---Emo--Pop-Punk-Night/43018969/",
+"end": "2027-01-15",
+"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Yee-Loi-Album-Launch-Show/43213554/",
 "src": "skiddle"
 },
 {
-"title": "Fleetwood Mac Preformed LIVE by the unforgetable Weetwood Mac",
-"theatre": "Camp And Furnace",
+"title": "Johnsysshots Presents: Monday at the Jac",
+"theatre": "The Jacaranda Club",
 "genre": "Music",
-"start": "2027-01-16",
-"end": "2027-01-16",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Fleetwood-Mac-Preformed-LIVE-by-the-unforgetable-Weetwood-Mac/42282288/",
+"start": "2027-01-18",
+"end": "2027-01-18",
+"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Johnsysshots-Presents-Monday-at-the-Jac/43365615/",
 "src": "skiddle"
 },
 {
-"title": "Songs For Ana",
-"theatre": "Camp And Furnace",
+"title": "García",
+"theatre": "The Jacaranda Club",
 "genre": "Music",
-"start": "2027-01-17",
-"end": "2027-01-17",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Songs-For-Ana/42751054/",
+"start": "2027-01-21",
+"end": "2027-01-21",
+"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Garca/43250962/",
 "src": "skiddle"
 },
 {
-"title": "James Marriott: Album Launch Show",
-"theatre": "Camp And Furnace",
+"title": "The Mercians: 'Author of My Own Misfortune' Album Launch",
+"theatre": "The Jacaranda Club",
 "genre": "Music",
-"start": "2027-01-19",
-"end": "2027-01-19",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/James-Marriott-Album-Launch-Show/43250861/",
+"start": "2027-01-25",
+"end": "2027-01-25",
+"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/The-Mercians-Author-of-My-Own-Misfortune-Album-Launch/42794491/",
 "src": "skiddle"
 },
 {
-"title": "The Human League performed LIVE in Liverpool",
-"theatre": "Camp And Furnace",
+"title": "Little Grandad: Album Launch Show",
+"theatre": "The Jacaranda Club",
 "genre": "Music",
-"start": "2027-01-22",
-"end": "2027-01-22",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/The-Human-League-performed-LIVE-in-Liverpool/42560652/",
+"start": "2027-01-26",
+"end": "2027-01-26",
+"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Little-Grandad-Album-Launch-Show/43021749/",
 "src": "skiddle"
 },
 {
-"title": "Arctic Monkeys performed LIVE in Liverpool",
-"theatre": "Camp And Furnace",
+"title": "Temeraire",
+"theatre": "The Jacaranda Club",
 "genre": "Music",
-"start": "2027-01-23",
-"end": "2027-01-23",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Arctic-Monkeys-performed-LIVE-in-Liverpool/43124411/",
+"start": "2027-01-28",
+"end": "2027-01-28",
+"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Temeraire/43250946/",
 "src": "skiddle"
 },
 {
-"title": "The Smiths performed LIVE at Camp and Furnace by The Smiths LTD",
-"theatre": "Camp And Furnace",
+"title": "Kowloons: Album Launch Show",
+"theatre": "The Jacaranda Club",
 "genre": "Music",
 "start": "2027-01-29",
 "end": "2027-01-29",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/The-Smiths-performed-LIVE-at-Camp-and-Furnace-by-The-Smiths-LTD/42447532/",
+"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Kowloons-Album-Launch-Show/43217641/",
 "src": "skiddle"
 },
 {
-"title": "Teach Rex LIVE @ LIVERPOOL - Camp and Furnace - 30th December",
-"theatre": "Camp And Furnace",
-"genre": "Family",
-"start": "2026-12-30",
-"end": "2026-12-30",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Teach-Rex-LIVE--LIVERPOOL---Camp-and-Furnace---30th-December/43162449/",
-"src": "skiddle"
-},
-{
-"title": "R&B Lovers - Saturday 30th January 2027- Camp & Furnace",
-"theatre": "Camp And Furnace",
-"genre": "Festival",
-"start": "2027-01-30",
-"end": "2027-01-30",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/RB-Lovers---Saturday-30th-January-2027--Camp--Furnace/43197024/",
+"title": "Adam Rowe: Acquiescence (WIP)",
+"theatre": "The Jacaranda Club",
+"genre": "Comedy",
+"start": "2027-01-06",
+"end": "2027-01-09",
+"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Adam-Rowe-Acquiescence-WIP/43257268/",
 "src": "skiddle"
 },
 {
@@ -61845,9 +61812,9 @@
 "title": "Amble: Live in Concert",
 "theatre": "TF Royal Hotel And Theatre",
 "genre": "Music",
-"start": "2026-12-20",
+"start": "2026-12-21",
 "end": "2026-12-21",
-"url": "https://www.skiddle.com/whats-on/Ireland/TF-Royal-Hotel-And-Theatre/Amble-Live-in-Concert/43119449/",
+"url": "https://www.skiddle.com/whats-on/Ireland/TF-Royal-Hotel-And-Theatre/Amble-Live-in-Concert/43119450/",
 "src": "skiddle"
 },
 {
@@ -61932,93 +61899,264 @@
 "src": "skiddle"
 },
 {
-"title": "JohnsysShots Presents: Dads club",
-"theatre": "The Jacaranda Club",
+"title": "The Springsteen Sessions",
+"theatre": "The Ferry",
 "genre": "Music",
-"start": "2026-12-22",
-"end": "2026-12-22",
-"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/JohnsysShots-Presents-Dads-club/43161812/",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/The-Springsteen-Sessions/42520540/",
 "src": "skiddle"
 },
 {
-"title": "JohnsysShots Presents:",
-"theatre": "The Jacaranda Club",
+"title": "The Hogmanay Ceilidh",
+"theatre": "The Ferry",
 "genre": "Music",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/JohnsysShots-Presents/43223082/",
+"start": "2026-12-31",
+"end": "2027-01-01",
+"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/The-Hogmanay-Ceilidh/42490324/",
 "src": "skiddle"
 },
 {
-"title": "Jake Kijewski With Special Guests",
-"theatre": "The Jacaranda Club",
+"title": "Hotel Caledonia - A Tribute to The Eagles",
+"theatre": "The Ferry",
 "genre": "Music",
-"start": "2027-01-13",
-"end": "2027-01-13",
-"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Jake-Kijewski-With-Special-Guests/43208693/",
+"start": "2027-01-08",
+"end": "2027-01-08",
+"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/Hotel-Caledonia---A-Tribute-to-The-Eagles/43194269/",
 "src": "skiddle"
 },
 {
-"title": "Yee Loi: Album Launch Show",
-"theatre": "The Jacaranda Club",
+"title": "Fleetwood Max",
+"theatre": "The Ferry",
+"genre": "Music",
+"start": "2027-01-09",
+"end": "2027-01-09",
+"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/Fleetwood-Max/43194272/",
+"src": "skiddle"
+},
+{
+"title": "A Night of Lionel Richie & Motown Classics",
+"theatre": "The Ferry",
 "genre": "Music",
 "start": "2027-01-15",
 "end": "2027-01-15",
-"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Yee-Loi-Album-Launch-Show/43213554/",
+"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/A-Night-of-Lionel-Richie--Motown-Classics/43194277/",
 "src": "skiddle"
 },
 {
-"title": "Johnsysshots Presents: Monday at the Jac",
-"theatre": "The Jacaranda Club",
+"title": "Dignity - The Deacon Blue Experience",
+"theatre": "The Ferry",
 "genre": "Music",
-"start": "2027-01-18",
-"end": "2027-01-18",
-"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Johnsysshots-Presents-Monday-at-the-Jac/43365615/",
+"start": "2027-01-16",
+"end": "2027-01-16",
+"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/Dignity---The-Deacon-Blue-Experience/43195002/",
 "src": "skiddle"
 },
 {
-"title": "García",
-"theatre": "The Jacaranda Club",
+"title": "Freddie Mercury Tribute Night",
+"theatre": "The Ferry",
 "genre": "Music",
-"start": "2027-01-21",
-"end": "2027-01-21",
-"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Garca/43250962/",
+"start": "2027-01-22",
+"end": "2027-01-22",
+"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/Freddie-Mercury-Tribute-Night/43200171/",
 "src": "skiddle"
 },
 {
-"title": "The Mercians: 'Author of My Own Misfortune' Album Launch",
-"theatre": "The Jacaranda Club",
+"title": "Glam Rock Party with 'BlockBustarz'",
+"theatre": "The Ferry",
 "genre": "Music",
-"start": "2027-01-25",
-"end": "2027-01-25",
-"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/The-Mercians-Author-of-My-Own-Misfortune-Album-Launch/42794491/",
+"start": "2027-01-23",
+"end": "2027-01-23",
+"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/Glam-Rock-Party-with-BlockBustarz/43200553/",
 "src": "skiddle"
 },
 {
-"title": "Little Grandad: Album Launch Show",
-"theatre": "The Jacaranda Club",
+"title": "Robbie Williams Tribute Show",
+"theatre": "The Ferry",
 "genre": "Music",
-"start": "2027-01-26",
-"end": "2027-01-26",
-"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Little-Grandad-Album-Launch-Show/43021749/",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/Robbie-Williams-Tribute-Show/41982005/",
 "src": "skiddle"
 },
 {
-"title": "Temeraire",
-"theatre": "The Jacaranda Club",
+"title": "70's & 80's Party Afternoon",
+"theatre": "The Ferry",
 "genre": "Music",
-"start": "2027-01-28",
-"end": "2027-01-28",
-"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Temeraire/43250946/",
+"start": "2027-01-30",
+"end": "2027-01-30",
+"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/70s--80s-Party-Afternoon/43157928/",
 "src": "skiddle"
 },
 {
-"title": "Adam Rowe: Acquiescence (WIP)",
-"theatre": "The Jacaranda Club",
-"genre": "Comedy",
-"start": "2027-01-06",
+"title": "Madness, The Specials & Ian Dury performed LIVE in Liverpool!",
+"theatre": "Camp And Furnace",
+"genre": "Music",
+"start": "2027-01-09",
 "end": "2027-01-09",
-"url": "https://www.skiddle.com/whats-on/Liverpool/The-Jacaranda-Club/Adam-Rowe-Acquiescence-WIP/43257268/",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Madness-The-Specials--Ian-Dury-performed-LIVE-in-Liverpool/42624623/",
+"src": "skiddle"
+},
+{
+"title": "What's My Age Again?! - Emo & Pop Punk Night",
+"theatre": "Camp And Furnace",
+"genre": "Music",
+"start": "2027-01-15",
+"end": "2027-01-16",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Whats-My-Age-Again---Emo--Pop-Punk-Night/43018969/",
+"src": "skiddle"
+},
+{
+"title": "Fleetwood Mac Preformed LIVE by the unforgetable Weetwood Mac",
+"theatre": "Camp And Furnace",
+"genre": "Music",
+"start": "2027-01-16",
+"end": "2027-01-16",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Fleetwood-Mac-Preformed-LIVE-by-the-unforgetable-Weetwood-Mac/42282288/",
+"src": "skiddle"
+},
+{
+"title": "Songs For Ana",
+"theatre": "Camp And Furnace",
+"genre": "Music",
+"start": "2027-01-17",
+"end": "2027-01-17",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Songs-For-Ana/42751054/",
+"src": "skiddle"
+},
+{
+"title": "James Marriott: Album Launch Show",
+"theatre": "Camp And Furnace",
+"genre": "Music",
+"start": "2027-01-19",
+"end": "2027-01-19",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/James-Marriott-Album-Launch-Show/43250861/",
+"src": "skiddle"
+},
+{
+"title": "The Human League performed LIVE in Liverpool",
+"theatre": "Camp And Furnace",
+"genre": "Music",
+"start": "2027-01-22",
+"end": "2027-01-22",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/The-Human-League-performed-LIVE-in-Liverpool/42560652/",
+"src": "skiddle"
+},
+{
+"title": "Arctic Monkeys performed LIVE in Liverpool",
+"theatre": "Camp And Furnace",
+"genre": "Music",
+"start": "2027-01-23",
+"end": "2027-01-23",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Arctic-Monkeys-performed-LIVE-in-Liverpool/43124411/",
+"src": "skiddle"
+},
+{
+"title": "The Smiths performed LIVE at Camp and Furnace by The Smiths LTD",
+"theatre": "Camp And Furnace",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/The-Smiths-performed-LIVE-at-Camp-and-Furnace-by-The-Smiths-LTD/42447532/",
+"src": "skiddle"
+},
+{
+"title": "Teach Rex LIVE @ LIVERPOOL - Camp and Furnace - 30th December",
+"theatre": "Camp And Furnace",
+"genre": "Family",
+"start": "2026-12-30",
+"end": "2026-12-30",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/Teach-Rex-LIVE--LIVERPOOL---Camp-and-Furnace---30th-December/43162449/",
+"src": "skiddle"
+},
+{
+"title": "R&B Lovers - Saturday 30th January 2027- Camp & Furnace",
+"theatre": "Camp And Furnace",
+"genre": "Festival",
+"start": "2027-01-30",
+"end": "2027-01-30",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Camp-And-Furnace/RB-Lovers---Saturday-30th-January-2027--Camp--Furnace/43197024/",
+"src": "skiddle"
+},
+{
+"title": "The Rollin' Stoned",
+"theatre": "The Boom Boom Club",
+"genre": "Music",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/The-Rollin-Stoned/42806997/",
+"src": "skiddle"
+},
+{
+"title": "Electric Live Orchestra: The Ultimate Tribute To ELO",
+"theatre": "The Boom Boom Club",
+"genre": "Music",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/Electric-Live-Orchestra-The-Ultimate-Tribute-To-ELO/42806999/",
+"src": "skiddle"
+},
+{
+"title": "STUDIO 54: A Celebration of 70s Disco",
+"theatre": "The Boom Boom Club",
+"genre": "Music",
+"start": "2026-12-29",
+"end": "2026-12-29",
+"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/STUDIO-54-A-Celebration-of-70s-Disco/42807000/",
+"src": "skiddle"
+},
+{
+"title": "Fleetwood Bac",
+"theatre": "The Boom Boom Club",
+"genre": "Music",
+"start": "2026-12-30",
+"end": "2026-12-30",
+"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/Fleetwood-Bac/42807002/",
+"src": "skiddle"
+},
+{
+"title": "Thunderstruck: The Ultimate ACDC Experience",
+"theatre": "The Boom Boom Club",
+"genre": "Music",
+"start": "2027-01-08",
+"end": "2027-01-08",
+"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/Thunderstruck-The-Ultimate-ACDC-Experience/43017728/",
+"src": "skiddle"
+},
+{
+"title": "No Jacket Required: The Phil Collins Tribute",
+"theatre": "The Boom Boom Club",
+"genre": "Music",
+"start": "2027-01-15",
+"end": "2027-01-15",
+"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/No-Jacket-Required-The-Phil-Collins-Tribute/43117444/",
+"src": "skiddle"
+},
+{
+"title": "The Specialised: A Tribute to The Specials",
+"theatre": "The Boom Boom Club",
+"genre": "Music",
+"start": "2027-01-22",
+"end": "2027-01-22",
+"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/The-Specialised-A-Tribute-to-The-Specials/43117446/",
+"src": "skiddle"
+},
+{
+"title": "Gimme! Gimmie! Gimmie! A Celebration of ABBA",
+"theatre": "The Boom Boom Club",
+"genre": "Music",
+"start": "2027-01-22",
+"end": "2027-01-22",
+"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/Gimme-Gimmie-Gimmie-A-Celebration-of-ABBA/43387137/",
+"src": "skiddle"
+},
+{
+"title": "Bringing On Back the 60's with The New Amen Corner",
+"theatre": "The Boom Boom Club",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/Bringing-On-Back-the-60s-with-The-New-Amen-Corner/43117448/",
 "src": "skiddle"
 },
 {
@@ -62256,150 +62394,6 @@
 "src": "skiddle"
 },
 {
-"title": "The Rollin' Stoned",
-"theatre": "The Boom Boom Club",
-"genre": "Music",
-"start": "2026-12-27",
-"end": "2026-12-27",
-"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/The-Rollin-Stoned/42806997/",
-"src": "skiddle"
-},
-{
-"title": "Electric Live Orchestra: The Ultimate Tribute To ELO",
-"theatre": "The Boom Boom Club",
-"genre": "Music",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/Electric-Live-Orchestra-The-Ultimate-Tribute-To-ELO/42806999/",
-"src": "skiddle"
-},
-{
-"title": "STUDIO 54: A Celebration of 70s Disco",
-"theatre": "The Boom Boom Club",
-"genre": "Music",
-"start": "2026-12-29",
-"end": "2026-12-29",
-"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/STUDIO-54-A-Celebration-of-70s-Disco/42807000/",
-"src": "skiddle"
-},
-{
-"title": "Fleetwood Bac",
-"theatre": "The Boom Boom Club",
-"genre": "Music",
-"start": "2026-12-30",
-"end": "2026-12-30",
-"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/Fleetwood-Bac/42807002/",
-"src": "skiddle"
-},
-{
-"title": "Thunderstruck: The Ultimate ACDC Experience",
-"theatre": "The Boom Boom Club",
-"genre": "Music",
-"start": "2027-01-08",
-"end": "2027-01-08",
-"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/Thunderstruck-The-Ultimate-ACDC-Experience/43017728/",
-"src": "skiddle"
-},
-{
-"title": "No Jacket Required: The Phil Collins Tribute",
-"theatre": "The Boom Boom Club",
-"genre": "Music",
-"start": "2027-01-15",
-"end": "2027-01-15",
-"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/No-Jacket-Required-The-Phil-Collins-Tribute/43117444/",
-"src": "skiddle"
-},
-{
-"title": "The Specialised: A Tribute to The Specials",
-"theatre": "The Boom Boom Club",
-"genre": "Music",
-"start": "2027-01-22",
-"end": "2027-01-22",
-"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/The-Specialised-A-Tribute-to-The-Specials/43117446/",
-"src": "skiddle"
-},
-{
-"title": "Bringing On Back the 60's with The New Amen Corner",
-"theatre": "The Boom Boom Club",
-"genre": "Music",
-"start": "2027-01-29",
-"end": "2027-01-29",
-"url": "https://www.skiddle.com/whats-on/Sutton/The-Boom-Boom-Club/Bringing-On-Back-the-60s-with-The-New-Amen-Corner/43117448/",
-"src": "skiddle"
-},
-{
-"title": "The Springsteen Sessions",
-"theatre": "The Ferry",
-"genre": "Music",
-"start": "2026-12-27",
-"end": "2026-12-27",
-"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/The-Springsteen-Sessions/42520540/",
-"src": "skiddle"
-},
-{
-"title": "The Hogmanay Ceilidh",
-"theatre": "The Ferry",
-"genre": "Music",
-"start": "2026-12-31",
-"end": "2027-01-01",
-"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/The-Hogmanay-Ceilidh/42490324/",
-"src": "skiddle"
-},
-{
-"title": "Hotel Caledonia - A Tribute to The Eagles",
-"theatre": "The Ferry",
-"genre": "Music",
-"start": "2027-01-08",
-"end": "2027-01-08",
-"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/Hotel-Caledonia---A-Tribute-to-The-Eagles/43194269/",
-"src": "skiddle"
-},
-{
-"title": "Fleetwood Max",
-"theatre": "The Ferry",
-"genre": "Music",
-"start": "2027-01-09",
-"end": "2027-01-09",
-"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/Fleetwood-Max/43194272/",
-"src": "skiddle"
-},
-{
-"title": "A Night of Lionel Richie & Motown Classics",
-"theatre": "The Ferry",
-"genre": "Music",
-"start": "2027-01-15",
-"end": "2027-01-15",
-"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/A-Night-of-Lionel-Richie--Motown-Classics/43194277/",
-"src": "skiddle"
-},
-{
-"title": "Dignity - The Deacon Blue Experience",
-"theatre": "The Ferry",
-"genre": "Music",
-"start": "2027-01-16",
-"end": "2027-01-16",
-"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/Dignity---The-Deacon-Blue-Experience/43195002/",
-"src": "skiddle"
-},
-{
-"title": "Freddie Mercury Tribute Night",
-"theatre": "The Ferry",
-"genre": "Music",
-"start": "2027-01-22",
-"end": "2027-01-22",
-"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/Freddie-Mercury-Tribute-Night/43200171/",
-"src": "skiddle"
-},
-{
-"title": "Glam Rock Party with 'BlockBustarz'",
-"theatre": "The Ferry",
-"genre": "Music",
-"start": "2027-01-23",
-"end": "2027-01-23",
-"url": "https://www.skiddle.com/whats-on/Glasgow/The-Ferry/Glam-Rock-Party-with-BlockBustarz/43200553/",
-"src": "skiddle"
-},
-{
 "title": "Blinked 182 & The Sum Is 41",
 "theatre": "New Cross Inn",
 "genre": "Music",
@@ -62544,6 +62538,78 @@
 "src": "skiddle"
 },
 {
+"title": "CATSEYE | HMV Empire, Coventry",
+"theatre": "HMV EMPIRE COVENTRY",
+"genre": "Music",
+"start": "2027-01-10",
+"end": "2027-01-10",
+"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/CATSEYE--HMV-Empire-Coventry/42711543/",
+"src": "skiddle"
+},
+{
+"title": "Catseye (Katseye Exp)",
+"theatre": "HMV EMPIRE COVENTRY",
+"genre": "Music",
+"start": "2027-01-10",
+"end": "2027-01-10",
+"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/Catseye-Katseye-Exp/43160345/",
+"src": "skiddle"
+},
+{
+"title": "Afternoon Of Country",
+"theatre": "HMV EMPIRE COVENTRY",
+"genre": "Music",
+"start": "2027-01-16",
+"end": "2027-01-16",
+"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/Afternoon-Of-Country/43243788/",
+"src": "skiddle"
+},
+{
+"title": "BRUCE FOXTON '50 years of The Jam'",
+"theatre": "HMV EMPIRE COVENTRY",
+"genre": "Music",
+"start": "2027-01-22",
+"end": "2027-01-22",
+"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/BRUCE-FOXTON-50-years-of-The-Jam/43056942/",
+"src": "skiddle"
+},
+{
+"title": "Bruce Foxton: 50 Years Of The Jam Tour",
+"theatre": "HMV EMPIRE COVENTRY",
+"genre": "Music",
+"start": "2027-01-22",
+"end": "2027-01-22",
+"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/Bruce-Foxton-50-Years-Of-The-Jam-Tour/43243820/",
+"src": "skiddle"
+},
+{
+"title": "SKAMANIA Festival 2027",
+"theatre": "HMV EMPIRE COVENTRY",
+"genre": "Music",
+"start": "2027-01-30",
+"end": "2027-01-30",
+"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/SKAMANIA-Festival-2027/41947222/",
+"src": "skiddle"
+},
+{
+"title": "Blackstar Amped Weekender",
+"theatre": "HMV EMPIRE COVENTRY",
+"genre": "Festival",
+"start": "2027-01-08",
+"end": "2027-01-09",
+"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/Blackstar-Amped-Weekender/43383516/",
+"src": "skiddle"
+},
+{
+"title": "Hella Rock Festival 2027",
+"theatre": "HMV EMPIRE COVENTRY",
+"genre": "Festival",
+"start": "2027-09-03",
+"end": "2027-09-04",
+"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/Hella-Rock-Festival-2027/43384785/",
+"src": "skiddle"
+},
+{
 "title": "Stand Up Comedy Southampton",
 "theatre": "The Attic Southampton",
 "genre": "Comedy",
@@ -62616,75 +62682,75 @@
 "src": "skiddle"
 },
 {
-"title": "The Big Christmas Show Presented by Insane Productions",
-"theatre": "Frostfyr Festival   Spiegeltent",
-"genre": "Play",
-"start": "2026-12-21",
-"end": "2026-12-23",
-"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/The-Big-Christmas-Show-Presented-by-Insane-Productions/43125476/",
+"title": "Open Casket",
+"theatre": "The Wardrobe",
+"genre": "Comedy",
+"start": "2027-01-26",
+"end": "2027-01-26",
+"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/Open-Casket/43384840/",
 "src": "skiddle"
 },
 {
-"title": "Christmas Princess Magic - A Live Tribute Show",
-"theatre": "Frostfyr Festival   Spiegeltent",
-"genre": "Family",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/Christmas-Princess-Magic---A-Live-Tribute-Show/43053875/",
+"title": "Geoff Norcott & Friends",
+"theatre": "The Wardrobe",
+"genre": "Comedy",
+"start": "2027-01-28",
+"end": "2027-01-28",
+"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/Geoff-Norcott--Friends/42607452/",
 "src": "skiddle"
 },
 {
-"title": "An Afternoon with Santa at Frostfyr’s Spiegeltent",
-"theatre": "Frostfyr Festival   Spiegeltent",
-"genre": "Family",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/An-Afternoon-with-Santa-at-Frostfyrs-Spiegeltent/43365177/",
+"title": "Double Trouble : Richard Blackwood & Tommy Sandhu in Leeds",
+"theatre": "The Wardrobe",
+"genre": "Comedy",
+"start": "2027-02-07",
+"end": "2027-02-07",
+"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/Double-Trouble--Richard-Blackwood--Tommy-Sandhu-in-Leeds/43170429/",
 "src": "skiddle"
 },
 {
-"title": "Elf Extravaganza!",
-"theatre": "Frostfyr Festival   Spiegeltent",
-"genre": "Family",
-"start": "2026-12-21",
-"end": "2026-12-21",
-"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/Elf-Extravaganza/43053804/",
+"title": "COBO : Comedy Shutdown - Leeds",
+"theatre": "The Wardrobe",
+"genre": "Comedy",
+"start": "2027-02-07",
+"end": "2027-02-07",
+"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/COBO--Comedy-Shutdown---Leeds/43261917/",
 "src": "skiddle"
 },
 {
-"title": "Be Oor Guest! - An Interactive Fairytale Tribute Pantomime",
-"theatre": "Frostfyr Festival   Spiegeltent",
-"genre": "Family",
-"start": "2026-12-21",
-"end": "2026-12-23",
-"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/Be-Oor-Guest---An-Interactive-Fairytale-Tribute-Pantomime/43053880/",
+"title": "COBO : Comedy Shutdown in Leeds",
+"theatre": "The Wardrobe",
+"genre": "Comedy",
+"start": "2027-02-07",
+"end": "2027-02-07",
+"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/COBO--Comedy-Shutdown-in-Leeds/43170433/",
 "src": "skiddle"
 },
 {
-"title": "An Evening with Santa at Frostfyr’s Spiegeltent",
-"theatre": "Frostfyr Festival   Spiegeltent",
-"genre": "Family",
-"start": "2026-12-21",
-"end": "2026-12-23",
-"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/An-Evening-with-Santa-at-Frostfyrs-Spiegeltent/43057487/",
+"title": "Sandro Ford",
+"theatre": "The Wardrobe",
+"genre": "Comedy",
+"start": "2027-02-11",
+"end": "2027-02-11",
+"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/Sandro-Ford/42570126/",
 "src": "skiddle"
 },
 {
-"title": "Festive Mischief - An Interactive Christmas Tribute Party",
-"theatre": "Frostfyr Festival   Spiegeltent",
-"genre": "Family",
-"start": "2026-12-22",
-"end": "2026-12-22",
-"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/Festive-Mischief---An-Interactive-Christmas-Tribute-Party/43053805/",
+"title": "Ray O'Leary",
+"theatre": "The Wardrobe",
+"genre": "Comedy",
+"start": "2027-02-21",
+"end": "2027-02-21",
+"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/Ray-OLeary/42832752/",
 "src": "skiddle"
 },
 {
-"title": "Ice Queen & Friends - An Interactive Tribute Party",
-"theatre": "Frostfyr Festival   Spiegeltent",
-"genre": "Family",
-"start": "2026-12-23",
-"end": "2026-12-23",
-"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/Ice-Queen--Friends---An-Interactive-Tribute-Party/43053807/",
+"title": "Hayley Ellis: Stop Showing Off In Front Of Your Mates",
+"theatre": "The Wardrobe",
+"genre": "Comedy",
+"start": "2027-02-24",
+"end": "2027-02-24",
+"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/Hayley-Ellis-Stop-Showing-Off-In-Front-Of-Your-Mates/42697167/",
 "src": "skiddle"
 },
 {
@@ -62832,12 +62898,138 @@
 "src": "skiddle"
 },
 {
-"title": "Tom Hingley (Ex-Inspiral Carpets)",
+"title": "Andy Crofts [full band] + Fallow Valley",
+"theatre": "The Black Prince",
+"genre": "Music",
+"start": "2026-12-20",
+"end": "2026-12-20",
+"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Andy-Crofts-full-band--Fallow-Valley/42720560/",
+"src": "skiddle"
+},
+{
+"title": "Return Of The Mac [Fleetwood Mac tribute] MATINEE SHOW",
+"theatre": "The Black Prince",
+"genre": "Music",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Return-Of-The-Mac-Fleetwood-Mac-tribute-MATINEE-SHOW/43027929/",
+"src": "skiddle"
+},
+{
+"title": "Return Of The Mac [Fleetwood Mac tribute] EVENING SHOW",
+"theatre": "The Black Prince",
+"genre": "Music",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Return-Of-The-Mac-Fleetwood-Mac-tribute-EVENING-SHOW/43028005/",
+"src": "skiddle"
+},
+{
+"title": "Witch Fever + TNL VZN [IVW]",
+"theatre": "The Black Prince",
+"genre": "Music",
+"start": "2027-01-27",
+"end": "2027-01-27",
+"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Witch-Fever--TNL-VZN-IVW/43169498/",
+"src": "skiddle"
+},
+{
+"title": "Kanadia + Fountain [IVW]",
+"theatre": "The Black Prince",
+"genre": "Music",
+"start": "2027-01-28",
+"end": "2027-01-28",
+"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Kanadia--Fountain-IVW/43205513/",
+"src": "skiddle"
+},
+{
+"title": "Courtney Hadwin + Mindsigh [IVW]",
+"theatre": "The Black Prince",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Courtney-Hadwin--Mindsigh-IVW/43017875/",
+"src": "skiddle"
+},
+{
+"title": "Popkids Northampton - Christmas Wonderland",
+"theatre": "The Black Prince",
+"genre": "Family",
+"start": "2026-12-22",
+"end": "2026-12-22",
+"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Popkids-Northampton---Christmas-Wonderland/42821736/",
+"src": "skiddle"
+},
+{
+"title": "The Fillers",
+"theatre": "The Flowerpot",
+"genre": "Music",
+"start": "2026-12-20",
+"end": "2026-12-20",
+"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/The-Fillers/42581817/",
+"src": "skiddle"
+},
+{
+"title": "Fleetwood Bac",
+"theatre": "The Flowerpot",
+"genre": "Music",
+"start": "2026-12-22",
+"end": "2026-12-23",
+"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/Fleetwood-Bac/42580964/",
+"src": "skiddle"
+},
+{
+"title": "R.E.M. by Stipe",
+"theatre": "The Flowerpot",
+"genre": "Music",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/REM-by-Stipe/42534105/",
+"src": "skiddle"
+},
+{
+"title": "Electrik Live Orchestra",
+"theatre": "The Flowerpot",
+"genre": "Music",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/Electrik-Live-Orchestra/42263795/",
+"src": "skiddle"
+},
+{
+"title": "Flash: A Tribute To Queen",
+"theatre": "The Flowerpot",
+"genre": "Music",
+"start": "2026-12-29",
+"end": "2026-12-30",
+"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/Flash-A-Tribute-To-Queen/42585358/",
+"src": "skiddle"
+},
+{
+"title": "Aynsley Lister",
+"theatre": "The Flowerpot",
+"genre": "Music",
+"start": "2027-01-28",
+"end": "2027-01-28",
+"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/Aynsley-Lister/43255290/",
+"src": "skiddle"
+},
+{
+"title": "Foo Fighters GB",
+"theatre": "The Flowerpot",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/Foo-Fighters-GB/42727150/",
+"src": "skiddle"
+},
+{
+"title": "Tom Hingley (Ex-Inspiral Carpets) + Matt Gallagher & guests",
 "theatre": "The Ferret",
 "genre": "Music",
 "start": "2026-12-23",
 "end": "2026-12-23",
-"url": "https://www.skiddle.com/whats-on/Preston/The-Ferret/Tom-Hingley-Ex-Inspiral-Carpets/43365175/",
+"url": "https://www.skiddle.com/whats-on/Preston/The-Ferret/Tom-Hingley-Ex-Inspiral-Carpets--Matt-Gallagher--guests/43365175/",
 "src": "skiddle"
 },
 {
@@ -62935,7 +63127,7 @@
 "theatre": "Old Fire Station",
 "genre": "Comedy",
 "start": "2027-01-21",
-"end": "2027-01-21",
+"end": "2027-02-24",
 "url": "https://www.skiddle.com/whats-on/Carlisle/Old-Fire-Station/Connor-Burns-Flow/42604001/",
 "src": "skiddle"
 },
@@ -62955,69 +63147,6 @@
 "start": "2027-02-18",
 "end": "2027-02-18",
 "url": "https://www.skiddle.com/whats-on/Carlisle/Old-Fire-Station/Carl-Hutchinson-Fine-Whine/42349767/",
-"src": "skiddle"
-},
-{
-"title": "Mehfil Masti : New Years Special in Birmingham",
-"theatre": "The Glee Club",
-"genre": "Music",
-"start": "2027-01-02",
-"end": "2027-01-02",
-"url": "https://www.skiddle.com/whats-on/Birmingham/The-Glee-Club/Mehfil-Masti--New-Years-Special-in-Birmingham/43205354/",
-"src": "skiddle"
-},
-{
-"title": "Bring The Laughter Christmas Special Birmingham",
-"theatre": "The Glee Club",
-"genre": "Comedy",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Birmingham/The-Glee-Club/Bring-The-Laughter-Christmas-Special-Birmingham/43045287/",
-"src": "skiddle"
-},
-{
-"title": "LOL : Ladies Of Laughter Birmingham",
-"theatre": "The Glee Club",
-"genre": "Comedy",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Birmingham/The-Glee-Club/LOL--Ladies-Of-Laughter-Birmingham/43157844/",
-"src": "skiddle"
-},
-{
-"title": "Triple Threat: Christmas Special in Birmingham",
-"theatre": "The Glee Club",
-"genre": "Comedy",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"url": "https://www.skiddle.com/whats-on/Birmingham/The-Glee-Club/Triple-Threat-Christmas-Special-in-Birmingham/43363797/",
-"src": "skiddle"
-},
-{
-"title": "Tommy Sandhu : Asking For Trouble Crowd Work Show in Birmingham",
-"theatre": "The Glee Club",
-"genre": "Comedy",
-"start": "2027-01-02",
-"end": "2027-01-02",
-"url": "https://www.skiddle.com/whats-on/Birmingham/The-Glee-Club/Tommy-Sandhu--Asking-For-Trouble-Crowd-Work-Show-in-Birmingham/43363826/",
-"src": "skiddle"
-},
-{
-"title": "Aatif Nawaz: AATIFicial Intelligence Birmingham",
-"theatre": "The Glee Club",
-"genre": "Comedy",
-"start": "2027-01-23",
-"end": "2027-01-23",
-"url": "https://www.skiddle.com/whats-on/Birmingham/The-Glee-Club/Aatif-Nawaz-AATIFicial-Intelligence-Birmingham/42713830/",
-"src": "skiddle"
-},
-{
-"title": "COBO : Comedy Shutdown in Birmingham",
-"theatre": "The Glee Club",
-"genre": "Comedy",
-"start": "2027-01-24",
-"end": "2027-01-24",
-"url": "https://www.skiddle.com/whats-on/Birmingham/The-Glee-Club/COBO--Comedy-Shutdown-in-Birmingham/43365063/",
 "src": "skiddle"
 },
 {
@@ -63210,69 +63339,6 @@
 "src": "skiddle"
 },
 {
-"title": "CATSEYE | HMV Empire, Coventry",
-"theatre": "HMV EMPIRE COVENTRY",
-"genre": "Music",
-"start": "2027-01-10",
-"end": "2027-01-10",
-"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/CATSEYE--HMV-Empire-Coventry/42711543/",
-"src": "skiddle"
-},
-{
-"title": "Catseye (Katseye Exp)",
-"theatre": "HMV EMPIRE COVENTRY",
-"genre": "Music",
-"start": "2027-01-10",
-"end": "2027-01-10",
-"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/Catseye-Katseye-Exp/43160345/",
-"src": "skiddle"
-},
-{
-"title": "Afternoon Of Country",
-"theatre": "HMV EMPIRE COVENTRY",
-"genre": "Music",
-"start": "2027-01-16",
-"end": "2027-01-16",
-"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/Afternoon-Of-Country/43243788/",
-"src": "skiddle"
-},
-{
-"title": "BRUCE FOXTON '50 years of The Jam'",
-"theatre": "HMV EMPIRE COVENTRY",
-"genre": "Music",
-"start": "2027-01-22",
-"end": "2027-01-22",
-"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/BRUCE-FOXTON-50-years-of-The-Jam/43056942/",
-"src": "skiddle"
-},
-{
-"title": "Bruce Foxton: 50 Years Of The Jam Tour",
-"theatre": "HMV EMPIRE COVENTRY",
-"genre": "Music",
-"start": "2027-01-22",
-"end": "2027-01-22",
-"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/Bruce-Foxton-50-Years-Of-The-Jam-Tour/43243820/",
-"src": "skiddle"
-},
-{
-"title": "Blackstar Amped Weekender",
-"theatre": "HMV EMPIRE COVENTRY",
-"genre": "Festival",
-"start": "2027-01-08",
-"end": "2027-01-09",
-"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/Blackstar-Amped-Weekender/43383516/",
-"src": "skiddle"
-},
-{
-"title": "Hella Rock Festival 2027",
-"theatre": "HMV EMPIRE COVENTRY",
-"genre": "Festival",
-"start": "2027-09-03",
-"end": "2027-09-04",
-"url": "https://www.skiddle.com/whats-on/Coventry/HMV-EMPIRE-COVENTRY/Hella-Rock-Festival-2027/43384785/",
-"src": "skiddle"
-},
-{
 "title": "The Amigos",
 "theatre": "University Concert Hall Limerick Eire",
 "genre": "Music",
@@ -63399,12 +63465,66 @@
 "src": "skiddle"
 },
 {
-"title": "SUN 6:30PM: (Includes free drink)",
-"theatre": "City Comedy CLub | Trapeze Bar",
-"genre": "Comedy",
-"start": "2026-12-20",
-"end": "2026-12-27",
-"url": "https://www.skiddle.com/whats-on/London/City-Comedy-CLub-%7C-Trapeze-Bar/SUN-630PM-Includes-free-drink/42305694/",
+"title": "CATSEYE | Freight Island, Newcastle",
+"theatre": "Freight Island Newcastle",
+"genre": "Music",
+"start": "2027-01-30",
+"end": "2027-01-30",
+"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/CATSEYE--Freight-Island-Newcastle/42711548/",
+"src": "skiddle"
+},
+{
+"title": "Back To The 90s - Indoor Festival - Freight Island Newcastle",
+"theatre": "Freight Island Newcastle",
+"genre": "Festival",
+"start": "2027-03-06",
+"end": "2027-03-07",
+"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/Back-To-The-90s---Indoor-Festival---Freight-Island-Newcastle/43197062/",
+"src": "skiddle"
+},
+{
+"title": "Cowgirl Country - Newcastle - Country Music Dayparty!",
+"theatre": "Freight Island Newcastle",
+"genre": "Festival",
+"start": "2027-03-13",
+"end": "2027-03-13",
+"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/Cowgirl-Country---Newcastle----Country-Music-Dayparty/43190885/",
+"src": "skiddle"
+},
+{
+"title": "AllDay Musicals - Sat 10th April - Freight Island Newcastle",
+"theatre": "Freight Island Newcastle",
+"genre": "Festival",
+"start": "2027-04-10",
+"end": "2027-04-10",
+"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/AllDay-Musicals---Sat-10th-April---Freight-Island-Newcastle/43275188/",
+"src": "skiddle"
+},
+{
+"title": "OVER 30's CLUB - Summer Festival - Newcastle - Freight Island",
+"theatre": "Freight Island Newcastle",
+"genre": "Festival",
+"start": "2027-05-29",
+"end": "2027-05-29",
+"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/OVER-30s-CLUB---Summer-Festival---Newcastle---Freight-Island/43230757/",
+"src": "skiddle"
+},
+{
+"title": "R&B Lovers - Summer Outdoor Festival - Freight Island Newcastle",
+"theatre": "Freight Island Newcastle",
+"genre": "Festival",
+"start": "2027-06-26",
+"end": "2027-06-26",
+"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/RB-Lovers---Summer-Outdoor-Festival---Freight-Island-Newcastle/43256924/",
+"src": "skiddle"
+},
+{
+"title": "Allday Indie Outdoor Festival - Newcastle",
+"theatre": "Freight Island Newcastle",
+"genre": "Festival",
+"start": "2027-08-28",
+"end": "2027-08-28",
+"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/Allday-Indie-Outdoor-Festival---Newcastle/43249235/",
 "src": "skiddle"
 },
 {
@@ -63459,6 +63579,15 @@
 "start": "2026-12-26",
 "end": "2026-12-26",
 "url": "https://www.skiddle.com/whats-on/London/City-Comedy-CLub-%7C-Trapeze-Bar/SAT-1000PM-Includes-free-drink/42306925/",
+"src": "skiddle"
+},
+{
+"title": "SUN 6:30PM: (Includes free drink)",
+"theatre": "City Comedy CLub | Trapeze Bar",
+"genre": "Comedy",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"url": "https://www.skiddle.com/whats-on/London/City-Comedy-CLub-%7C-Trapeze-Bar/SUN-630PM-Includes-free-drink/42305695/",
 "src": "skiddle"
 },
 {
@@ -63588,78 +63717,6 @@
 "src": "skiddle"
 },
 {
-"title": "Open Casket",
-"theatre": "The Wardrobe",
-"genre": "Comedy",
-"start": "2027-01-26",
-"end": "2027-01-26",
-"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/Open-Casket/43384840/",
-"src": "skiddle"
-},
-{
-"title": "Geoff Norcott & Friends",
-"theatre": "The Wardrobe",
-"genre": "Comedy",
-"start": "2027-01-28",
-"end": "2027-01-28",
-"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/Geoff-Norcott--Friends/42607452/",
-"src": "skiddle"
-},
-{
-"title": "Double Trouble : Richard Blackwood & Tommy Sandhu in Leeds",
-"theatre": "The Wardrobe",
-"genre": "Comedy",
-"start": "2027-02-07",
-"end": "2027-02-07",
-"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/Double-Trouble--Richard-Blackwood--Tommy-Sandhu-in-Leeds/43170429/",
-"src": "skiddle"
-},
-{
-"title": "COBO : Comedy Shutdown - Leeds",
-"theatre": "The Wardrobe",
-"genre": "Comedy",
-"start": "2027-02-07",
-"end": "2027-02-07",
-"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/COBO--Comedy-Shutdown---Leeds/43261917/",
-"src": "skiddle"
-},
-{
-"title": "COBO : Comedy Shutdown in Leeds",
-"theatre": "The Wardrobe",
-"genre": "Comedy",
-"start": "2027-02-07",
-"end": "2027-02-07",
-"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/COBO--Comedy-Shutdown-in-Leeds/43170433/",
-"src": "skiddle"
-},
-{
-"title": "Sandro Ford",
-"theatre": "The Wardrobe",
-"genre": "Comedy",
-"start": "2027-02-11",
-"end": "2027-02-11",
-"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/Sandro-Ford/42570126/",
-"src": "skiddle"
-},
-{
-"title": "Ray O'Leary",
-"theatre": "The Wardrobe",
-"genre": "Comedy",
-"start": "2027-02-21",
-"end": "2027-02-21",
-"url": "https://www.skiddle.com/whats-on/Leeds/The-Wardrobe/Ray-OLeary/42832752/",
-"src": "skiddle"
-},
-{
-"title": "BASS FACE FESTIVAL - House | Disco | Techno - Free Tickets",
-"theatre": "TAC London",
-"genre": "Festival",
-"start": "2027-02-27",
-"end": "2027-02-28",
-"url": "https://www.skiddle.com/whats-on/London/TAC-London/BASS-FACE-FESTIVAL---House--Disco--Techno---Free-Tickets/43163470/",
-"src": "skiddle"
-},
-{
 "title": "Bass Face // DNB // 360° FESTIVAL! LAST FREE TICKETS",
 "theatre": "TAC London",
 "genre": "Festival",
@@ -63693,6 +63750,15 @@
 "start": "2027-02-27",
 "end": "2027-02-28",
 "url": "https://www.skiddle.com/whats-on/London/TAC-London/XXL-DNB-LAUNCH---360-Festival---LAST-FREE-TICKETS/43163230/",
+"src": "skiddle"
+},
+{
+"title": "BASS FACE FESTIVAL - House | Disco | Techno - Free Tickets",
+"theatre": "TAC London",
+"genre": "Festival",
+"start": "2027-02-27",
+"end": "2027-02-28",
+"url": "https://www.skiddle.com/whats-on/London/TAC-London/BASS-FACE-FESTIVAL---House--Disco--Techno---Free-Tickets/43163470/",
 "src": "skiddle"
 },
 {
@@ -63732,6 +63798,15 @@
 "src": "skiddle"
 },
 {
+"title": "Noughty 90s Festival - Abbey Park Leicester - Sat 12th June",
+"theatre": "Abbey Park",
+"genre": "Festival",
+"start": "2027-06-12",
+"end": "2027-06-12",
+"url": "https://www.skiddle.com/whats-on/Leicester/Abbey-Park/Noughty-90s-Festival---Abbey-Park-Leicester---Sat-12th-June/43251190/",
+"src": "skiddle"
+},
+{
 "title": "R&B Lovers - In The Park - Sat 12th June - Abbey Park Leicester",
 "theatre": "Abbey Park",
 "genre": "Festival",
@@ -63750,15 +63825,6 @@
 "src": "skiddle"
 },
 {
-"title": "Noughty 90s Festival - Abbey Park Leicester - Sat 12th June",
-"theatre": "Abbey Park",
-"genre": "Festival",
-"start": "2027-06-12",
-"end": "2027-06-12",
-"url": "https://www.skiddle.com/whats-on/Leicester/Abbey-Park/Noughty-90s-Festival---Abbey-Park-Leicester---Sat-12th-June/43251190/",
-"src": "skiddle"
-},
-{
 "title": "Park Series Presents Becky Hill - Abbey Park Leicester",
 "theatre": "Abbey Park",
 "genre": "Festival",
@@ -63774,276 +63840,6 @@
 "start": "2027-06-13",
 "end": "2027-06-13",
 "url": "https://www.skiddle.com/whats-on/Leicester/Abbey-Park/Becky-Hill-Live---Leicester/43119172/",
-"src": "skiddle"
-},
-{
-"title": "Prehistoric Sounds Presents: Cyanide Pills + Moron-o-phonics",
-"theatre": "Billy Bootleggers",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Billy-Bootleggers/Prehistoric-Sounds-Presents-Cyanide-Pills--Moron-o-phonics/43191334/",
-"src": "skiddle"
-},
-{
-"title": "The Mojitos",
-"theatre": "Billy Bootleggers",
-"genre": "Music",
-"start": "2026-12-26",
-"end": "2026-12-26",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Billy-Bootleggers/The-Mojitos/43191797/",
-"src": "skiddle"
-},
-{
-"title": "Rockabilly Bootleggers Presents: The Sureshots",
-"theatre": "Billy Bootleggers",
-"genre": "Music",
-"start": "2026-12-27",
-"end": "2026-12-27",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Billy-Bootleggers/Rockabilly-Bootleggers-Presents-The-Sureshots/43191800/",
-"src": "skiddle"
-},
-{
-"title": "Billy's Bottomless Britpoppy Boppy - New Year's Eve 2026",
-"theatre": "Billy Bootleggers",
-"genre": "Music",
-"start": "2026-12-31",
-"end": "2027-01-01",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Billy-Bootleggers/Billys-Bottomless-Britpoppy-Boppy---New-Years-Eve-2026/42657046/",
-"src": "skiddle"
-},
-{
-"title": "The Odels - Live @ Billy's",
-"theatre": "Billy Bootleggers",
-"genre": "Music",
-"start": "2027-01-01",
-"end": "2027-01-01",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Billy-Bootleggers/The-Odels---Live--Billys/43384079/",
-"src": "skiddle"
-},
-{
-"title": "Shalala - Live @ Billy's",
-"theatre": "Billy Bootleggers",
-"genre": "Music",
-"start": "2027-01-02",
-"end": "2027-01-02",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Billy-Bootleggers/Shalala---Live--Billys/43386980/",
-"src": "skiddle"
-},
-{
-"title": "Jingle Belles: A Cabaret Christmas Spectacular!",
-"theatre": "Oh Yeah Music Centre",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/Jingle-Belles-A-Cabaret-Christmas-Spectacular/43021105/",
-"src": "skiddle"
-},
-{
-"title": "New step",
-"theatre": "Oh Yeah Music Centre",
-"genre": "Music",
-"start": "2027-01-08",
-"end": "2027-01-08",
-"url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/New-step/43125224/",
-"src": "skiddle"
-},
-{
-"title": "40 Years of Franks Wild Years",
-"theatre": "Oh Yeah Music Centre",
-"genre": "Music",
-"start": "2027-01-22",
-"end": "2027-01-22",
-"url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/40-Years-of-Franks-Wild-Years/42681421/",
-"src": "skiddle"
-},
-{
-"title": "Second Show: 40 Years of Franks Wild Years",
-"theatre": "Oh Yeah Music Centre",
-"genre": "Music",
-"start": "2027-01-23",
-"end": "2027-01-23",
-"url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/Second-Show-40-Years-of-Franks-Wild-Years/42697982/",
-"src": "skiddle"
-},
-{
-"title": "Volume Control Presents: Gig Indie Winter",
-"theatre": "Oh Yeah Music Centre",
-"genre": "Music",
-"start": "2027-01-29",
-"end": "2027-01-29",
-"url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/Volume-Control-Presents-Gig-Indie-Winter/43342048/",
-"src": "skiddle"
-},
-{
-"title": "Acoustic Picnic",
-"theatre": "Oh Yeah Music Centre",
-"genre": "Family",
-"start": "2027-01-09",
-"end": "2027-01-09",
-"url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/Acoustic-Picnic/43355096/",
-"src": "skiddle"
-},
-{
-"title": "Andy Crofts [full band] + Fallow Valley",
-"theatre": "The Black Prince",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Andy-Crofts-full-band--Fallow-Valley/42720560/",
-"src": "skiddle"
-},
-{
-"title": "Return Of The Mac [Fleetwood Mac tribute] MATINEE SHOW",
-"theatre": "The Black Prince",
-"genre": "Music",
-"start": "2026-12-27",
-"end": "2026-12-27",
-"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Return-Of-The-Mac-Fleetwood-Mac-tribute-MATINEE-SHOW/43027929/",
-"src": "skiddle"
-},
-{
-"title": "Return Of The Mac [Fleetwood Mac tribute] EVENING SHOW",
-"theatre": "The Black Prince",
-"genre": "Music",
-"start": "2026-12-27",
-"end": "2026-12-27",
-"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Return-Of-The-Mac-Fleetwood-Mac-tribute-EVENING-SHOW/43028005/",
-"src": "skiddle"
-},
-{
-"title": "Witch Fever + TNL VZN [IVW]",
-"theatre": "The Black Prince",
-"genre": "Music",
-"start": "2027-01-27",
-"end": "2027-01-27",
-"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Witch-Fever--TNL-VZN-IVW/43169498/",
-"src": "skiddle"
-},
-{
-"title": "Kanadia + Fountain [IVW]",
-"theatre": "The Black Prince",
-"genre": "Music",
-"start": "2027-01-28",
-"end": "2027-01-28",
-"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Kanadia--Fountain-IVW/43205513/",
-"src": "skiddle"
-},
-{
-"title": "Popkids Northampton - Christmas Wonderland",
-"theatre": "The Black Prince",
-"genre": "Family",
-"start": "2026-12-22",
-"end": "2026-12-22",
-"url": "https://www.skiddle.com/whats-on/Northampton/The-Black-Prince/Popkids-Northampton---Christmas-Wonderland/42821736/",
-"src": "skiddle"
-},
-{
-"title": "The Fillers",
-"theatre": "The Flowerpot",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/The-Fillers/42581817/",
-"src": "skiddle"
-},
-{
-"title": "Fleetwood Bac",
-"theatre": "The Flowerpot",
-"genre": "Music",
-"start": "2026-12-22",
-"end": "2026-12-23",
-"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/Fleetwood-Bac/42580964/",
-"src": "skiddle"
-},
-{
-"title": "R.E.M. by Stipe",
-"theatre": "The Flowerpot",
-"genre": "Music",
-"start": "2026-12-27",
-"end": "2026-12-27",
-"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/REM-by-Stipe/42534105/",
-"src": "skiddle"
-},
-{
-"title": "Electrik Live Orchestra",
-"theatre": "The Flowerpot",
-"genre": "Music",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/Electrik-Live-Orchestra/42263795/",
-"src": "skiddle"
-},
-{
-"title": "Flash: A Tribute To Queen",
-"theatre": "The Flowerpot",
-"genre": "Music",
-"start": "2026-12-29",
-"end": "2026-12-30",
-"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/Flash-A-Tribute-To-Queen/42585358/",
-"src": "skiddle"
-},
-{
-"title": "Aynsley Lister",
-"theatre": "The Flowerpot",
-"genre": "Music",
-"start": "2027-01-28",
-"end": "2027-01-28",
-"url": "https://www.skiddle.com/whats-on/Derby/The-Flowerpot/Aynsley-Lister/43255290/",
-"src": "skiddle"
-},
-{
-"title": "CATSEYE | DEPOT, Cardiff",
-"theatre": "Depot",
-"genre": "Music",
-"start": "2026-12-21",
-"end": "2026-12-21",
-"url": "https://www.skiddle.com/whats-on/Cardiff/Depot/CATSEYE--DEPOT-Cardiff/42673619/",
-"src": "skiddle"
-},
-{
-"title": "Teach Rex LIVE @ CARDIFF - The Depot - Sunday 3rd Jan",
-"theatre": "Depot",
-"genre": "Family",
-"start": "2027-01-03",
-"end": "2027-01-03",
-"url": "https://www.skiddle.com/whats-on/Cardiff/Depot/Teach-Rex-LIVE--CARDIFF---The-Depot---Sunday-3rd-Jan/42640993/",
-"src": "skiddle"
-},
-{
-"title": "AllDay Musicals - Sun 20th Dec - DEPOT - Cardiff",
-"theatre": "Depot",
-"genre": "Festival",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Cardiff/Depot/AllDay-Musicals---Sun-20th-Dec---DEPOT---Cardiff/42800559/",
-"src": "skiddle"
-},
-{
-"title": "R&B Lovers - Sunday 27th December - DEPOT Cardiff",
-"theatre": "Depot",
-"genre": "Festival",
-"start": "2026-12-27",
-"end": "2026-12-28",
-"url": "https://www.skiddle.com/whats-on/Cardiff/Depot/RB-Lovers---Sunday-27th-December---DEPOT-Cardiff/42832787/",
-"src": "skiddle"
-},
-{
-"title": "Remember Them Dayz Fest - Cardiff - Depot",
-"theatre": "Depot",
-"genre": "Festival",
-"start": "2027-03-13",
-"end": "2027-03-14",
-"url": "https://www.skiddle.com/whats-on/Cardiff/Depot/Remember-Them-Dayz-Fest---Cardiff---Depot/43163430/",
-"src": "skiddle"
-},
-{
-"title": "Country Club - Indoor Country Music Festival - Depot Cardiff",
-"theatre": "Depot",
-"genre": "Festival",
-"start": "2027-04-03",
-"end": "2027-04-03",
-"url": "https://www.skiddle.com/whats-on/Cardiff/Depot/Country-Club---Indoor-Country-Music-Festival---Depot-Cardiff/43056786/",
 "src": "skiddle"
 },
 {
@@ -64263,6 +64059,60 @@
 "src": "skiddle"
 },
 {
+"title": "NYE at the Conti with Touch the Pearl",
+"theatre": "The Continental",
+"genre": "Music",
+"start": "2026-12-31",
+"end": "2027-01-01",
+"url": "https://www.skiddle.com/whats-on/Preston/The-Continental/NYE-at-the-Conti-with-Touch-the-Pearl/43191355/",
+"src": "skiddle"
+},
+{
+"title": "Rich Chance",
+"theatre": "The Continental",
+"genre": "Music",
+"start": "2027-01-15",
+"end": "2027-01-15",
+"url": "https://www.skiddle.com/whats-on/Preston/The-Continental/Rich-Chance/42463596/",
+"src": "skiddle"
+},
+{
+"title": "Tony Christie",
+"theatre": "The Continental",
+"genre": "Music",
+"start": "2027-01-23",
+"end": "2027-01-23",
+"url": "https://www.skiddle.com/whats-on/Preston/The-Continental/Tony-Christie/42720981/",
+"src": "skiddle"
+},
+{
+"title": "The Quarkness: Tribute to the Spirit of Hawkwind",
+"theatre": "The Continental",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Preston/The-Continental/The-Quarkness-Tribute-to-the-Spirit-of-Hawkwind/42738458/",
+"src": "skiddle"
+},
+{
+"title": "The Laughienda Comedy Club Preston | 3rd Feb '27",
+"theatre": "The Continental",
+"genre": "Comedy",
+"start": "2027-02-03",
+"end": "2027-02-03",
+"url": "https://www.skiddle.com/whats-on/Preston/The-Continental/The-Laughienda-Comedy-Club-Preston--3rd-Feb-27/43246748/",
+"src": "skiddle"
+},
+{
+"title": "Preston Pop Fest 2027",
+"theatre": "The Continental",
+"genre": "Festival",
+"start": "2027-07-23",
+"end": "2027-07-25",
+"url": "https://www.skiddle.com/whats-on/Preston/The-Continental/Preston-Pop-Fest-2027/43158058/",
+"src": "skiddle"
+},
+{
 "title": "Shed Seven: Album Launch Show",
 "theatre": "Jacaranda Baltic",
 "genre": "Music",
@@ -64371,6 +64221,114 @@
 "src": "skiddle"
 },
 {
+"title": "It's A Wonderful Life",
+"theatre": "PictureHoose",
+"genre": "Play",
+"start": "2026-12-20",
+"end": "2026-12-21",
+"url": "https://www.skiddle.com/whats-on/Paisley/PictureHoose/Its-A-Wonderful-Life/43246767/",
+"src": "skiddle"
+},
+{
+"title": "Elf",
+"theatre": "PictureHoose",
+"genre": "Play",
+"start": "2026-12-23",
+"end": "2026-12-23",
+"url": "https://www.skiddle.com/whats-on/Paisley/PictureHoose/Elf/43246821/",
+"src": "skiddle"
+},
+{
+"title": "The Holiday",
+"theatre": "PictureHoose",
+"genre": "Play",
+"start": "2026-12-23",
+"end": "2026-12-23",
+"url": "https://www.skiddle.com/whats-on/Paisley/PictureHoose/The-Holiday/43246847/",
+"src": "skiddle"
+},
+{
+"title": "A Muppets Christmas Carol",
+"theatre": "PictureHoose",
+"genre": "Play",
+"start": "2026-12-23",
+"end": "2026-12-27",
+"url": "https://www.skiddle.com/whats-on/Paisley/PictureHoose/A-Muppets-Christmas-Carol/43246827/",
+"src": "skiddle"
+},
+{
+"title": "Home Alone 2: Lost in New York",
+"theatre": "PictureHoose",
+"genre": "Play",
+"start": "2026-12-24",
+"end": "2026-12-24",
+"url": "https://www.skiddle.com/whats-on/Paisley/PictureHoose/Home-Alone-2-Lost-in-New-York/43246794/",
+"src": "skiddle"
+},
+{
+"title": "A Christmas Carol",
+"theatre": "PictureHoose",
+"genre": "Play",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"url": "https://www.skiddle.com/whats-on/Paisley/PictureHoose/A-Christmas-Carol/43246887/",
+"src": "skiddle"
+},
+{
+"title": "The Big Christmas Show Presented by Insane Productions",
+"theatre": "Frostfyr Festival   Spiegeltent",
+"genre": "Play",
+"start": "2026-12-21",
+"end": "2026-12-23",
+"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/The-Big-Christmas-Show-Presented-by-Insane-Productions/43125476/",
+"src": "skiddle"
+},
+{
+"title": "Elf Extravaganza!",
+"theatre": "Frostfyr Festival   Spiegeltent",
+"genre": "Family",
+"start": "2026-12-21",
+"end": "2026-12-21",
+"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/Elf-Extravaganza/43053804/",
+"src": "skiddle"
+},
+{
+"title": "Be Oor Guest! - An Interactive Fairytale Tribute Pantomime",
+"theatre": "Frostfyr Festival   Spiegeltent",
+"genre": "Family",
+"start": "2026-12-21",
+"end": "2026-12-23",
+"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/Be-Oor-Guest---An-Interactive-Fairytale-Tribute-Pantomime/43053880/",
+"src": "skiddle"
+},
+{
+"title": "An Evening with Santa at Frostfyr’s Spiegeltent",
+"theatre": "Frostfyr Festival   Spiegeltent",
+"genre": "Family",
+"start": "2026-12-21",
+"end": "2026-12-23",
+"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/An-Evening-with-Santa-at-Frostfyrs-Spiegeltent/43057487/",
+"src": "skiddle"
+},
+{
+"title": "Festive Mischief - An Interactive Christmas Tribute Party",
+"theatre": "Frostfyr Festival   Spiegeltent",
+"genre": "Family",
+"start": "2026-12-22",
+"end": "2026-12-22",
+"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/Festive-Mischief---An-Interactive-Christmas-Tribute-Party/43053805/",
+"src": "skiddle"
+},
+{
+"title": "Ice Queen & Friends - An Interactive Tribute Party",
+"theatre": "Frostfyr Festival   Spiegeltent",
+"genre": "Family",
+"start": "2026-12-23",
+"end": "2026-12-23",
+"url": "https://www.skiddle.com/whats-on/Glasgow/Frostfyr-Festival---Spiegeltent/Ice-Queen--Friends---An-Interactive-Tribute-Party/43053807/",
+"src": "skiddle"
+},
+{
 "title": "Dinosaur Adventure Live",
 "theatre": "Yr Aelwyd",
 "genre": "Family",
@@ -64425,102 +64383,93 @@
 "src": "skiddle"
 },
 {
-"title": "Back To The 90s - Indoor Festival - Freight Island Newcastle",
-"theatre": "Freight Island Newcastle",
-"genre": "Festival",
-"start": "2027-03-06",
-"end": "2027-03-07",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/Back-To-The-90s---Indoor-Festival---Freight-Island-Newcastle/43197062/",
-"src": "skiddle"
-},
-{
-"title": "Cowgirl Country - Newcastle - Country Music Dayparty!",
-"theatre": "Freight Island Newcastle",
-"genre": "Festival",
-"start": "2027-03-13",
-"end": "2027-03-13",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/Cowgirl-Country---Newcastle----Country-Music-Dayparty/43190885/",
-"src": "skiddle"
-},
-{
-"title": "AllDay Musicals - Sat 10th April - Freight Island Newcastle",
-"theatre": "Freight Island Newcastle",
-"genre": "Festival",
-"start": "2027-04-10",
-"end": "2027-04-10",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/AllDay-Musicals---Sat-10th-April---Freight-Island-Newcastle/43275188/",
-"src": "skiddle"
-},
-{
-"title": "OVER 30's CLUB - Summer Festival - Newcastle - Freight Island",
-"theatre": "Freight Island Newcastle",
-"genre": "Festival",
-"start": "2027-05-29",
-"end": "2027-05-29",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/OVER-30s-CLUB---Summer-Festival---Newcastle---Freight-Island/43230757/",
-"src": "skiddle"
-},
-{
-"title": "R&B Lovers - Summer Outdoor Festival - Freight Island Newcastle",
-"theatre": "Freight Island Newcastle",
-"genre": "Festival",
-"start": "2027-06-26",
-"end": "2027-06-26",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/RB-Lovers---Summer-Outdoor-Festival---Freight-Island-Newcastle/43256924/",
-"src": "skiddle"
-},
-{
-"title": "Allday Indie Outdoor Festival - Newcastle",
-"theatre": "Freight Island Newcastle",
-"genre": "Festival",
-"start": "2027-08-28",
-"end": "2027-08-28",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Freight-Island-Newcastle/Allday-Indie-Outdoor-Festival---Newcastle/43249235/",
-"src": "skiddle"
-},
-{
-"title": "Jim Soler Gig",
-"theatre": "Angels Cut Bar",
+"title": "CATSEYE | DEPOT, Cardiff",
+"theatre": "Depot",
 "genre": "Music",
-"start": "2026-12-28",
-"end": "2026-12-28",
-"url": "https://www.skiddle.com/whats-on/Darlington/Angels-Cut-Bar/Jim-Soler-Gig/43237991/",
-"src": "skiddle"
-},
-{
-"title": "Dead Seat gig",
-"theatre": "Angels Cut Bar",
-"genre": "Music",
-"start": "2027-01-15",
-"end": "2027-01-15",
-"url": "https://www.skiddle.com/whats-on/Darlington/Angels-Cut-Bar/Dead-Seat-gig/43363723/",
-"src": "skiddle"
-},
-{
-"title": "Angels Cut Comedy Evening| Archie Kelly + Support",
-"theatre": "Angels Cut Bar",
-"genre": "Comedy",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Darlington/Angels-Cut-Bar/Angels-Cut-Comedy-Evening-Archie-Kelly--Support/43379471/",
-"src": "skiddle"
-},
-{
-"title": "Angels Cut Comedy Afternoon - The Halls of Ridiculous",
-"theatre": "Angels Cut Bar",
-"genre": "Comedy",
-"start": "2026-12-31",
-"end": "2026-12-31",
-"url": "https://www.skiddle.com/whats-on/Darlington/Angels-Cut-Bar/Angels-Cut-Comedy-Afternoon---The-Halls-of-Ridiculous/43379657/",
-"src": "skiddle"
-},
-{
-"title": "Tales and Ales - Yuletide Viking stories",
-"theatre": "Angels Cut Bar",
-"genre": "Play",
 "start": "2026-12-21",
 "end": "2026-12-21",
-"url": "https://www.skiddle.com/whats-on/Darlington/Angels-Cut-Bar/Tales-and-Ales---Yuletide-Viking-stories/43342197/",
+"url": "https://www.skiddle.com/whats-on/Cardiff/Depot/CATSEYE--DEPOT-Cardiff/42673619/",
+"src": "skiddle"
+},
+{
+"title": "Teach Rex LIVE @ CARDIFF - The Depot - Sunday 3rd Jan",
+"theatre": "Depot",
+"genre": "Family",
+"start": "2027-01-03",
+"end": "2027-01-03",
+"url": "https://www.skiddle.com/whats-on/Cardiff/Depot/Teach-Rex-LIVE--CARDIFF---The-Depot---Sunday-3rd-Jan/42640993/",
+"src": "skiddle"
+},
+{
+"title": "R&B Lovers - Sunday 27th December - DEPOT Cardiff",
+"theatre": "Depot",
+"genre": "Festival",
+"start": "2026-12-27",
+"end": "2026-12-28",
+"url": "https://www.skiddle.com/whats-on/Cardiff/Depot/RB-Lovers---Sunday-27th-December---DEPOT-Cardiff/42832787/",
+"src": "skiddle"
+},
+{
+"title": "Remember Them Dayz Fest - Cardiff - Depot",
+"theatre": "Depot",
+"genre": "Festival",
+"start": "2027-03-13",
+"end": "2027-03-14",
+"url": "https://www.skiddle.com/whats-on/Cardiff/Depot/Remember-Them-Dayz-Fest---Cardiff---Depot/43163430/",
+"src": "skiddle"
+},
+{
+"title": "Country Club - Indoor Country Music Festival - Depot Cardiff",
+"theatre": "Depot",
+"genre": "Festival",
+"start": "2027-04-03",
+"end": "2027-04-03",
+"url": "https://www.skiddle.com/whats-on/Cardiff/Depot/Country-Club---Indoor-Country-Music-Festival---Depot-Cardiff/43056786/",
+"src": "skiddle"
+},
+{
+"title": "The Mojitos",
+"theatre": "Billy Bootleggers",
+"genre": "Music",
+"start": "2026-12-26",
+"end": "2026-12-26",
+"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Billy-Bootleggers/The-Mojitos/43191797/",
+"src": "skiddle"
+},
+{
+"title": "Rockabilly Bootleggers Presents: The Sureshots",
+"theatre": "Billy Bootleggers",
+"genre": "Music",
+"start": "2026-12-27",
+"end": "2026-12-27",
+"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Billy-Bootleggers/Rockabilly-Bootleggers-Presents-The-Sureshots/43191800/",
+"src": "skiddle"
+},
+{
+"title": "Billy's Bottomless Britpoppy Boppy - New Year's Eve 2026",
+"theatre": "Billy Bootleggers",
+"genre": "Music",
+"start": "2026-12-31",
+"end": "2027-01-01",
+"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Billy-Bootleggers/Billys-Bottomless-Britpoppy-Boppy---New-Years-Eve-2026/42657046/",
+"src": "skiddle"
+},
+{
+"title": "The Odels - Live @ Billy's",
+"theatre": "Billy Bootleggers",
+"genre": "Music",
+"start": "2027-01-01",
+"end": "2027-01-01",
+"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Billy-Bootleggers/The-Odels---Live--Billys/43384079/",
+"src": "skiddle"
+},
+{
+"title": "Shalala - Live @ Billy's",
+"theatre": "Billy Bootleggers",
+"genre": "Music",
+"start": "2027-01-02",
+"end": "2027-01-02",
+"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/Billy-Bootleggers/Shalala---Live--Billys/43386980/",
 "src": "skiddle"
 },
 {
@@ -64614,48 +64563,48 @@
 "src": "skiddle"
 },
 {
-"title": "NYE at the Conti with Touch the Pearl",
-"theatre": "The Continental",
+"title": "Mehfil Masti : New Years Special in Birmingham",
+"theatre": "The Glee Club",
 "genre": "Music",
-"start": "2026-12-31",
-"end": "2027-01-01",
-"url": "https://www.skiddle.com/whats-on/Preston/The-Continental/NYE-at-the-Conti-with-Touch-the-Pearl/43191355/",
+"start": "2027-01-02",
+"end": "2027-01-02",
+"url": "https://www.skiddle.com/whats-on/Birmingham/The-Glee-Club/Mehfil-Masti--New-Years-Special-in-Birmingham/43205354/",
 "src": "skiddle"
 },
 {
-"title": "Rich Chance",
-"theatre": "The Continental",
-"genre": "Music",
-"start": "2027-01-15",
-"end": "2027-01-15",
-"url": "https://www.skiddle.com/whats-on/Preston/The-Continental/Rich-Chance/42463596/",
+"title": "Triple Threat: Christmas Special in Birmingham",
+"theatre": "The Glee Club",
+"genre": "Comedy",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"url": "https://www.skiddle.com/whats-on/Birmingham/The-Glee-Club/Triple-Threat-Christmas-Special-in-Birmingham/43363797/",
 "src": "skiddle"
 },
 {
-"title": "Tony Christie",
-"theatre": "The Continental",
-"genre": "Music",
+"title": "Tommy Sandhu : Asking For Trouble Crowd Work Show in Birmingham",
+"theatre": "The Glee Club",
+"genre": "Comedy",
+"start": "2027-01-02",
+"end": "2027-01-02",
+"url": "https://www.skiddle.com/whats-on/Birmingham/The-Glee-Club/Tommy-Sandhu--Asking-For-Trouble-Crowd-Work-Show-in-Birmingham/43363826/",
+"src": "skiddle"
+},
+{
+"title": "Aatif Nawaz: AATIFicial Intelligence Birmingham",
+"theatre": "The Glee Club",
+"genre": "Comedy",
 "start": "2027-01-23",
 "end": "2027-01-23",
-"url": "https://www.skiddle.com/whats-on/Preston/The-Continental/Tony-Christie/42720981/",
+"url": "https://www.skiddle.com/whats-on/Birmingham/The-Glee-Club/Aatif-Nawaz-AATIFicial-Intelligence-Birmingham/42713830/",
 "src": "skiddle"
 },
 {
-"title": "The Laughienda Comedy Club Preston | 3rd Feb '27",
-"theatre": "The Continental",
+"title": "COBO : Comedy Shutdown in Birmingham",
+"theatre": "The Glee Club",
 "genre": "Comedy",
-"start": "2027-02-03",
-"end": "2027-02-03",
-"url": "https://www.skiddle.com/whats-on/Preston/The-Continental/The-Laughienda-Comedy-Club-Preston--3rd-Feb-27/43246748/",
-"src": "skiddle"
-},
-{
-"title": "Preston Pop Fest 2027",
-"theatre": "The Continental",
-"genre": "Festival",
-"start": "2027-07-23",
-"end": "2027-07-25",
-"url": "https://www.skiddle.com/whats-on/Preston/The-Continental/Preston-Pop-Fest-2027/43158058/",
+"start": "2027-01-24",
+"end": "2027-01-24",
+"url": "https://www.skiddle.com/whats-on/Birmingham/The-Glee-Club/COBO--Comedy-Shutdown-in-Birmingham/43365063/",
 "src": "skiddle"
 },
 {
@@ -64672,7 +64621,7 @@
 "theatre": "Artista Cafe And Gallery",
 "genre": "Comedy",
 "start": "2026-12-23",
-"end": "2027-02-17",
+"end": "2027-02-24",
 "url": "https://www.skiddle.com/whats-on/Brighton/Artista-Cafe-And-Gallery/The-Secret-Comedy-Club-Wednesdays/42815087/",
 "src": "skiddle"
 },
@@ -64701,6 +64650,51 @@
 "start": "2027-01-11",
 "end": "2027-02-22",
 "url": "https://www.skiddle.com/whats-on/Brighton/Artista-Cafe-And-Gallery/Brightons-No1-Comedy-Show-on-a-Monday---Manic-Mugday/43352600/",
+"src": "skiddle"
+},
+{
+"title": "New step",
+"theatre": "Oh Yeah Music Centre",
+"genre": "Music",
+"start": "2027-01-08",
+"end": "2027-01-08",
+"url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/New-step/43125224/",
+"src": "skiddle"
+},
+{
+"title": "40 Years of Franks Wild Years",
+"theatre": "Oh Yeah Music Centre",
+"genre": "Music",
+"start": "2027-01-22",
+"end": "2027-01-22",
+"url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/40-Years-of-Franks-Wild-Years/42681421/",
+"src": "skiddle"
+},
+{
+"title": "Second Show: 40 Years of Franks Wild Years",
+"theatre": "Oh Yeah Music Centre",
+"genre": "Music",
+"start": "2027-01-23",
+"end": "2027-01-23",
+"url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/Second-Show-40-Years-of-Franks-Wild-Years/42697982/",
+"src": "skiddle"
+},
+{
+"title": "Volume Control Presents: Gig Indie Winter",
+"theatre": "Oh Yeah Music Centre",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/Volume-Control-Presents-Gig-Indie-Winter/43342048/",
+"src": "skiddle"
+},
+{
+"title": "Acoustic Picnic",
+"theatre": "Oh Yeah Music Centre",
+"genre": "Family",
+"start": "2027-01-09",
+"end": "2027-01-09",
+"url": "https://www.skiddle.com/whats-on/Belfast/Oh-Yeah-Music-Centre/Acoustic-Picnic/43355096/",
 "src": "skiddle"
 },
 {
@@ -64794,66 +64788,21 @@
 "src": "skiddle"
 },
 {
-"title": "Elf",
-"theatre": "PictureHoose",
-"genre": "Play",
-"start": "2026-12-20",
-"end": "2026-12-23",
-"url": "https://www.skiddle.com/whats-on/Paisley/PictureHoose/Elf/43246820/",
-"src": "skiddle"
-},
-{
-"title": "The Holiday",
-"theatre": "PictureHoose",
-"genre": "Play",
-"start": "2026-12-20",
-"end": "2026-12-23",
-"url": "https://www.skiddle.com/whats-on/Paisley/PictureHoose/The-Holiday/43246846/",
-"src": "skiddle"
-},
-{
-"title": "A Muppets Christmas Carol",
-"theatre": "PictureHoose",
-"genre": "Play",
-"start": "2026-12-23",
-"end": "2026-12-27",
-"url": "https://www.skiddle.com/whats-on/Paisley/PictureHoose/A-Muppets-Christmas-Carol/43246827/",
-"src": "skiddle"
-},
-{
-"title": "Home Alone 2: Lost in New York",
-"theatre": "PictureHoose",
-"genre": "Play",
-"start": "2026-12-24",
-"end": "2026-12-24",
-"url": "https://www.skiddle.com/whats-on/Paisley/PictureHoose/Home-Alone-2-Lost-in-New-York/43246794/",
-"src": "skiddle"
-},
-{
-"title": "A Christmas Carol",
-"theatre": "PictureHoose",
-"genre": "Play",
-"start": "2026-12-27",
-"end": "2026-12-27",
-"url": "https://www.skiddle.com/whats-on/Paisley/PictureHoose/A-Christmas-Carol/43246887/",
-"src": "skiddle"
-},
-{
 "title": "Open Age Early Session",
 "theatre": "Rollernation",
 "genre": "Family",
-"start": "2026-12-20",
+"start": "2026-12-27",
 "end": "2027-01-31",
-"url": "https://www.skiddle.com/whats-on/London/Rollernation/Open-Age-Early-Session/42810755/",
+"url": "https://www.skiddle.com/whats-on/London/Rollernation/Open-Age-Early-Session/43146699/",
 "src": "skiddle"
 },
 {
 "title": "Open Age Late Session",
 "theatre": "Rollernation",
 "genre": "Family",
-"start": "2026-12-20",
+"start": "2026-12-27",
 "end": "2027-01-31",
-"url": "https://www.skiddle.com/whats-on/London/Rollernation/Open-Age-Late-Session/42810757/",
+"url": "https://www.skiddle.com/whats-on/London/Rollernation/Open-Age-Late-Session/43146700/",
 "src": "skiddle"
 },
 {
@@ -65289,6 +65238,42 @@
 "src": "skiddle"
 },
 {
+"title": "Jim Soler Gig",
+"theatre": "Angels Cut Bar",
+"genre": "Music",
+"start": "2026-12-28",
+"end": "2026-12-28",
+"url": "https://www.skiddle.com/whats-on/Darlington/Angels-Cut-Bar/Jim-Soler-Gig/43237991/",
+"src": "skiddle"
+},
+{
+"title": "Dead Seat gig",
+"theatre": "Angels Cut Bar",
+"genre": "Music",
+"start": "2027-01-15",
+"end": "2027-01-15",
+"url": "https://www.skiddle.com/whats-on/Darlington/Angels-Cut-Bar/Dead-Seat-gig/43363723/",
+"src": "skiddle"
+},
+{
+"title": "Angels Cut Comedy Afternoon - The Halls of Ridiculous",
+"theatre": "Angels Cut Bar",
+"genre": "Comedy",
+"start": "2026-12-31",
+"end": "2026-12-31",
+"url": "https://www.skiddle.com/whats-on/Darlington/Angels-Cut-Bar/Angels-Cut-Comedy-Afternoon---The-Halls-of-Ridiculous/43379657/",
+"src": "skiddle"
+},
+{
+"title": "Tales and Ales - Yuletide Viking stories",
+"theatre": "Angels Cut Bar",
+"genre": "Play",
+"start": "2026-12-21",
+"end": "2026-12-21",
+"url": "https://www.skiddle.com/whats-on/Darlington/Angels-Cut-Bar/Tales-and-Ales---Yuletide-Viking-stories/43342197/",
+"src": "skiddle"
+},
+{
 "title": "Jerry Fish",
 "theatre": "Dolans Pub",
 "genre": "Music",
@@ -65397,39 +65382,75 @@
 "src": "skiddle"
 },
 {
-"title": "Triple Headline Christmas Comedy Special",
-"theatre": "Hot Water Comedy Club (Blackstock Market)",
-"genre": "Comedy",
-"start": "2026-12-20",
-"end": "2026-12-30",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Hot-Water-Comedy-Club-%28Blackstock-Market%29/Triple-Headline-Christmas-Comedy-Special/43255573/",
+"title": "Not The Knot (A Tribute to Slipknot) Live at The Stirling Castle",
+"theatre": "The Stirling Castle",
+"genre": "Music",
+"start": "2027-01-15",
+"end": "2027-01-15",
+"url": "https://www.skiddle.com/whats-on/Bridlington/The-Stirling-Castle/Not-The-Knot-A-Tribute-to-Slipknot-Live-at-The-Stirling-Castle/42662820/",
 "src": "skiddle"
 },
 {
-"title": "Triple Headline Christmas Comedy Special 1pm",
-"theatre": "Hot Water Comedy Club (Blackstock Market)",
-"genre": "Comedy",
-"start": "2026-12-26",
-"end": "2026-12-26",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Hot-Water-Comedy-Club-%28Blackstock-Market%29/Triple-Headline-Christmas-Comedy-Special-1pm/43256562/",
+"title": "Strange Angels (a Tribute to The Cure) Live at Stirling Castle",
+"theatre": "The Stirling Castle",
+"genre": "Music",
+"start": "2027-01-22",
+"end": "2027-01-22",
+"url": "https://www.skiddle.com/whats-on/Bridlington/The-Stirling-Castle/Strange-Angels-a-Tribute-to-The-Cure-Live-at-Stirling-Castle/42823580/",
 "src": "skiddle"
 },
 {
-"title": "Triple Headline Christmas Comedy Special 4pm Show",
-"theatre": "Hot Water Comedy Club (Blackstock Market)",
-"genre": "Comedy",
-"start": "2026-12-26",
-"end": "2026-12-26",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Hot-Water-Comedy-Club-%28Blackstock-Market%29/Triple-Headline-Christmas-Comedy-Special-4pm-Show/43256536/",
+"title": "Big Trousers - The Stirling Castle with Follow Deep and Soaper",
+"theatre": "The Stirling Castle",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Bridlington/The-Stirling-Castle/Big-Trousers---The-Stirling-Castle-with-Follow-Deep-and-Soaper/43137744/",
 "src": "skiddle"
 },
 {
-"title": "Triple Headline Early - Hot Water Comedy Club",
-"theatre": "Hot Water Comedy Club (Blackstock Market)",
+"title": "Brid' On the Map - Big Trousers,& guests,live at Stirling Castle",
+"theatre": "The Stirling Castle",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Bridlington/The-Stirling-Castle/Brid-On-the-Map---Big-Trousers-guestslive-at-Stirling-Castle/43141803/",
+"src": "skiddle"
+},
+{
+"title": "Illumination.",
+"theatre": "Canvas",
+"genre": "Music",
+"start": "2027-01-16",
+"end": "2027-01-17",
+"url": "https://www.skiddle.com/whats-on/Bournemouth/Canvas/Illumination/43236543/",
+"src": "skiddle"
+},
+{
+"title": "Late Night Funk Club: High Fade (Bournemouth)",
+"theatre": "Canvas",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Bournemouth/Canvas/Late-Night-Funk-Club-High-Fade-Bournemouth/43022513/",
+"src": "skiddle"
+},
+{
+"title": "High Fade, Live at Canvas Bournemouth",
+"theatre": "Canvas",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Bournemouth/Canvas/High-Fade-Live-at-Canvas-Bournemouth/43375895/",
+"src": "skiddle"
+},
+{
+"title": "Jaggers Comedy Club - Saturday Stand Up in Bournemouth",
+"theatre": "Canvas",
 "genre": "Comedy",
-"start": "2027-01-09",
+"start": "2027-02-20",
 "end": "2027-02-20",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Hot-Water-Comedy-Club-%28Blackstock-Market%29/Triple-Headline-Early----Hot-Water-Comedy-Club/42653923/",
+"url": "https://www.skiddle.com/whats-on/Bournemouth/Canvas/Jaggers-Comedy-Club---Saturday-Stand-Up-in-Bournemouth/43239362/",
 "src": "skiddle"
 },
 {
@@ -65466,6 +65487,42 @@
 "start": "2026-12-26",
 "end": "2026-12-26",
 "url": "https://www.skiddle.com/whats-on/Ireland/Peadar-Kearney%27s-Pub-%28Downstairs%29/Saturday-Night-Comedy-in-Dublin/42252865/",
+"src": "skiddle"
+},
+{
+"title": "Triple Headline Christmas Comedy Special",
+"theatre": "Hot Water Comedy Club (Blackstock Market)",
+"genre": "Comedy",
+"start": "2026-12-21",
+"end": "2026-12-30",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Hot-Water-Comedy-Club-%28Blackstock-Market%29/Triple-Headline-Christmas-Comedy-Special/43255574/",
+"src": "skiddle"
+},
+{
+"title": "Triple Headline Christmas Comedy Special 1pm",
+"theatre": "Hot Water Comedy Club (Blackstock Market)",
+"genre": "Comedy",
+"start": "2026-12-26",
+"end": "2026-12-26",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Hot-Water-Comedy-Club-%28Blackstock-Market%29/Triple-Headline-Christmas-Comedy-Special-1pm/43256562/",
+"src": "skiddle"
+},
+{
+"title": "Triple Headline Christmas Comedy Special 4pm Show",
+"theatre": "Hot Water Comedy Club (Blackstock Market)",
+"genre": "Comedy",
+"start": "2026-12-26",
+"end": "2026-12-26",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Hot-Water-Comedy-Club-%28Blackstock-Market%29/Triple-Headline-Christmas-Comedy-Special-4pm-Show/43256536/",
+"src": "skiddle"
+},
+{
+"title": "Triple Headline Early - Hot Water Comedy Club",
+"theatre": "Hot Water Comedy Club (Blackstock Market)",
+"genre": "Comedy",
+"start": "2027-01-09",
+"end": "2027-02-20",
+"url": "https://www.skiddle.com/whats-on/Liverpool/Hot-Water-Comedy-Club-%28Blackstock-Market%29/Triple-Headline-Early----Hot-Water-Comedy-Club/42653923/",
 "src": "skiddle"
 },
 {
@@ -65536,7 +65593,7 @@
 "theatre": "JK Comedy Club At The Spice Of Life",
 "genre": "Comedy",
 "start": "2027-01-05",
-"end": "2027-02-16",
+"end": "2027-02-23",
 "url": "https://www.skiddle.com/whats-on/London/JK-Comedy-Club-At-The-Spice-Of-Life/Tuesday-Night-Comedy-9PM-Soho/43122752/",
 "src": "skiddle"
 },
@@ -66144,60 +66201,6 @@
 "src": "skiddle"
 },
 {
-"title": "Ming City Rockers + Howlin' Bones",
-"theatre": "Billy Bootleggers Nottingham",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Nottingham/Billy-Bootleggers-Nottingham/Ming-City-Rockers--Howlin-Bones/43237981/",
-"src": "skiddle"
-},
-{
-"title": "Ruby Tuesday ft. Mr Plow + Street Toast + MORE",
-"theatre": "Billy Bootleggers Nottingham",
-"genre": "Music",
-"start": "2026-12-22",
-"end": "2026-12-23",
-"url": "https://www.skiddle.com/whats-on/Nottingham/Billy-Bootleggers-Nottingham/Ruby-Tuesday-ft-Mr-Plow--Street-Toast--MORE/43195040/",
-"src": "skiddle"
-},
-{
-"title": "The Leeds City Stompers",
-"theatre": "Billy Bootleggers Nottingham",
-"genre": "Music",
-"start": "2026-12-26",
-"end": "2026-12-26",
-"url": "https://www.skiddle.com/whats-on/Nottingham/Billy-Bootleggers-Nottingham/The-Leeds-City-Stompers/43215464/",
-"src": "skiddle"
-},
-{
-"title": "Heavy Jams Merry Metal XMAS",
-"theatre": "Suburbia Southampton",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Heavy-Jams-Merry-Metal-XMAS/42815887/",
-"src": "skiddle"
-},
-{
-"title": "Michael Mathers - Eminem Tribute",
-"theatre": "Suburbia Southampton",
-"genre": "Music",
-"start": "2027-01-29",
-"end": "2027-01-29",
-"url": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Michael-Mathers---Eminem-Tribute/42612504/",
-"src": "skiddle"
-},
-{
-"title": "The Greatest MUSICALS Disco - Southampton",
-"theatre": "Suburbia Southampton",
-"genre": "Family",
-"start": "2027-03-12",
-"end": "2027-03-12",
-"url": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/The-Greatest-MUSICALS-Disco---Southampton/42793601/",
-"src": "skiddle"
-},
-{
 "title": "Phil Campbell",
 "theatre": "The Blue Dog",
 "genre": "Music",
@@ -66603,15 +66606,6 @@
 "src": "skiddle"
 },
 {
-"title": "RnB, Hip Hop + Afrobeats 'Til Late",
-"theatre": "The Blues Kitchen",
-"genre": "Music",
-"start": "2027-01-01",
-"end": "2027-01-30",
-"url": "https://www.skiddle.com/whats-on/Manchester/The-Blues-Kitchen/RnB-Hip-Hop--Afrobeats-Til-Late/42519787/",
-"src": "skiddle"
-},
-{
 "title": "Beyoncé: Celebrating 30 Years",
 "theatre": "The Blues Kitchen",
 "genre": "Music",
@@ -66621,12 +66615,48 @@
 "src": "skiddle"
 },
 {
+"title": "RnB, Hip Hop + Afrobeats 'Til Late",
+"theatre": "The Blues Kitchen",
+"genre": "Music",
+"start": "2027-01-01",
+"end": "2027-01-30",
+"url": "https://www.skiddle.com/whats-on/Manchester/The-Blues-Kitchen/RnB-Hip-Hop--Afrobeats-Til-Late/42519787/",
+"src": "skiddle"
+},
+{
 "title": "Fleetwood Mac: 50 Years of Rumours",
 "theatre": "The Blues Kitchen",
 "genre": "Music",
 "start": "2027-01-02",
 "end": "2027-01-02",
 "url": "https://www.skiddle.com/whats-on/Manchester/The-Blues-Kitchen/Fleetwood-Mac-50-Years-of-Rumours/43207263/",
+"src": "skiddle"
+},
+{
+"title": "Songs from the Shows by Candlelight (6pm)",
+"theatre": "Actors Church (St Paul's Covent Garden)",
+"genre": "Music",
+"start": "2027-01-02",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/London/Actors-Church-%28St-Paul%27s-Covent-Garden%29/Songs-from-the-Shows-by-Candlelight-6pm/42721098/",
+"src": "skiddle"
+},
+{
+"title": "Moonlight Sonata by Candlelight",
+"theatre": "Actors Church (St Paul's Covent Garden)",
+"genre": "Music",
+"start": "2027-01-02",
+"end": "2027-01-02",
+"url": "https://www.skiddle.com/whats-on/London/Actors-Church-%28St-Paul%27s-Covent-Garden%29/Moonlight-Sonata-by-Candlelight/43367293/",
+"src": "skiddle"
+},
+{
+"title": "New Year's Eve Vivaldi Four Seasons by Candlelight",
+"theatre": "Actors Church (St Paul's Covent Garden)",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/London/Actors-Church-%28St-Paul%27s-Covent-Garden%29/New-Years-Eve-Vivaldi-Four-Seasons-by-Candlelight/42721624/",
 "src": "skiddle"
 },
 {
@@ -66873,6 +66903,33 @@
 "src": "skiddle"
 },
 {
+"title": "Let it Be - The Music of the Beatles",
+"theatre": "Linenhall Arts Centre",
+"genre": "Music",
+"start": "2027-01-23",
+"end": "2027-01-23",
+"url": "https://www.skiddle.com/whats-on/Ireland/Linenhall-Arts-Centre/Let-it-Be---The-Music-of-the-Beatles/43237123/",
+"src": "skiddle"
+},
+{
+"title": "Andrew Ryan Honest Capacity Tour 2026",
+"theatre": "Linenhall Arts Centre",
+"genre": "Comedy",
+"start": "2027-01-15",
+"end": "2027-01-15",
+"url": "https://www.skiddle.com/whats-on/Ireland/Linenhall-Arts-Centre/Andrew-Ryan-Honest-Capacity-Tour-2026/43237122/",
+"src": "skiddle"
+},
+{
+"title": "BYSTANDERS by Dave Mc Evoy",
+"theatre": "Linenhall Arts Centre",
+"genre": "Play",
+"start": "2027-01-28",
+"end": "2027-01-28",
+"url": "https://www.skiddle.com/whats-on/Ireland/Linenhall-Arts-Centre/BYSTANDERS-by-Dave-Mc-Evoy/43237124/",
+"src": "skiddle"
+},
+{
 "title": "Tuesday Night Comedy! Free SHOT With Every Ticket",
 "theatre": "Big Belly Bar And Comedy Club Southbank",
 "genre": "Comedy",
@@ -66985,7 +67042,7 @@
 "theatre": "Canalhouse Bar",
 "genre": "Comedy",
 "start": "2027-01-13",
-"end": "2027-02-10",
+"end": "2027-02-24",
 "url": "https://www.skiddle.com/whats-on/Nottingham/Canalhouse-Bar/Canalhouse-2-Comedy-Night/43276468/",
 "src": "skiddle"
 },
@@ -67111,7 +67168,7 @@
 "theatre": "Shakespeare's Globe",
 "genre": "Play",
 "start": "2027-01-27",
-"end": "2027-01-27",
+"end": "2027-01-28",
 "url": "https://www.skiddle.com/whats-on/London/Shakespeare%27s-Globe/Julius-Caesar-2027/42617703/",
 "src": "skiddle"
 },
@@ -67917,42 +67974,6 @@
 "src": "skiddle"
 },
 {
-"title": "Duh-pecan",
-"theatre": "Skiddle",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Preston/Skiddle/Duh-pecan/43376620/",
-"src": "skiddle"
-},
-{
-"title": "Oddly-out",
-"theatre": "Skiddle",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2027-01-03",
-"url": "https://www.skiddle.com/whats-on/Preston/Skiddle/Oddly-out/43376638/",
-"src": "skiddle"
-},
-{
-"title": "Pete Shoulder",
-"theatre": "The Magnesia Bank",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/The-Magnesia-Bank/Pete-Shoulder/43223611/",
-"src": "skiddle"
-},
-{
-"title": "Project Black",
-"theatre": "The Magnesia Bank",
-"genre": "Music",
-"start": "2027-01-23",
-"end": "2027-01-23",
-"url": "https://www.skiddle.com/whats-on/Newcastle-on-Tyne/The-Magnesia-Bank/Project-Black/43213621/",
-"src": "skiddle"
-},
-{
 "title": "Sergeant (Full Band) Live at Durty Murphy's",
 "theatre": "Durty Murphy's",
 "genre": "Music",
@@ -67971,24 +67992,6 @@
 "src": "skiddle"
 },
 {
-"title": "Big Condo Records Presents Raise The Volume 2",
-"theatre": "Fuel Cafe Bar",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Manchester/Fuel-Cafe-Bar/Big-Condo-Records-Presents-Raise-The-Volume-2/43213736/",
-"src": "skiddle"
-},
-{
-"title": "Big Condo Records Presents Raise The Volume 3",
-"theatre": "Fuel Cafe Bar",
-"genre": "Music",
-"start": "2027-01-15",
-"end": "2027-01-15",
-"url": "https://www.skiddle.com/whats-on/Manchester/Fuel-Cafe-Bar/Big-Condo-Records-Presents-Raise-The-Volume-3/43363745/",
-"src": "skiddle"
-},
-{
 "title": "Maunder's Christmas Gig at AATMA",
 "theatre": "Aatma",
 "genre": "Music",
@@ -68004,24 +68007,6 @@
 "start": "2027-09-04",
 "end": "2027-09-04",
 "url": "https://www.skiddle.com/whats-on/Manchester/Aatma/Just-The-Brave-Red-Hot-Tour--Manchester/43356404/",
-"src": "skiddle"
-},
-{
-"title": "Pink Floyd Live Tribute | Mega Laser Show | London",
-"theatre": "The Greenwood Theatre",
-"genre": "Music",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/London/The-Greenwood-Theatre/Pink-Floyd-Live-Tribute--Mega-Laser-Show--London/42724413/",
-"src": "skiddle"
-},
-{
-"title": "The Grinch Live Hosted Cinema | London",
-"theatre": "The Greenwood Theatre",
-"genre": "Family",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/London/The-Greenwood-Theatre/The-Grinch-Live-Hosted-Cinema--London/43010556/",
 "src": "skiddle"
 },
 {
@@ -68079,6 +68064,24 @@
 "src": "skiddle"
 },
 {
+"title": "Ruby Tuesday ft. Mr Plow + Street Toast + MORE",
+"theatre": "Billy Bootleggers Nottingham",
+"genre": "Music",
+"start": "2026-12-22",
+"end": "2026-12-23",
+"url": "https://www.skiddle.com/whats-on/Nottingham/Billy-Bootleggers-Nottingham/Ruby-Tuesday-ft-Mr-Plow--Street-Toast--MORE/43195040/",
+"src": "skiddle"
+},
+{
+"title": "The Leeds City Stompers",
+"theatre": "Billy Bootleggers Nottingham",
+"genre": "Music",
+"start": "2026-12-26",
+"end": "2026-12-26",
+"url": "https://www.skiddle.com/whats-on/Nottingham/Billy-Bootleggers-Nottingham/The-Leeds-City-Stompers/43215464/",
+"src": "skiddle"
+},
+{
 "title": "Christmas at the Musicals",
 "theatre": "Peterborough Cathedral",
 "genre": "Music",
@@ -68094,24 +68097,6 @@
 "start": "2026-12-23",
 "end": "2026-12-23",
 "url": "https://www.skiddle.com/whats-on/Peterborough/Peterborough-Cathedral/Vivaldi-Four-Seasons-at-Christmas-by-Candlelight/42491697/",
-"src": "skiddle"
-},
-{
-"title": "A vintage Christmas",
-"theatre": "The Swigg Swansea",
-"genre": "Music",
-"start": "2026-12-22",
-"end": "2026-12-22",
-"url": "https://www.skiddle.com/whats-on/Swansea/The-Swigg-Swansea/A-vintage-Christmas/43251747/",
-"src": "skiddle"
-},
-{
-"title": "Boxing Day House Party",
-"theatre": "The Swigg Swansea",
-"genre": "Music",
-"start": "2026-12-26",
-"end": "2026-12-26",
-"url": "https://www.skiddle.com/whats-on/Swansea/The-Swigg-Swansea/Boxing-Day-House-Party/43213624/",
 "src": "skiddle"
 },
 {
@@ -68506,7 +68491,7 @@
 "theatre": "Soho Dublin",
 "genre": "Music",
 "start": "2027-01-02",
-"end": "2027-01-23",
+"end": "2027-01-30",
 "url": "https://www.skiddle.com/whats-on/Ireland/Soho-Dublin/LETS-DANCE-OVER-35s-DAY-PARTY/43350784/",
 "src": "skiddle"
 },
@@ -68565,24 +68550,6 @@
 "src": "skiddle"
 },
 {
-"title": "Songs from the Shows by Candlelight (6pm)",
-"theatre": "Actors Church (St Paul's Covent Garden)",
-"genre": "Music",
-"start": "2027-01-02",
-"end": "2027-01-29",
-"url": "https://www.skiddle.com/whats-on/London/Actors-Church-%28St-Paul%27s-Covent-Garden%29/Songs-from-the-Shows-by-Candlelight-6pm/42721098/",
-"src": "skiddle"
-},
-{
-"title": "Moonlight Sonata by Candlelight",
-"theatre": "Actors Church (St Paul's Covent Garden)",
-"genre": "Music",
-"start": "2027-01-02",
-"end": "2027-01-02",
-"url": "https://www.skiddle.com/whats-on/London/Actors-Church-%28St-Paul%27s-Covent-Garden%29/Moonlight-Sonata-by-Candlelight/43367293/",
-"src": "skiddle"
-},
-{
 "title": "Melanie Baker",
 "theatre": "The Victoria",
 "genre": "Music",
@@ -68634,6 +68601,24 @@
 "start": "2027-01-22",
 "end": "2027-01-23",
 "url": "https://www.skiddle.com/whats-on/Uxbridge/BROOKHOUSE-FC/Roots-Rebellion-Meets-Jah-Orthodox---The-Birthday-Session/43221503/",
+"src": "skiddle"
+},
+{
+"title": "Weird Frequency Presents : Yuppie Supper and Woke Nonsense",
+"theatre": "Eagle Inn",
+"genre": "Music",
+"start": "2027-01-08",
+"end": "2027-01-08",
+"url": "https://www.skiddle.com/whats-on/Manchester/Eagle-Inn/Weird-Frequency-Presents--Yuppie-Supper-and-Woke-Nonsense/43260160/",
+"src": "skiddle"
+},
+{
+"title": "IVW - Ventelles, Amber Elara, 11th & Orange | Eagle Inn",
+"theatre": "Eagle Inn",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Manchester/Eagle-Inn/IVW---Ventelles-Amber-Elara-11th--Orange--Eagle-Inn/43244938/",
 "src": "skiddle"
 },
 {
@@ -68721,9 +68706,27 @@
 "title": "Elf Pop Dreams - Christmas Cracker LIVE",
 "theatre": "Viva Blackpool   The Show And Party Venue",
 "genre": "Family",
-"start": "2026-12-20",
+"start": "2026-12-23",
 "end": "2026-12-24",
-"url": "https://www.skiddle.com/whats-on/Blackpool/Viva-Blackpool---The-Show-And-Party-Venue/Elf-Pop-Dreams---Christmas-Cracker-LIVE/42826298/",
+"url": "https://www.skiddle.com/whats-on/Blackpool/Viva-Blackpool---The-Show-And-Party-Venue/Elf-Pop-Dreams---Christmas-Cracker-LIVE/42826299/",
+"src": "skiddle"
+},
+{
+"title": "Sounds of Bossa Nova with Mario Bakuna - Live @Other Space Arts",
+"theatre": "Other Space Arts",
+"genre": "Music",
+"start": "2027-01-09",
+"end": "2027-01-09",
+"url": "https://www.skiddle.com/whats-on/Slough/Other-Space-Arts/Sounds-of-Bossa-Nova-with-Mario-Bakuna---Live-Other-Space-Arts/43357901/",
+"src": "skiddle"
+},
+{
+"title": "Ollie Dixon (& band) + Nick Byrne live @ Other Space Arts",
+"theatre": "Other Space Arts",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Slough/Other-Space-Arts/Ollie-Dixon--band---Nick-Byrne-live--Other-Space-Arts/43181437/",
 "src": "skiddle"
 },
 {
@@ -68799,24 +68802,6 @@
 "src": "skiddle"
 },
 {
-"title": "Not The Knot (A Tribute to Slipknot) Live at The Stirling Castle",
-"theatre": "The Stirling Castle",
-"genre": "Music",
-"start": "2027-01-15",
-"end": "2027-01-15",
-"url": "https://www.skiddle.com/whats-on/Bridlington/The-Stirling-Castle/Not-The-Knot-A-Tribute-to-Slipknot-Live-at-The-Stirling-Castle/42662820/",
-"src": "skiddle"
-},
-{
-"title": "Strange Angels (a Tribute to The Cure) Live at Stirling Castle",
-"theatre": "The Stirling Castle",
-"genre": "Music",
-"start": "2027-01-22",
-"end": "2027-01-22",
-"url": "https://www.skiddle.com/whats-on/Bridlington/The-Stirling-Castle/Strange-Angels-a-Tribute-to-The-Cure-Live-at-Stirling-Castle/42823580/",
-"src": "skiddle"
-},
-{
 "title": "After Six x Indie Ignition Presents: NOISE",
 "theatre": "Kazimier Stockroom",
 "genre": "Music",
@@ -68868,24 +68853,6 @@
 "start": "2027-01-23",
 "end": "2027-01-23",
 "url": "https://www.skiddle.com/whats-on/Sheffield/Arundel-Emporium/Arson--Arundel-Emporium/43363829/",
-"src": "skiddle"
-},
-{
-"title": "Illumination.",
-"theatre": "Canvas",
-"genre": "Music",
-"start": "2027-01-16",
-"end": "2027-01-17",
-"url": "https://www.skiddle.com/whats-on/Bournemouth/Canvas/Illumination/43236543/",
-"src": "skiddle"
-},
-{
-"title": "Jaggers Comedy Club - Saturday Stand Up in Bournemouth",
-"theatre": "Canvas",
-"genre": "Comedy",
-"start": "2027-02-20",
-"end": "2027-02-20",
-"url": "https://www.skiddle.com/whats-on/Bournemouth/Canvas/Jaggers-Comedy-Club---Saturday-Stand-Up-in-Bournemouth/43239362/",
 "src": "skiddle"
 },
 {
@@ -69051,21 +69018,21 @@
 "src": "skiddle"
 },
 {
-"title": "Let it Be - The Music of the Beatles",
-"theatre": "Linenhall Arts Centre",
+"title": "Snug Live Sessions w/The Standbys",
+"theatre": "The Snug Coffee House",
 "genre": "Music",
 "start": "2027-01-23",
 "end": "2027-01-23",
-"url": "https://www.skiddle.com/whats-on/Ireland/Linenhall-Arts-Centre/Let-it-Be---The-Music-of-the-Beatles/43237123/",
+"url": "https://www.skiddle.com/whats-on/Manchester/The-Snug-Coffee-House/Snug-Live-Sessions-wThe-Standbys/43205314/",
 "src": "skiddle"
 },
 {
-"title": "Andrew Ryan Honest Capacity Tour 2026",
-"theatre": "Linenhall Arts Centre",
-"genre": "Comedy",
-"start": "2027-01-15",
-"end": "2027-01-15",
-"url": "https://www.skiddle.com/whats-on/Ireland/Linenhall-Arts-Centre/Andrew-Ryan-Honest-Capacity-Tour-2026/43237122/",
+"title": "CRUZ - Atherton",
+"theatre": "The Snug Coffee House",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Manchester/The-Snug-Coffee-House/CRUZ---Atherton/43367244/",
 "src": "skiddle"
 },
 {
@@ -69177,6 +69144,42 @@
 "src": "skiddle"
 },
 {
+"title": "Michael Mathers - Eminem Tribute",
+"theatre": "Suburbia Southampton",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/Michael-Mathers---Eminem-Tribute/42612504/",
+"src": "skiddle"
+},
+{
+"title": "The Greatest MUSICALS Disco - Southampton",
+"theatre": "Suburbia Southampton",
+"genre": "Family",
+"start": "2027-03-12",
+"end": "2027-03-12",
+"url": "https://www.skiddle.com/whats-on/Southampton/Suburbia-Southampton/The-Greatest-MUSICALS-Disco---Southampton/42793601/",
+"src": "skiddle"
+},
+{
+"title": "Rachmaninov by Candlelight",
+"theatre": "St Giles' Cathedral",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Edinburgh/St-Giles%27-Cathedral/Rachmaninov-by-Candlelight/42734435/",
+"src": "skiddle"
+},
+{
+"title": "Vivaldi Four Seasons by Candlelight",
+"theatre": "St Giles' Cathedral",
+"genre": "Music",
+"start": "2027-01-29",
+"end": "2027-01-29",
+"url": "https://www.skiddle.com/whats-on/Edinburgh/St-Giles%27-Cathedral/Vivaldi-Four-Seasons-by-Candlelight/42734452/",
+"src": "skiddle"
+},
+{
 "title": "LOVELOST + Special Guests",
 "theatre": "The King Arthur",
 "genre": "Music",
@@ -69192,6 +69195,24 @@
 "start": "2027-05-14",
 "end": "2027-05-16",
 "url": "https://www.skiddle.com/whats-on/Bath/The-King-Arthur/Glastonbury-Psychfest/42698890/",
+"src": "skiddle"
+},
+{
+"title": "The International Championship of Collegiate A Cappella UK QF 2",
+"theatre": "Squire Performing Arts Centre",
+"genre": "Music",
+"start": "2027-01-30",
+"end": "2027-01-30",
+"url": "https://www.skiddle.com/whats-on/Nottingham/Squire-Performing-Arts-Centre/The-International-Championship-of-Collegiate-A-Cappella-UK-QF-2/43267665/",
+"src": "skiddle"
+},
+{
+"title": "The George Harrison Project",
+"theatre": "Squire Performing Arts Centre",
+"genre": "Festival",
+"start": "2027-04-10",
+"end": "2027-04-10",
+"url": "https://www.skiddle.com/whats-on/Nottingham/Squire-Performing-Arts-Centre/The-George-Harrison-Project/43355132/",
 "src": "skiddle"
 },
 {
@@ -69298,7 +69319,7 @@
 "theatre": "Dragonfly",
 "genre": "Comedy",
 "start": "2027-01-26",
-"end": "2027-02-16",
+"end": "2027-02-23",
 "url": "https://www.skiddle.com/whats-on/Edinburgh/Dragonfly/Spandex-Comedy---5-Star-Comedy-Every-Tuesday-Night-In-Edinburgh/43258590/",
 "src": "skiddle"
 },
@@ -69354,6 +69375,24 @@
 "start": "2027-02-12",
 "end": "2027-02-12",
 "url": "https://www.skiddle.com/whats-on/Southampton/Papillon/Stand-Up-Comedy-with-Lloyd-Griffith-Finlay-Christie--Blank-Pen/43368803/",
+"src": "skiddle"
+},
+{
+"title": "THE JOKE LAB - An Experimental New Material Comedy Night",
+"theatre": "Cosy Club Canterbury",
+"genre": "Comedy",
+"start": "2027-01-12",
+"end": "2027-01-12",
+"url": "https://www.skiddle.com/whats-on/Canterbury/Cosy-Club-Canterbury/THE-JOKE-LAB---An-Experimental-New-Material-Comedy-Night/43360714/",
+"src": "skiddle"
+},
+{
+"title": "Captain Breadbeard's Alternative Comedy Night",
+"theatre": "Cosy Club Canterbury",
+"genre": "Comedy",
+"start": "2027-01-28",
+"end": "2027-01-28",
+"url": "https://www.skiddle.com/whats-on/Canterbury/Cosy-Club-Canterbury/Captain-Breadbeards-Alternative-Comedy-Night/43387781/",
 "src": "skiddle"
 },
 {
@@ -69450,9 +69489,9 @@
 "title": "Dick Whittington And His Cat - Family Tickets",
 "theatre": "Kings Head Theatre",
 "genre": "Play",
-"start": "2026-12-20",
+"start": "2026-12-21",
 "end": "2027-01-03",
-"url": "https://www.skiddle.com/whats-on/London/Kings-Head-Theatre/Dick-Whittington-And-His-Cat---Family-Tickets/42815281/",
+"url": "https://www.skiddle.com/whats-on/London/Kings-Head-Theatre/Dick-Whittington-And-His-Cat---Family-Tickets/42815280/",
 "src": "skiddle"
 },
 {
@@ -69462,24 +69501,6 @@
 "start": "2026-12-22",
 "end": "2027-01-02",
 "url": "https://www.skiddle.com/whats-on/London/Kings-Head-Theatre/Dick-Whittington-And-His-Cat---Adult-Tickets/42793852/",
-"src": "skiddle"
-},
-{
-"title": "Caveat Emptor - A Ghost Story for Christmas",
-"theatre": "Samlesbury Hall",
-"genre": "Play",
-"start": "2026-12-20",
-"end": "2026-12-21",
-"url": "https://www.skiddle.com/whats-on/Preston/Samlesbury-Hall/Caveat-Emptor---A-Ghost-Story-for-Christmas/41665864/",
-"src": "skiddle"
-},
-{
-"title": "Hocus Pocus!",
-"theatre": "Samlesbury Hall",
-"genre": "Family",
-"start": "2027-02-15",
-"end": "2027-02-18",
-"url": "https://www.skiddle.com/whats-on/Preston/Samlesbury-Hall/Hocus-Pocus/43256601/",
 "src": "skiddle"
 },
 {
@@ -69496,8 +69517,26 @@
 "theatre": "Noel Coward Theatre",
 "genre": "Play",
 "start": "2027-01-21",
-"end": "2027-01-27",
+"end": "2027-01-28",
 "url": "https://www.skiddle.com/whats-on/London/Noel-Coward-Theatre/August-Osage-County/43353544/",
+"src": "skiddle"
+},
+{
+"title": "Caveat Emptor - A Ghost Story for Christmas",
+"theatre": "Samlesbury Hall",
+"genre": "Play",
+"start": "2026-12-21",
+"end": "2026-12-21",
+"url": "https://www.skiddle.com/whats-on/Preston/Samlesbury-Hall/Caveat-Emptor---A-Ghost-Story-for-Christmas/41665865/",
+"src": "skiddle"
+},
+{
+"title": "Hocus Pocus!",
+"theatre": "Samlesbury Hall",
+"genre": "Family",
+"start": "2027-02-15",
+"end": "2027-02-18",
+"url": "https://www.skiddle.com/whats-on/Preston/Samlesbury-Hall/Hocus-Pocus/43256601/",
 "src": "skiddle"
 },
 {
@@ -69513,9 +69552,9 @@
 "title": "The Tailor of Gloucester",
 "theatre": "Salisbury Playhouse",
 "genre": "Family",
-"start": "2026-12-20",
+"start": "2026-12-22",
 "end": "2026-12-27",
-"url": "https://www.skiddle.com/whats-on/Salisbury/Salisbury-Playhouse/The-Tailor-of-Gloucester/42607437/",
+"url": "https://www.skiddle.com/whats-on/Salisbury/Salisbury-Playhouse/The-Tailor-of-Gloucester/42607438/",
 "src": "skiddle"
 },
 {
@@ -69540,9 +69579,9 @@
 "title": "The Santa Experience at The Hayloft 2026",
 "theatre": "The Hayloft Cheshire",
 "genre": "Family",
-"start": "2026-12-20",
+"start": "2026-12-21",
 "end": "2026-12-24",
-"url": "https://www.skiddle.com/whats-on/Warrington/The-Hayloft-Cheshire/The-Santa-Experience-at-The-Hayloft-2026/42793629/",
+"url": "https://www.skiddle.com/whats-on/Warrington/The-Hayloft-Cheshire/The-Santa-Experience-at-The-Hayloft-2026/42793630/",
 "src": "skiddle"
 },
 {
@@ -69555,30 +69594,12 @@
 "src": "skiddle"
 },
 {
-"title": "Family Feastival",
-"theatre": "Boxpark Liverpool",
-"genre": "Family",
-"start": "2026-12-20",
-"end": "2026-12-20",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Boxpark-Liverpool/Family-Feastival/42481848/",
-"src": "skiddle"
-},
-{
-"title": "Mini Ravers Liverpool",
-"theatre": "Boxpark Liverpool",
-"genre": "Family",
-"start": "2027-04-08",
-"end": "2027-04-08",
-"url": "https://www.skiddle.com/whats-on/Liverpool/Boxpark-Liverpool/Mini-Ravers-Liverpool/43195244/",
-"src": "skiddle"
-},
-{
 "title": "Christmas at Silverstone",
 "theatre": "Silverstone Circuit",
 "genre": "Family",
-"start": "2026-12-20",
+"start": "2026-12-21",
 "end": "2026-12-31",
-"url": "https://www.skiddle.com/whats-on/Northampton/Silverstone-Circuit/Christmas-at-Silverstone/42793825/",
+"url": "https://www.skiddle.com/whats-on/Northampton/Silverstone-Circuit/Christmas-at-Silverstone/42793826/",
 "src": "skiddle"
 },
 {
@@ -69627,24 +69648,6 @@
 "src": "skiddle"
 },
 {
-"title": "Run Away Festival - New Year's Eve 2026",
-"theatre": "Chelmsford Racecourse",
-"genre": "Festival",
-"start": "2026-12-31",
-"end": "2027-01-01",
-"url": "https://www.skiddle.com/whats-on/Chelmsford/Chelmsford-Racecourse/Run-Away-Festival---New-Years-Eve-2026/43145503/",
-"src": "skiddle"
-},
-{
-"title": "Run Away Festival 2027 - Bank Hol Sat 29 & Sun 30 May - Essex",
-"theatre": "Chelmsford Racecourse",
-"genre": "Festival",
-"start": "2027-05-29",
-"end": "2027-05-30",
-"url": "https://www.skiddle.com/festivals/run-away-festival-essex/",
-"src": "skiddle"
-},
-{
 "title": "Run Away NYE - Paid Buses & Car Park Tickets",
 "theatre": "Chelmsford City Racecourse",
 "genre": "Festival",
@@ -69660,6 +69663,24 @@
 "start": "2026-12-31",
 "end": "2027-01-01",
 "url": "https://www.skiddle.com/whats-on/Chelmsford/Chelmsford-City-Racecourse/Run-Away-NYE---VIP-ON-STAGE-UPGRADES/43233286/",
+"src": "skiddle"
+},
+{
+"title": "Run Away Festival - New Year's Eve 2026",
+"theatre": "Chelmsford Racecourse",
+"genre": "Festival",
+"start": "2026-12-31",
+"end": "2027-01-01",
+"url": "https://www.skiddle.com/whats-on/Chelmsford/Chelmsford-Racecourse/Run-Away-Festival---New-Years-Eve-2026/43145503/",
+"src": "skiddle"
+},
+{
+"title": "Run Away Festival 2027 - Bank Hol Sat 29 & Sun 30 May - Essex",
+"theatre": "Chelmsford Racecourse",
+"genre": "Festival",
+"start": "2027-05-29",
+"end": "2027-05-30",
+"url": "https://www.skiddle.com/festivals/run-away-festival-essex/",
 "src": "skiddle"
 },
 {
@@ -70226,7 +70247,7 @@
 "genre": "Festival",
 "start": "2027-06-05",
 "end": "2027-06-05",
-"url": "https://www.skiddle.com/festivals/groovebox-in-the-park/",
+"url": "https://www.skiddle.com/whats-on/Nottingham/Wollaton-Hall-Park/JAMIE-JONES-HEDEX--more--Groovebox-In-The-Park-2027/43127368/",
 "src": "skiddle"
 },
 {
@@ -72574,10 +72595,10 @@
 -0.128,
 "London"
 ],
-"Camp And Furnace": [
+"The Jacaranda Club": [
 "Liverpool",
-53.3945,
--2.9805,
+53.4024,
+-2.9796,
 "North"
 ],
 "Chichester Festival Theatre": [
@@ -72592,11 +72613,23 @@
 -9.3038,
 ""
 ],
-"The Jacaranda Club": [
+"The Ferry": [
+"Glasgow",
+55.8563,
+-4.2685,
+"Scotland"
+],
+"Camp And Furnace": [
 "Liverpool",
-53.4024,
--2.9796,
+53.3945,
+-2.9805,
 "North"
+],
+"The Boom Boom Club": [
+"Sutton",
+51.3665,
+-0.2054,
+"London"
 ],
 "The Old Savoy   Home Of The Deco Theatre": [
 "Northampton",
@@ -72616,18 +72649,6 @@
 -2.9876,
 "North"
 ],
-"The Boom Boom Club": [
-"Sutton",
-51.3665,
--0.2054,
-"London"
-],
-"The Ferry": [
-"Glasgow",
-55.8563,
--4.2685,
-"Scotland"
-],
 "New Cross Inn": [
 "London",
 51.4758,
@@ -72640,17 +72661,23 @@
 -0.1369,
 "London"
 ],
+"HMV EMPIRE COVENTRY": [
+"Coventry",
+52.4073,
+-1.5112,
+"Midlands"
+],
 "The Attic Southampton": [
 "Southampton",
 50.915,
 -1.4863,
 "South & East"
 ],
-"Frostfyr Festival   Spiegeltent": [
-"Glasgow",
-55.8615,
--4.2818,
-"Scotland"
+"The Wardrobe": [
+"Leeds",
+53.7971,
+-1.5338,
+"North"
 ],
 "St Peter's Church": [
 "Shipley",
@@ -72664,6 +72691,18 @@
 -0.1307,
 "South & East"
 ],
+"The Black Prince": [
+"Northampton",
+52.2402,
+-0.8885,
+"Midlands"
+],
+"The Flowerpot": [
+"Derby",
+52.9263,
+-1.4796,
+"Midlands"
+],
 "The Ferret": [
 "Preston",
 53.764,
@@ -72675,12 +72714,6 @@
 54.8971,
 -2.9365,
 "North"
-],
-"The Glee Club": [
-"Birmingham",
-52.4746,
--1.8965,
-"Midlands"
 ],
 "Canvas Mansfield": [
 "Mansfield",
@@ -72700,12 +72733,6 @@
 -1.8843,
 "Midlands"
 ],
-"HMV EMPIRE COVENTRY": [
-"Coventry",
-52.4073,
--1.5112,
-"Midlands"
-],
 "University Concert Hall Limerick Eire": [
 "Limerick",
 52.6743,
@@ -72717,6 +72744,12 @@
 51.3857,
 1.3765,
 "South & East"
+],
+"Freight Island Newcastle": [
+"Newcastle Upon Tyne",
+54.9726,
+-1.6174,
+"North"
 ],
 "City Comedy CLub | Trapeze Bar": [
 "LONDON",
@@ -72736,12 +72769,6 @@
 -2.9887,
 "North"
 ],
-"The Wardrobe": [
-"Leeds",
-53.7971,
--1.5338,
-"North"
-],
 "TAC London": [
 "London",
 51.5849,
@@ -72753,36 +72780,6 @@
 52.6441,
 -1.1354,
 "Midlands"
-],
-"Billy Bootleggers": [
-"Newcastle Upon Tyne",
-54.9754,
--1.5934,
-"North"
-],
-"Oh Yeah Music Centre": [
-"Belfast",
-54.6026,
--5.9273,
-"Northern Ireland"
-],
-"The Black Prince": [
-"Northampton",
-52.2402,
--0.8885,
-"Midlands"
-],
-"The Flowerpot": [
-"Derby",
-52.9263,
--1.4796,
-"Midlands"
-],
-"Depot": [
-"Cardiff",
-51.4714,
--3.1785,
-"Wales"
 ],
 "The Brickhouse": [
 "St.Helens",
@@ -72808,6 +72805,12 @@
 -8.6382,
 ""
 ],
+"The Continental": [
+"Preston",
+53.7502,
+-2.7069,
+"North"
+],
 "Jacaranda Baltic": [
 "Liverpool",
 53.3934,
@@ -72820,22 +72823,34 @@
 -1.4863,
 "South & East"
 ],
+"PictureHoose": [
+"Gourock",
+55.9616,
+-4.8208,
+"Scotland"
+],
+"Frostfyr Festival   Spiegeltent": [
+"Glasgow",
+55.8615,
+-4.2818,
+"Scotland"
+],
 "Yr Aelwyd": [
 "Port Talbot",
 51.5975,
 -3.7838,
 "Wales"
 ],
-"Freight Island Newcastle": [
-"Newcastle Upon Tyne",
-54.9726,
--1.6174,
-"North"
+"Depot": [
+"Cardiff",
+51.4714,
+-3.1785,
+"Wales"
 ],
-"Angels Cut Bar": [
-"Darlington",
-54.5253,
--1.5604,
+"Billy Bootleggers": [
+"Newcastle Upon Tyne",
+54.9754,
+-1.5934,
 "North"
 ],
 "The Victoria Inn": [
@@ -72850,17 +72865,23 @@
 -3.1851,
 "Scotland"
 ],
-"The Continental": [
-"Preston",
-53.7502,
--2.7069,
-"North"
+"The Glee Club": [
+"Birmingham",
+52.4746,
+-1.8965,
+"Midlands"
 ],
 "Artista Cafe And Gallery": [
 "Brighton",
 50.8221,
 -0.1402,
 "South & East"
+],
+"Oh Yeah Music Centre": [
+"Belfast",
+54.6026,
+-5.9273,
+"Northern Ireland"
 ],
 "The Monaco": [
 "Wigan",
@@ -72873,12 +72894,6 @@
 53.4063,
 -1.4931,
 "North"
-],
-"PictureHoose": [
-"Gourock",
-55.9616,
--4.8208,
-"Scotland"
 ],
 "Rollernation": [
 "London",
@@ -72946,6 +72961,12 @@
 -2.2442,
 "North"
 ],
+"Angels Cut Bar": [
+"Darlington",
+54.5253,
+-1.5604,
+"North"
+],
 "Dolans Pub": [
 "Limerick",
 52.6586,
@@ -72964,17 +72985,29 @@
 -1.4117,
 "South & East"
 ],
-"Hot Water Comedy Club (Blackstock Market)": [
-"Liverpool",
-53.4154,
--2.9885,
+"The Stirling Castle": [
+"Bridlington",
+54.0817,
+-0.1914,
 "North"
+],
+"Canvas": [
+"Bournemouth",
+50.7197,
+-1.8879,
+"South & East"
 ],
 "Peadar Kearney's Pub (Downstairs)": [
 "Dublin",
 53.3443,
 -6.2654,
 ""
+],
+"Hot Water Comedy Club (Blackstock Market)": [
+"Liverpool",
+53.4154,
+-2.9885,
+"North"
 ],
 "The Lyric Rooms": [
 "Ashby-de-la-Zouch",
@@ -73090,18 +73123,6 @@
 -1.9775,
 "South & East"
 ],
-"Billy Bootleggers Nottingham": [
-"Nottingham",
-52.9515,
--1.1458,
-"Midlands"
-],
-"Suburbia Southampton": [
-"Southampton",
-50.9135,
--1.3993,
-"South & East"
-],
 "The Blue Dog": [
 "Glasgow",
 55.8622,
@@ -73198,6 +73219,12 @@
 -2.2504,
 "North"
 ],
+"Actors Church (St Paul's Covent Garden)": [
+"London",
+51.511,
+-0.1246,
+"London"
+],
 "YES Pink Room": [
 "Manchester",
 53.4741,
@@ -73251,6 +73278,12 @@
 53.0457,
 -2.9958,
 "Wales"
+],
+"Linenhall Arts Centre": [
+"Castlebar",
+53.858,
+-9.2975,
+""
 ],
 "Big Belly Bar And Comedy Club Southbank": [
 "London",
@@ -73486,41 +73519,17 @@
 -4.2333,
 "Scotland"
 ],
-"Skiddle": [
-"Preston",
-53.8396,
--2.6247,
-"North"
-],
-"The Magnesia Bank": [
-"North Shields",
-55.0081,
--1.4439,
-"North"
-],
 "Durty Murphy's": [
 "Aberdeen",
 57.143,
 -2.112,
 "Scotland"
 ],
-"Fuel Cafe Bar": [
-"Withington, Manchest",
-53.4347,
--2.228,
-"North"
-],
 "Aatma": [
 "Manchester",
 53.4826,
 -2.2329,
 "North"
-],
-"The Greenwood Theatre": [
-"London",
-51.4991,
--0.0876,
-"London"
 ],
 "Sunderland Live": [
 "Houghton-le-Spring",
@@ -73540,17 +73549,17 @@
 -2.9777,
 "North"
 ],
+"Billy Bootleggers Nottingham": [
+"Nottingham",
+52.9515,
+-1.1458,
+"Midlands"
+],
 "Peterborough Cathedral": [
 "Peterborough",
 52.573,
 -0.241,
 "South & East"
-],
-"The Swigg Swansea": [
-"Swansea",
-51.6162,
--3.9392,
-"Wales"
 ],
 "Ultra Warehouse": [
 "Derby",
@@ -73702,12 +73711,6 @@
 -1.7805,
 "South & East"
 ],
-"Actors Church (St Paul's Covent Garden)": [
-"London",
-51.511,
--0.1246,
-"London"
-],
 "The Victoria": [
 "Birmingham",
 52.476,
@@ -73725,6 +73728,12 @@
 51.5334,
 -0.4156,
 "London"
+],
+"Eagle Inn": [
+"Salford",
+53.4873,
+-2.2512,
+"North"
 ],
 "The Hairy Dog": [
 "Derby",
@@ -73756,6 +73765,12 @@
 -3.0554,
 "North"
 ],
+"Other Space Arts": [
+"Windsor",
+51.4838,
+-0.6166,
+"South & East"
+],
 "The Abbey": [
 "Manchester",
 53.4616,
@@ -73780,12 +73795,6 @@
 -1.4804,
 "Midlands"
 ],
-"The Stirling Castle": [
-"Bridlington",
-54.0817,
--0.1914,
-"North"
-],
 "Kazimier Stockroom": [
 "Liverpool",
 53.4032,
@@ -73803,12 +73812,6 @@
 53.3764,
 -1.4714,
 "North"
-],
-"Canvas": [
-"Bournemouth",
-50.7197,
--1.8879,
-"South & East"
 ],
 "Bask": [
 "Stockport",
@@ -73864,11 +73867,11 @@
 -1.8864,
 "Midlands"
 ],
-"Linenhall Arts Centre": [
-"Castlebar",
-53.858,
--9.2975,
-""
+"The Snug Coffee House": [
+"Manchester",
+53.5239,
+-2.4935,
+"North"
 ],
 "Foxtails Chorley": [
 "Chorley",
@@ -73906,11 +73909,29 @@
 -1.0842,
 "South & East"
 ],
+"Suburbia Southampton": [
+"Southampton",
+50.9135,
+-1.3993,
+"South & East"
+],
+"St Giles' Cathedral": [
+"Edinburgh",
+55.9495,
+-3.1909,
+"Scotland"
+],
 "The King Arthur": [
 "Glastonbury",
 51.1465,
 -2.7209,
 "South & East"
+],
+"Squire Performing Arts Centre": [
+"Nottingham",
+52.9629,
+-1.1553,
+"Midlands"
 ],
 "The Glee Club Birmingham, England": [
 "Birmingham",
@@ -73966,6 +73987,12 @@
 -1.4121,
 "South & East"
 ],
+"Cosy Club Canterbury": [
+"Canterbury",
+51.2783,
+1.0802,
+"South & East"
+],
 "Stockport Garrick Theatre": [
 "Stockport",
 53.4006,
@@ -74002,17 +74029,17 @@
 -0.1025,
 "London"
 ],
-"Samlesbury Hall": [
-"Preston",
-53.7696,
--2.5728,
-"North"
-],
 "Noel Coward Theatre": [
 "London",
 51.5111,
 -0.1272,
 "London"
+],
+"Samlesbury Hall": [
+"Preston",
+53.7696,
+-2.5728,
+"North"
 ],
 "Salisbury Playhouse": [
 "Salisbury",
@@ -74032,12 +74059,6 @@
 -2.6777,
 ""
 ],
-"Boxpark Liverpool": [
-"Liverpool",
-53.3939,
--2.9784,
-"North"
-],
 "Silverstone Circuit": [
 "Northampton",
 52.123,
@@ -74056,16 +74077,16 @@
 -0.1615,
 "London"
 ],
-"Chelmsford Racecourse": [
-"Chelmsford",
-51.842,
-0.5128,
-"South & East"
-],
 "Chelmsford City Racecourse": [
 "Chelmsford",
 51.842,
 0.5126,
+"South & East"
+],
+"Chelmsford Racecourse": [
+"Chelmsford",
+51.842,
+0.5128,
 "South & East"
 ],
 "The Brindley": [
@@ -74659,6 +74680,13 @@
 "Watergate Bay": "2026-11-24",
 "XOYO": "2026-11-22",
 "Y Meirion": "2026-11-22",
-"York Acorn RLC": "2026-11-21"
+"York Acorn RLC": "2026-11-21",
+"The Victoria": "2026-12-20",
+"Madam Lola's Cabaret And Vaudeville": "2026-12-20",
+"Oslo Hackney London": "2026-12-20",
+"Union Chapel": "2026-12-20",
+"Foxtails Chorley": "2026-12-20",
+"St Georges Hall": "2026-12-20",
+"Handyman Supermarket": "2026-12-20"
 }
 }

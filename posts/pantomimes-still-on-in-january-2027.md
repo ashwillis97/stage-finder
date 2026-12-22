@@ -1,14 +1,10 @@
-title: The pantomimes still running in January
+title: Pantomimes still running in January 2027
 date: 2026-12-22
-description: Missed out before Christmas? These pantomimes carry on into the new year, and one runs until the end of January.
+description: Ten pantomimes that carry on past the first week of January, with their closing dates.
 
-Most pantomimes finish within a few days of New Year, but not all of them. We went through our listings to find the big ones that are still going once the schools are back. If December has already filled up, January may be the easier time to go.
+Most of the pantomimes on Find a Show close by 3 January. The ten below run for at least another week, so you can still book one after the Christmas holidays.
 
-## The longest run is in Birmingham
-
-[Birmingham Hippodrome](/venues/birmingham-hippodrome/) has the latest finish of the major pantomimes we list. Its Sleeping Beauty runs until 31 January, two weeks after the next ones close.
-
-## Where to go, by closing date
+## Closing dates
 
 | Pantomime | Venue | Runs until |
 |---|---|---|
@@ -23,14 +19,14 @@ Most pantomimes finish within a few days of New Year, but not all of them. We we
 | The Adventures of Pinocchio | [Edinburgh Festival Theatre](/venues/edinburgh-festival-theatre/) | 17 January |
 | Sleeping Beauty | [Birmingham Hippodrome](/venues/birmingham-hippodrome/) | 31 January |
 
-Belfast has two to choose from, both finishing on the same Sunday.
+Sleeping Beauty at Birmingham Hippodrome is the last of these to close, two weeks after Bradford and Edinburgh.
 
-## One that starts in January
+## Aladdin opens in Whitby on 11 January
 
-[Whitby Pavilion](/venues/whitby-pavilion-theatre/) goes the other way. Its Aladdin opens on 11 January and runs for the week, up to 16 January.
+[Whitby Pavilion](/venues/whitby-pavilion-theatre/) has a pantomime that starts after most have finished. Its Aladdin runs from 11 to 16 January.
 
-## A relaxed performance
+## Relaxed performance in Milton Keynes
 
-[Milton Keynes Theatre](/venues/milton-keynes-theatre/) lists a relaxed performance of Sleeping Beauty on 6 January. Relaxed performances usually have softer sound and lighting, and a more easygoing approach to noise and moving about. Ask the theatre what it changes on the day.
+[Milton Keynes Theatre](/venues/milton-keynes-theatre/) lists a relaxed performance of Sleeping Beauty on 6 January. Theatres often soften the sound and lighting for these and don't mind people moving about or making noise. The theatre can tell you what it changes for this one.
 
-For everything else that's on this season, see the full [pantomime list](/pantomime/).
+The [pantomime page](/pantomime/) lists every pantomime we have, by town and city.

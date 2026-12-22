@@ -21,6 +21,8 @@ Usefulness
 - Do not repeat a subject, or reuse a structure, from the last six posts.
 
 Style
+- Read posts/HUMANIZER.txt in full before you write, and keep its patterns out of the first draft. Before publishing, check
+  the title, description, headings and every sentence against it again, and rewrite anything that matches.
 - UK English, plain and friendly, 300 to 600 words. Short sentences, sentence-case headings.
 - No emoji, no exclamation marks of your own, no "whether you're X or Y", no "from X to Y" lists, no rule-of-three
   padding, no closing summary, no em dashes.

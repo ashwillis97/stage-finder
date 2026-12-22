@@ -1,10 +1,8 @@
 title: The comedy tours playing the most UK venues in 2027
 date: 2026-12-22
-description: We counted the UK venues for every comedy tour we list. The one at the top has 34 of them.
+description: Scott Bennett's tour is at 34 of the UK venues we list. Here are the next seven.
 
-The more places a tour visits, the better the chance that one of them is near you. So we counted how many different UK venues each comedy tour has in our listings, from now on.
-
-## The top eight
+We counted how many UK venues each comedy tour has in our listings from 22 December 2026 onwards. Scott Bennett has the most, with 34.
 
 | Act | Show | Venues | Dates from |
 |---|---|---|---|
@@ -17,18 +15,16 @@ The more places a tour visits, the better the chance that one of them is near yo
 | Sophie McCartney | Queenage Dirtbag | 20 | September 2027 |
 | Ed Gamble | Fresh Hell | 19 | January 2027 |
 
-These are venues, not nights, so someone playing three nights in one theatre counts once. The totals only cover places on Find a Show that use the same show title, so the full tours may be longer.
+## How we counted
 
-## If you want to go soon
+A venue counts once, however many nights the act plays there. We only counted dates that use the same show title, at venues on Find a Show, so the full tours may be longer.
 
-Romesh Ranganathan starts first, with dates from 6 January. Ed Gamble follows at the end of the month. Scott Bennett and Ed Byrne both begin in the first week of February.
+## Tours starting in January and February
 
-## If you like to plan ahead
+Romesh Ranganathan's dates begin on 6 January at the [King's Theatre in Glasgow](/venues/kings-theatre-glasgow-glasgow/). Ed Gamble is at the [Ipswich Regent](/venues/ipswich-regent-theatre/) on 30 January. Ed Byrne opens at [The Y Theatre in Leicester](/venues/the-y-theatre/) on 5 February, and Scott Bennett is at [Warwick Arts Centre](/venues/warwick-arts-centre/) the next day. Count Arthur Strong starts later in February.
 
-Chris McCausland doesn't start until October 2027 and carries on to May 2028. Jimmy Carr has dates in our listings as late as August 2028.
+## Tours that run into 2028
 
-## Saying goodbye
+Chris McCausland's dates start in October 2027 and go on until May 2028. Jimmy Carr's last date in our listings is in August 2028, and Sophie McCartney's is in February 2028.
 
-Count Arthur Strong's title gives it away. And It's Goodnight from Me! sets off in late February.
-
-Search any name on the [homepage](/) to see the dates near you, or browse all [comedy listings](/categories/comedy/).
+You can search for any of these acts on the [homepage](/) to find their nearest date to you. The [comedy page](/categories/comedy/) lists the rest.

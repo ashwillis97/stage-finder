@@ -1,0 +1,438 @@
+The site owner's writing rules. Every post must follow these.
+
+# Humanizer file: AI writing patterns to avoid
+
+Adapted from the catalogue of AI writing tropes at tropes.fyi.
+
+## How to use this file
+
+This file lists the patterns that make writing read as AI-generated. Each entry says what the pattern is, what to write instead, and gives examples to avoid.
+
+- When you write, keep these patterns out of the first draft. Do not write the draft and then clean it.
+- When you edit, check the text for these patterns and fix them, whoever wrote it. If I ask you only to review, list each pattern you find, with the line it appears in.
+- Judge by density. One instance of a pattern is rarely a problem. Writing reads as AI when patterns cluster: two or more in one passage, or one pattern used again and again. Fix the clusters first.
+- Apply it to everything: emails, messages, comments, headings and short copy, as well as long documents.
+- To fix a pattern, say the point plainly. Do not swap one pattern for another, such as a dash for a colon that does the same job.
+
+---
+
+## Words
+
+### Magic adverbs
+
+Adverbs that try to make an ordinary statement feel significant: "quietly", "deeply", "fundamentally", "remarkably", "arguably".
+
+**Instead:** cut the adverb. If the statement then feels flat, give it a fact that shows why it matters.
+
+**Avoid:**
+- "quietly orchestrating workflows, decisions and interactions"
+- "the one that quietly suffocates everything else"
+- "a quiet intelligence behind it"
+
+### Overused AI vocabulary
+
+Words that AI uses far more often than people do: "delve", "certainly", "utilise", "leverage" (as a verb), "robust", "streamline", "harness".
+
+**Instead:** use the plain word: "look at", "use", "strong", "simplify".
+
+**Avoid:**
+- "Let's delve into the details…"
+- "Delving deeper into this topic…"
+- "We certainly need to leverage these robust frameworks…"
+
+### Grand nouns
+
+Ornate nouns where a simple one would do: "tapestry" for anything connected, "landscape" for any field. Also "paradigm", "synergy", "ecosystem", "framework".
+
+**Instead:** name the actual thing: "the market", "the industry", "the tools we use".
+
+**Avoid:**
+- "The rich tapestry of human experience…"
+- "Navigating the complex landscape of modern AI…"
+- "The ever-evolving landscape of technology…"
+
+### "Serves as" for "is"
+
+Replacing a simple "is" or "are" with "serves as", "stands as", "marks" or "represents".
+
+**Instead:** use "is" or "are".
+
+**Avoid:**
+- "The building serves as a reminder of the city's heritage."
+- "The gallery serves as the society's exhibition space."
+- "The station marks a pivotal moment in the evolution of regional transit."
+
+### Unnatural phrasing
+
+Phrases that look fluent at a glance but that no one would say aloud. They are most common in headings and slide titles.
+
+**Instead:** read every heading and title aloud. If a person would not say it, rewrite it as they would.
+
+**Avoid:**
+- "Asking a connector well"
+- "Getting context right-sized"
+- "Working the folder"
+
+### Invented concept labels
+
+Made-up labels that sound like established terms: an abstract noun such as "paradox", "trap", "creep", "divide" or "vacuum" added to a domain word. The label names the problem and skips the argument.
+
+**Instead:** describe what happens, in a sentence.
+
+**Avoid:**
+- "the supervision paradox"
+- "the acceleration trap"
+- "workload creep"
+
+---
+
+## Sentences
+
+### "It's not X, it's Y"
+
+Setting up something to deny it, then revealing the "real" point. This is the most widely recognised AI tell. It includes:
+- "It's not X. It's Y." and "X, not Y".
+- "Not because X, but because Y."
+- "The question isn't X. The question is Y."
+
+**Instead:** say what the thing is. Mention what it isn't only if the reader actually believes it.
+
+**Avoid:**
+- "It's not bold. It's backwards."
+- "Feeding isn't nutrition. It's dialysis."
+- "Half the bugs you chase aren't in your code. They're in your head."
+
+### "Not X. Not Y. Just Z."
+
+A countdown that negates two or more things before the point, to build false tension.
+
+**Instead:** state the point.
+
+**Avoid:**
+- "Not a bug. Not a feature. A fundamental design flaw."
+- "Not ten. Not fifty. Five hundred and twenty-three lint violations."
+- "Not recklessly, not completely, but enough."
+
+### "The X? A Y."
+
+A question nobody asked, answered straight away for effect.
+
+**Instead:** make the statement.
+
+**Avoid:**
+- "The result? Devastating."
+- "The worst part? Nobody saw it coming."
+- "The scary part? This attack is perfect for developers."
+
+### Repeated openings
+
+Starting several sentences in a row with the same words.
+
+**Instead:** combine the sentences, or vary them so each one does its own job.
+
+**Avoid:**
+- "They assume that users will pay… They assume that developers will build… They assume that ecosystems will emerge…"
+- "They could expose… They could offer… They could provide… They could create…"
+- "They have built engines, but not vehicles. They have built power, but not leverage."
+
+### Lists of three, everywhere
+
+Grouping things in threes by habit, often in back-to-back sets.
+
+**Instead:** list the number of items that actually exist. One well-chosen item often beats three.
+
+**Avoid:**
+- "Products impress people; platforms empower them. Products solve problems; platforms create worlds."
+- "identity, payments, compute, distribution"
+- "workflows, decisions and interactions"
+
+### Examples in place of the point
+
+A short list of examples, usually three, standing in for an explanation. The point itself is never stated, and the examples rarely fit every reader.
+
+**Instead:** say what you mean in plain words. Add one example only if it makes the idea clearer.
+
+**Avoid:**
+- "Most of us have work that keeps coming back: a monthly report, a client, a programme we're running."
+- "It might be a spreadsheet, a slide deck or a policy document."
+- "Whether you work in finance, marketing or operations…"
+
+### Empty transitions
+
+Phrases that introduce a point without connecting it to anything: "It's worth noting", "It bears mentioning", "Importantly", "Interestingly", "Notably".
+
+**Instead:** delete the phrase and start with the point.
+
+**Avoid:**
+- "It's worth noting that this approach has limitations."
+- "Importantly, we must consider the broader implications."
+- "Interestingly, this pattern repeats across industries."
+
+### Tacked-on significance
+
+An "-ing" phrase on the end of a sentence that claims meaning without showing it: "highlighting its importance", "reflecting broader trends", "contributing to…".
+
+**Instead:** end the sentence at the fact. If the significance matters, explain it in its own sentence, with evidence.
+
+**Avoid:**
+- "…contributing to the region's rich cultural heritage."
+- "…highlighting the enduring legacy of the community's resistance."
+- "…underscoring its role as a dynamic hub of activity and culture."
+
+### Trailing tags
+
+A short clause at the end of a sentence that claims a point the sentence did not make.
+
+**Instead:** make the point with a clear explanation, or cut the tag.
+
+**Avoid:**
+- "Claude has two places to keep this context, and they do different jobs."
+- "The two settings look similar, and that matters."
+- "It saves you time, which changes everything."
+
+### False ranges
+
+"From X to Y" where X and Y are not two ends of a real scale.
+
+**Instead:** list the things, or name the one that matters.
+
+**Avoid:**
+- "From innovation to implementation to cultural transformation."
+- "From the Big Bang to the grand cosmic web."
+- "From problem-solving and tool-making to scientific discovery."
+
+---
+
+## Paragraphs
+
+### Punchy fragments
+
+Very short sentences or fragments, set apart for manufactured emphasis.
+
+**Instead:** write full sentences that carry the thought. Keep a short sentence for the rare point that needs one.
+
+**Avoid:**
+- "He published this. Openly. In a book. As a priest."
+- "These weren't just products. And the software side matched."
+- "Platforms do."
+
+### A list disguised as prose
+
+Paragraphs that start "The first… The second… The third…", which is a list in disguise.
+
+**Instead:** if the content is a list, use a list. If it is an argument, connect the points so each one follows from the last.
+
+**Avoid:**
+- "The first wall is the absence of a free API… The second wall is the lack of delegated access… The third wall is…"
+- "The second takeaway is that… The third takeaway is that…"
+
+---
+
+## Tone
+
+### False suspense
+
+Phrases that promise a reveal before an ordinary point: "Here's the kicker", "Here's the thing", "Here's where it gets interesting", "Here's what most people miss", "Here's the deal".
+
+**Instead:** delete the phrase and make the point.
+
+**Avoid:**
+- "Here's the kicker."
+- "Here's the thing about AI adoption."
+- "Here's where it gets interesting."
+
+### Unasked-for analogies
+
+"Think of it as…" or "It's like a…", reached for by default, often less clear than the idea itself.
+
+**Instead:** explain the idea directly. Use an analogy only if it is clearer than the explanation.
+
+**Avoid:**
+- "Think of it like a highway system for data."
+- "Think of it as a Swiss Army knife for your workflow."
+- "It's like asking someone to buy a car they're only allowed to sit in."
+
+### "Imagine a world where…"
+
+An invitation to picture a wonderful future, used to sell the argument.
+
+**Instead:** describe what will change, for whom, and when.
+
+**Avoid:**
+- "Imagine a world where every tool you use has a quiet intelligence behind it…"
+- "In that world, workflows stop being manual steps and become orchestrations."
+
+### Performed honesty
+
+Polished, risk-free admissions that try to sound candid. Real candour is specific.
+
+**Instead:** cut it. If there is a real bias or doubt, state it plainly and specifically.
+
+**Avoid:**
+- "And yes, I'm openly in love with the platform model."
+- "And yes, since we're being honest…"
+- "This is not a rant; it's a diagnosis."
+
+### Claiming it's obvious
+
+Saying a point is clear, simple or unambiguous in place of showing it. Includes "the real story is…", which waves away everything before it.
+
+**Instead:** give the evidence and let the reader judge.
+
+**Avoid:**
+- "The reality is simpler and less flattering."
+- "History is unambiguous on this point."
+- "But none of them is the real story. The real story is…"
+
+### Inflated stakes
+
+Treating every topic as world-changing.
+
+**Instead:** state the actual consequence, at its actual size.
+
+**Avoid:**
+- "This will fundamentally reshape how we think about everything."
+- "…will define the next era of computing."
+- "something entirely new"
+
+### Teacher voice
+
+"Let's break this down", "Let's unpack this", "Let's explore", "Let's dive in".
+
+**Instead:** start explaining.
+
+**Avoid:**
+- "Let's break this down step by step."
+- "Let's unpack what this really means."
+- "Let's explore this idea further."
+
+### Vague sources
+
+Claims credited to unnamed "experts", "observers" or "industry reports", or one source presented as many.
+
+**Instead:** name the source and say exactly what it said. If you can't name one, don't claim one.
+
+**Avoid:**
+- "Experts argue that this approach has significant drawbacks."
+- "Industry reports suggest that adoption is accelerating."
+- "Observers have cited the initiative as a turning point."
+
+### The faceless "they"
+
+Headlines and lines about an unnamed "they" or "people", in the style of a LinkedIn hook.
+
+**Instead:** name who you mean, or speak to the reader as "you".
+
+**Avoid:**
+- "They want your judgement."
+- "They don't need more information. They need clarity."
+- "People don't buy products. They buy outcomes."
+
+---
+
+## Formatting
+
+### Dashes everywhere
+
+Em dashes (—), or double hyphens (--) standing in for them, used again and again for pauses, asides and pivots. Swapping the character does not fix the habit.
+
+**Instead:** use a full stop, a comma or brackets. Most sentences need no dash.
+
+**Avoid:**
+- "The problem — and this is the part nobody talks about — is systemic."
+- "The tinkerer spirit didn't die of natural causes -- it was bought out."
+- "We shipped it fast — maybe too fast — and paid for it later."
+
+### Bold-first bullets
+
+Every bullet starting with a bold phrase, often followed by a colon.
+
+**Instead:** write plain bullets. Bold a word only where the reader must not miss it.
+
+**Avoid:**
+- "**Security:** environment-based configuration with…"
+- "**Performance:** lazy loading of expensive resources…"
+
+### Arrows in prose
+
+Unicode arrows (→) in sentences, used to show steps or cause and effect.
+
+**Instead:** write the words: "then", "so", "which leads to".
+
+**Avoid:**
+- "Input → Processing → Output"
+- "This leads to better outcomes → which means higher engagement"
+
+---
+
+## Structure
+
+### Summaries at every level
+
+Saying what you will say, saying it, then saying what you said, for every section and the whole piece.
+
+**Instead:** say it once. End when the content ends.
+
+**Avoid:**
+- "In this section, we'll explore… [later] …as we've seen in this section."
+- A conclusion that restates every point already made.
+- "And so we return to where we began."
+
+### Signposted conclusions
+
+"In conclusion", "To sum up", "In summary".
+
+**Instead:** delete the signpost. If the last paragraph only repeats the piece, delete it too.
+
+**Avoid:**
+- "In conclusion, the future of AI depends on…"
+- "To sum up, we've explored three key themes…"
+- "In summary, the evidence suggests…"
+
+### One metaphor, worked to death
+
+A single metaphor repeated across the whole piece.
+
+**Instead:** use a metaphor once, then go back to plain words.
+
+**Avoid:**
+- "Walls" and "doors" used thirty times in one article.
+- Every paragraph finding a way to say "ecosystem" again.
+
+### Stacked historical examples
+
+Rapid lists of famous companies or past technology shifts, used to borrow authority.
+
+**Instead:** use one example that truly fits, and explain why it fits.
+
+**Avoid:**
+- "Apple didn't build Uber. Facebook didn't build Spotify. Stripe didn't build Shopify."
+- "Every major shift — the web, mobile, social, cloud — followed the same pattern."
+- "Take Spotify… Or consider Uber… Airbnb followed a similar path…"
+
+### One point, stretched
+
+A single argument restated many ways to look comprehensive.
+
+**Instead:** make the point once, with the best evidence, and stop.
+
+**Avoid:**
+- The same point restated eight ways across 4,000 words.
+- Each section rephrasing the thesis with a new metaphor and nothing new.
+
+### Repeated content
+
+The same paragraph or section appearing twice, word for word or lightly reworded.
+
+**Instead:** before you finish, check that no passage repeats another.
+
+### "Despite its challenges…"
+
+A set formula: praise, then "faces challenges", then "despite these challenges", then an upbeat close.
+
+**Instead:** name the specific problem, and say what it means.
+
+**Avoid:**
+- "Despite these challenges, the initiative continues to thrive."
+- "Despite its prosperity, the area faces challenges typical of urban areas."
+- "Despite their promising applications, these materials face several challenges."

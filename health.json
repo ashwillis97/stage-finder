@@ -1,9 +1,8 @@
 {
  "readers": 173,
- "shows_before": 7495,
- "shows_now": 7495,
+ "shows_before": 7502,
+ "shows_now": 7552,
  "broken": [
-  "Curve Theatre",
   "Derby Arena",
   "Dundee Rep Theatre",
   "Exeter Northcott Theatre",
@@ -16,11 +15,9 @@
   "The Anvil",
   "The Octagon Theatre",
   "The Old Rep Theatre",
-  "Theatr Brycheiniog",
   "Theatr Clwyd",
   "Theatre Royal",
-  "Theatre Royal Newcastle",
-  "Wales Millennium Centre"
+  "Theatre Royal Newcastle"
  ],
  "never_worked": [
   "Big Top Arena",
@@ -29,7 +26,7 @@
  ],
  "ticketmaster": {
   "venues_found": 658,
-  "shows_matched": 3213,
+  "shows_matched": 3217,
   "errors": 0
  }
 }

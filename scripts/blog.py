@@ -105,7 +105,7 @@ def build(root, page, write, site):
     if posts:
         cards = "".join(
             f'<li><a href="/blog/{p["slug"]}/"><img src="/assets/blog/{p["image"]}.jpg" alt="" width="900" height="506"{" loading=\"lazy\"" if n else ""}>'
-            f'<span class="bc"><strong>{e(p["title"])}</strong><span class="bl">Read the post</span></span></a></li>' for n, p in enumerate(posts[:8]))
+            f'<span class="bc"><strong>{e(p["title"])}</strong><span class="bf"><span class="bl">Read the post</span><time datetime="{p["date"]}">{nice(p["d"])}</time></span></span></a></li>' for n, p in enumerate(posts[:8]))
         block = ('<section class="latest" aria-labelledby="latestTitle"><div class="lh"><h2 id="latestTitle">From the blog</h2><a href="/blog/">All posts</a>'
                  '<span class="ln"><button type="button" id="bPrev" aria-label="Previous posts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>'
                  '<button type="button" id="bNext" aria-label="Next posts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></span></div>'

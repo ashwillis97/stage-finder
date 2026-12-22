@@ -10,7 +10,7 @@ import re
 import shutil
 from datetime import date
 
-IMPORTANT = "Written with AI from Find a Show's own listings. Dates can change, so check with the venue before you travel."
+IMPORTANT = "Dates come from the listings on Find a Show and can change, so check with the venue before you travel."
 
 
 def read_posts(root):

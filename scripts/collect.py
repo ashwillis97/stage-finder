@@ -165,6 +165,8 @@ def venue_genre(tags, order=("musical", "musicals")):
 def read_curve():
     out = []
     for c in select_all("curve", "article"):
+        if c.find("article"):  # the page wrapper, not a show
+            continue
         a = c.select_one('a[href*="/shows/"]')
         t = c.select_one("h3")
         d = next((p for p in c.select("p") if text(p).startswith("Dates:")), None)

@@ -454,7 +454,20 @@ footer details { background: none; border: 0; border-top: 1px solid var(--line);
   .ftrig::after { border-color: #fff; }
   .wrap.top { padding-bottom: 44px; }
 }
+.latest { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 0 48px; align-items: start; padding: 6px 0 24px; border-bottom: 1px solid var(--line); }
+.latest-k { margin: 0 0 2px; font-size: 15px; color: var(--muted); }
+.latest h2 { margin: 0; font-size: 26px; font-weight: 700; line-height: 1.2; letter-spacing: -.01em; color: var(--fg); text-wrap: balance; }
+.latest h2 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.latest p:last-child { margin: 6px 0 0; color: var(--muted); }
+.latest ul { list-style: none; margin: 0; padding: 0; }
+.latest li a { display: block; padding: 9px 0; color: var(--fg); font-weight: 500; line-height: 1.35; text-decoration: none; }
+.latest li a:hover { text-decoration: underline; }
+.latest li a.all { color: var(--link); font-weight: 600; }
+@media (min-width: 761px) { .latest { grid-row: 1; } .resultbar { grid-row: 2; } }
 @media (max-width: 760px) {
+  .latest { grid-template-columns: 1fr; padding: 14px 0 8px; }
+  .latest h2 { font-size: 22px; }
+  .latest li:not(:last-child) { display: none; }
   .filters { border-radius: 0; margin-top: 4px; }
   .card { grid-template-columns: 48px minmax(0, 1fr); }
   .act { padding-bottom: 4px; }
@@ -533,6 +546,7 @@ footer details { background: none; border: 0; border-top: 1px solid var(--line);
 </div>
 </div>
 <div class="wrap main">
+  <!--blog--><section class="latest" aria-labelledby="latestTitle"><div><p class="latest-k" id="latestTitle">From the blog</p><h2><a href="/blog/pantomimes-still-on-in-january-2027/">The pantomimes still running in January</a></h2><p>Missed out before Christmas? These pantomimes carry on into the new year, and one runs until the end of January.</p></div><ul><li><a href="/blog/new-shows-this-week-22-december-2026/">New on Find a Show this week: Rocky Horror, Dan + Shay and Hamza Yassin</a></li><li><a href="/blog/biggest-comedy-tours-2027/">The comedy tours playing the most UK venues in 2027</a></li><li><a class="all" href="/blog/">All posts</a></li></ul></section><!--/blog-->
   <div class="resultbar">
     <div class="count" id="count" aria-live="polite"></div>
     <a class="linkbtn" id="newLink" href="/new/" hidden></a>
@@ -556,7 +570,7 @@ footer details { background: none; border: 0; border-top: 1px solid var(--line);
   <footer>
     <p>Listings are collected from each venue's own website and checked several times a day. Dates, times and availability can change, so please confirm with the venue before you book or travel.</p>
     <p>Some ticket buttons are affiliate links. If you buy a ticket through one, we may earn a commission at no extra cost to you.</p>
-    <p class="browse" style="margin:0 0 14px;font-size:14px;color:var(--muted)">Browse: <a href="/cities/">shows by city</a> &middot; <a href="/venues/">all venues</a> &middot; <a href="/categories/">shows by type</a> &middot; <a href="/pantomime/">pantomime</a> &middot; <a href="/christmas-shows/">Christmas shows</a></p>
+    <p class="browse" style="margin:0 0 14px;font-size:14px;color:var(--muted)">Browse: <a href="/blog/">blog</a> &middot; <a href="/cities/">shows by city</a> &middot; <a href="/venues/">all venues</a> &middot; <a href="/categories/">shows by type</a> &middot; <a href="/pantomime/">pantomime</a> &middot; <a href="/christmas-shows/">Christmas shows</a></p>
     <details id="privacy"><summary>Privacy and about</summary><div>
       <p><strong>Find a Show is an independent listings guide.</strong> It is not run by or affiliated with the theatres and venues listed. Each ticket link takes you to the venue or its ticket seller, where you can book.</p>
       <p><strong>No accounts or tracking cookies.</strong> You don't need an account to use the site, and we don't use advertising cookies. We use Cloudflare Web Analytics to count visits and popular pages. It sets no cookies and does not track you across sites or build a profile of you. We also count how many times each ticket link is clicked, with the venue and show name only, so we can tell venues how many people we send them. No personal data is stored.</p>

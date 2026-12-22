@@ -63,3 +63,17 @@ footer a{color:var(--muted)}
 .top .alertlink{margin-left:auto;margin-right:16px;font-size:14px;color:var(--muted)}
 @media(max-width:700px){.alerts{flex-direction:column;align-items:stretch;gap:16px;padding:20px}.alerts form{flex:none}.top .alertlink{display:none}}
 .intro{margin:14px 0 0;max-width:68ch}
+.post p,.post ul{max-width:66ch;font-size:17px;line-height:1.6}
+.post p.byline{margin:8px 0 22px;font-size:15px;color:var(--muted)}
+.post p.note{font-size:14px}
+.post li{margin:6px 0}
+.post a{color:var(--link)}
+.tw{overflow-x:auto;margin:14px 0 22px}
+.post table{border-collapse:collapse;width:100%;font-size:16px}
+.post th{text-align:left;font-size:14px;font-weight:600;color:var(--muted);border-bottom:1.5px solid var(--fg);padding:8px 16px 8px 0}
+.post td{border-bottom:1px solid var(--line);padding:11px 16px 11px 0;vertical-align:top}
+.posts{list-style:none;margin:14px 0 0;padding:0}
+.posts li{padding:18px 0;border-bottom:1px solid var(--line)}
+.posts a{color:var(--fg);font-size:21px;font-weight:700;line-height:1.25;text-decoration-thickness:1px;text-underline-offset:4px}
+.posts p{margin:6px 0;max-width:66ch;color:var(--muted)}
+.posts time{font-size:14px;color:var(--muted)}

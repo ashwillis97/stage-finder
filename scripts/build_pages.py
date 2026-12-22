@@ -13,6 +13,7 @@ with no current shows disappear instead of going stale.
 """
 import html
 import json
+import sys
 import re
 import shutil
 from collections import defaultdict
@@ -21,6 +22,8 @@ from pathlib import Path
 from urllib.parse import quote, unquote, urlparse, parse_qs
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import blog  # noqa: E402
 SITE = "https://findashow.co.uk"
 AFF_BASE = "https://ticketmaster.evyy.net/c/8068961/264167/4272"
 AFF_PROP = "9082472"
@@ -104,6 +107,20 @@ footer a{color:var(--muted)}
 .top .alertlink{margin-left:auto;margin-right:16px;font-size:14px;color:var(--muted)}
 @media(max-width:700px){.alerts{flex-direction:column;align-items:stretch;gap:16px;padding:20px}.alerts form{flex:none}.top .alertlink{display:none}}
 .intro{margin:14px 0 0;max-width:68ch}
+.post p,.post ul{max-width:66ch;font-size:17px;line-height:1.6}
+.post p.byline{margin:8px 0 22px;font-size:15px;color:var(--muted)}
+.post p.note{font-size:14px}
+.post li{margin:6px 0}
+.post a{color:var(--link)}
+.tw{overflow-x:auto;margin:14px 0 22px}
+.post table{border-collapse:collapse;width:100%;font-size:16px}
+.post th{text-align:left;font-size:14px;font-weight:600;color:var(--muted);border-bottom:1.5px solid var(--fg);padding:8px 16px 8px 0}
+.post td{border-bottom:1px solid var(--line);padding:11px 16px 11px 0;vertical-align:top}
+.posts{list-style:none;margin:14px 0 0;padding:0}
+.posts li{padding:18px 0;border-bottom:1px solid var(--line)}
+.posts a{color:var(--fg);font-size:21px;font-weight:700;line-height:1.25;text-decoration-thickness:1px;text-underline-offset:4px}
+.posts p{margin:6px 0;max-width:66ch;color:var(--muted)}
+.posts time{font-size:14px;color:var(--muted)}
 """
 
 
@@ -281,7 +298,7 @@ def page(title, desc, path, body, ld=None, noindex=False):
 <div class="top"><a class="brand" href="/">Find a <b>Show</b></a><a class="alertlink" href="/email-alerts/">Email alerts</a><a class="home" href="/">Search all shows</a></div>
 {body}
 {ALERTS}<footer>
-<a href="/">Find a Show</a> &middot; <a href="/cities/">Cities</a> &middot; <a href="/venues/">Venues</a> &middot; <a href="/categories/">Categories</a> &middot; <a href="/email-alerts/">Email alerts</a>
+<a href="/">Find a Show</a> &middot; <a href="/blog/">Blog</a> &middot; <a href="/cities/">Cities</a> &middot; <a href="/venues/">Venues</a> &middot; <a href="/categories/">Categories</a> &middot; <a href="/email-alerts/">Email alerts</a>
 <p>Find a Show is an independent guide and is not run by any venue. Dates come from the venues' own websites and can change, so check with the venue before you travel.
 Some ticket links are affiliate links, which means we may earn a commission if you buy, at no extra cost to you.</p>
 </footer>
@@ -663,7 +680,7 @@ c.addEventListener("change",run);v.addEventListener("change",run);}})();</script
 
     # ---- mobile menu data
     menu = {
-        "main": [["/", "Search all shows"], ["/new/", "New this week"], ["/email-alerts/", "Email alerts"]],
+        "main": [["/", "Search all shows"], ["/new/", "New this week"], ["/blog/", "Blog"], ["/email-alerts/", "Email alerts"]],
         "types": [[p_, l_] for p_, l_, _n in season_hub] + [["/west-end-shows/", "West End shows"]] * (len(we) >= 5) + [[p_, l_] for p_, l_, _n in cats],
         "cities": [[f"/cities/{slug(c_)}/", c_] for c_, n_ in sorted(((c, len(l)) for c, l in by_city.items()), key=lambda t: -t[1])[:30]],
         "more": [["/venues/", "All venues"], ["/#sgTitle", "Add a venue or show"]],
@@ -684,6 +701,9 @@ c.addEventListener("change",run);v.addEventListener("change",run);}})();</script
     write("/categories/", page("Browse shows by type | Find a Show", "Comedy, pantomime, musicals, concerts and more across the UK.", "/categories/",
         '<p class="crumbs"><a href="/">Home</a></p><h1>Browse shows by type</h1><p class="lede">Pick a type of show.</p>' + chips(season_hub + cats + ([("/west-end-shows/", "West End shows", len(we))] if len(we) >= 5 else []))))
     urls.append(("/categories/", "daily"))
+
+    # ---- blog
+    urls += blog.build(ROOT, page, write, SITE)
 
     # ---- sitemap
     lm = updated or today.isoformat()

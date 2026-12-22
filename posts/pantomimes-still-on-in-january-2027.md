@@ -1,5 +1,6 @@
 title: Pantomimes still running in January 2027
 date: 2026-12-22
+image: curtain
 description: Ten pantomimes that carry on past the first week of January, with their closing dates.
 
 Most of the pantomimes on Find a Show close by 3 January. The ten below run for at least another week, so you can still book one after the Christmas holidays.

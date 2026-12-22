@@ -454,20 +454,35 @@ footer details { background: none; border: 0; border-top: 1px solid var(--line);
   .ftrig::after { border-color: #fff; }
   .wrap.top { padding-bottom: 44px; }
 }
-.latest { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 0 48px; align-items: start; padding: 6px 0 24px; border-bottom: 1px solid var(--line); }
-.latest-k { margin: 0 0 2px; font-size: 15px; color: var(--muted); }
-.latest h2 { margin: 0; font-size: 26px; font-weight: 700; line-height: 1.2; letter-spacing: -.01em; color: var(--fg); text-wrap: balance; }
-.latest h2 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-.latest p:last-child { margin: 6px 0 0; color: var(--muted); }
-.latest ul { list-style: none; margin: 0; padding: 0; }
-.latest li a { display: block; padding: 9px 0; color: var(--fg); font-weight: 500; line-height: 1.35; text-decoration: none; }
-.latest li a:hover { text-decoration: underline; }
-.latest li a.all { color: var(--link); font-weight: 600; }
+.latest { min-width: 0; padding: 6px 0 24px; }
+.lh { display: flex; align-items: center; gap: 18px; min-height: 44px; margin-bottom: 10px; }
+.lh h2 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -.01em; color: var(--fg); }
+.lh > a { color: var(--link); font-weight: 600; font-size: 15px; padding: 10px 0; text-underline-offset: 3px; }
+.ln { margin-left: auto; display: flex; gap: 8px; }
+.ln[hidden] { display: none; }
+.ln button { width: 44px; height: 44px; padding: 0; border: 1.5px solid var(--fg); border-radius: var(--r); background: none; color: var(--fg); display: flex; align-items: center; justify-content: center; }
+.ln button:disabled { opacity: .3; cursor: default; }
+.ln svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+#bTrack { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+#bTrack::-webkit-scrollbar { display: none; }
+#bTrack li { flex: 0 0 440px; scroll-snap-align: start; }
+#bTrack a { display: grid; grid-template-rows: 220px 220px; height: 100%; border-radius: var(--r); overflow: hidden; background: var(--surface-2); color: var(--fg); text-decoration: none; }
+#bTrack a:focus-visible { outline-offset: -3px; }
+#bTrack img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.bc { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; padding: 20px 22px; }
+.bc strong { font-size: 24px; font-weight: 700; line-height: 1.2; letter-spacing: -.01em; text-wrap: balance; }
+.bl { color: var(--link); font-weight: 600; font-size: 16px; text-decoration: underline; text-underline-offset: 3px; }
+#bTrack a:hover strong { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 @media (min-width: 761px) { .latest { grid-row: 1; } .resultbar { grid-row: 2; } }
 @media (max-width: 760px) {
-  .latest { grid-template-columns: 1fr; padding: 14px 0 8px; }
-  .latest h2 { font-size: 22px; }
-  .latest li:not(:last-child) { display: none; }
+  .latest { padding: 8px 0 12px; }
+  .lh h2 { font-size: 22px; }
+  .ln { display: none; }
+  #bTrack { gap: 12px; margin-right: -16px; padding-right: 16px; }
+  #bTrack li { flex-basis: min(84%, 340px); }
+  #bTrack a { grid-template-rows: 172px 172px; }
+  .bc { padding: 16px 18px; }
+  .bc strong { font-size: 21px; }
   .filters { border-radius: 0; margin-top: 4px; }
   .card { grid-template-columns: 48px minmax(0, 1fr); }
   .act { padding-bottom: 4px; }
@@ -546,7 +561,7 @@ footer details { background: none; border: 0; border-top: 1px solid var(--line);
 </div>
 </div>
 <div class="wrap main">
-  <!--blog--><section class="latest" aria-labelledby="latestTitle"><div><p class="latest-k" id="latestTitle">From the blog</p><h2><a href="/blog/pantomimes-still-on-in-january-2027/">Pantomimes still running in January 2027</a></h2><p>Ten pantomimes that carry on past the first week of January, with their closing dates.</p></div><ul><li><a href="/blog/new-shows-this-week-22-december-2026/">New dates for The Rocky Horror Show, Dan + Shay and more</a></li><li><a href="/blog/biggest-comedy-tours-2027/">The comedy tours playing the most UK venues in 2027</a></li><li><a class="all" href="/blog/">All posts</a></li></ul></section><!--/blog-->
+  <!--blog--><section class="latest" aria-labelledby="latestTitle"><div class="lh"><h2 id="latestTitle">From the blog</h2><a href="/blog/">All posts</a><span class="ln"><button type="button" id="bPrev" aria-label="Previous posts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="bNext" aria-label="Next posts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></span></div><ul id="bTrack"><li><a href="/blog/pantomimes-still-on-in-january-2027/"><img src="/assets/blog/curtain.jpg" alt="" width="900" height="506"><span class="bc"><strong>Pantomimes still running in January 2027</strong><span class="bl">Read the post</span></span></a></li><li><a href="/blog/new-shows-this-week-22-december-2026/"><img src="/assets/blog/concert.jpg" alt="" width="900" height="506" loading="lazy"><span class="bc"><strong>New dates for The Rocky Horror Show, Dan + Shay and more</strong><span class="bl">Read the post</span></span></a></li><li><a href="/blog/biggest-comedy-tours-2027/"><img src="/assets/blog/mic-red.jpg" alt="" width="900" height="506" loading="lazy"><span class="bc"><strong>The comedy tours playing the most UK venues in 2027</strong><span class="bl">Read the post</span></span></a></li></ul></section><!--/blog-->
   <div class="resultbar">
     <div class="count" id="count" aria-live="polite"></div>
     <a class="linkbtn" id="newLink" href="/new/" hidden></a>
@@ -584,6 +599,23 @@ footer details { background: none; border: 0; border-top: 1px solid var(--line);
   </footer>
 </div>
 <noscript><p style="padding:24px;text-align:center">Find a Show needs JavaScript to show listings. Please turn it on and reload the page.</p></noscript>
+
+<script>
+/* Blog carousel: swipe or scroll on any device, arrow buttons on wider screens */
+(function () {
+  var t = document.getElementById("bTrack"), p = document.getElementById("bPrev"), n = document.getElementById("bNext"); if (!t || !p || !n) return;
+  function step(d) {
+    var w = t.firstElementChild.getBoundingClientRect().width + 20, calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    t.scrollBy({ left: d * w, behavior: calm ? "auto" : "smooth" });
+  }
+  function state() {
+    var max = t.scrollWidth - t.clientWidth;
+    p.parentNode.hidden = max < 4; p.disabled = t.scrollLeft < 4; n.disabled = t.scrollLeft > max - 4;
+  }
+  p.addEventListener("click", function () { step(-1); }); n.addEventListener("click", function () { step(1); });
+  t.addEventListener("scroll", state, { passive: true }); window.addEventListener("resize", state); state();
+})();
+</script>
 
 <script>
 (function () {

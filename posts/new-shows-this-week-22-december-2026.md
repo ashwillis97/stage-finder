@@ -1,5 +1,6 @@
 title: New dates for The Rocky Horror Show, Dan + Shay and more
 date: 2026-12-22
+image: concert
 description: Some of the shows added to Find a Show in the week to 22 December, with dates and venues.
 
 These shows were added to our listings in the seven days to 22 December. Some went on sale before we listed them, so check what is left with the venue.

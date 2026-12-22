@@ -15,6 +15,10 @@ Facts
 - UK venues only. Leave out anything that looks wrong or that you cannot confirm.
 - Say only what is certain about a show or act. No invented plots, quotes, prices, reviews or opinions of shows seen.
 
+Photo
+- Add an "image:" line with a name from posts/images.json. Pick one whose use_for suits the subject, and avoid any used in
+  the last three posts. Use only photos in that file. Never add a poster, a press photo or anything from a venue's site.
+
 Usefulness
 - One clear question per post that a theatre-goer would ask. Work something out from the listings that a venue's own
   site can't tell them. If there is nothing worth saying this time, publish nothing.

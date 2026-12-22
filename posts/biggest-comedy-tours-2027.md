@@ -1,5 +1,6 @@
 title: The comedy tours playing the most UK venues in 2027
 date: 2026-12-22
+image: mic-red
 description: Scott Bennett's tour is at 34 of the UK venues we list. Here are the next seven.
 
 We counted how many UK venues each comedy tour has in our listings from 22 December 2026 onwards. Scott Bennett has the most, with 34.

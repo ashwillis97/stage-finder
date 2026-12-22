@@ -151,14 +151,38 @@ def read_oldrep():
     return out
 
 
+VENUE_GENRES = {"musicals": "Musical", "musical": "Musical", "drama and theatre": "Theatre", "drama": "Theatre", "dance and ballet": "Dance",
+                "dance": "Dance", "music": "Music", "comedy": "Comedy", "comedy stand up": "Comedy", "opera": "Opera", "family": "Family",
+                "children and young peoples theatre": "Family", "cabaret": "Cabaret"}
+
+
+def venue_genre(tags, order=("musical", "musicals")):
+    """First label we recognise, preferring the most specific."""
+    known = [t.lower().strip() for t in tags if t.lower().strip() in VENUE_GENRES]
+    return VENUE_GENRES[next((t for t in known if t in order), known[0])] if known else ""
+
+
 def read_curve():
     out = []
-    for c in select_all("curve", "article.listing__item"):
-        a = c.select_one("a[href]")
-        t = c.select_one(".media__title")
-        d = c.select_one(".show__date")
+    for c in select_all("curve", "article"):
+        a = c.select_one('a[href*="/shows/"]')
+        t = c.select_one("h3")
+        d = next((p for p in c.select("p") if text(p).startswith("Dates:")), None)
         if a and t and d:
-            out.append(row(text(t), "Curve Theatre", parse_dates(text(d)), a["href"]))
+            out.append(row(text(t), "Curve Theatre", parse_dates(text(d)[6:]), absu("https://www.curveonline.co.uk", a["href"]),
+                           venue_genre([text(li) for li in c.select("li")])))
+    return out
+
+
+def read_wmc():
+    out, seen = [], set()
+    for a in select_all("wales-millennium-centre-cardiff", 'a[href*="/events/"]'):
+        m = re.match(r"(.+) on (\d{1,2}\b.*20\d\d)$", (a.get("aria-label") or "").strip())
+        if not m or a["href"] in seen:
+            continue
+        seen.add(a["href"])
+        out.append(row(m.group(1), "Wales Millennium Centre", parse_dates(m.group(2)), absu("https://www.wmc.org.uk", a["href"]),
+                       venue_genre([text(li) for li in a.select("li")])))
     return out
 
 
@@ -365,7 +389,7 @@ def read_motorpoint():
 
 READERS = {
     "De Montfort Hall": read_dmh, "Wolverhampton Grand Theatre": read_grand, "Century Theatre": read_century,
-    "The Old Rep Theatre": read_oldrep, "Curve Theatre": read_curve, "Derby Theatre": read_derby,
+    "The Old Rep Theatre": read_oldrep, "Curve Theatre": read_curve, "Wales Millennium Centre": read_wmc, "Derby Theatre": read_derby,
     "Nottingham Playhouse": read_playhouse, "The Rep": read_rep, "Birmingham Hippodrome": read_hippodrome,
     "TRCH": read_trch, "The Alexandra Theatre": read_alexandra, "Regent Theatre Stoke": read_regent, "New Vic Theatre": read_newvic, "Winding Wheel Theatre": read_winding_wheel, "Forest Live Cannock Chase": read_forest_live, "Big Top Arena": read_big_top, "Motorpoint Arena Nottingham": read_motorpoint, "Bonington Theatre": read_bonington, "Vaillant Live": read_vaillant,
 }

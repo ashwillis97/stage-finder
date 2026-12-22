@@ -90,7 +90,8 @@
    "slug": "curve",
    "urls": [
     "https://www.curveonline.co.uk/whats-on/"
-   ]
+   ],
+   "more": "View more"
   },
   {
    "name": "De Montfort Hall",
@@ -1597,9 +1598,9 @@
    "postcode": "CF10 5AL",
    "slug": "wales-millennium-centre-cardiff",
    "urls": [
-    "https://www.wmc.org.uk/en/whats-on"
+    "https://www.wmc.org.uk/en/whats-on/everything"
    ],
-   "reader": "generic"
+   "scrolls": 30
   },
   {
    "name": "Westpoint Exeter",

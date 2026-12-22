@@ -62,6 +62,19 @@ with sync_playwright() as p:
                 for _ in range(3 if NEW else 6):
                     page.mouse.wheel(0, 2500)
                     time.sleep(0.7)
+                for _ in range(v.get("scrolls", 0)):  # endless lists: keep going until nothing new loads
+                    before = page.evaluate("document.body.scrollHeight")
+                    page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+                    time.sleep(2)
+                    if page.evaluate("document.body.scrollHeight") == before:
+                        break
+                if v.get("more"):  # press the page's own "View more" button until it goes away
+                    for _ in range(20):
+                        b = page.get_by_role("button", name=v["more"], exact=True)
+                        if not b.count() or not b.first.is_visible():
+                            break
+                        b.first.evaluate("e => e.click()")
+                        time.sleep(2.5)
                 if v.get("js"):
                     time.sleep(8)
                 if v.get("js"):

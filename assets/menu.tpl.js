@@ -16,7 +16,7 @@
     ".mhead b{font-weight:800;font-size:24px;letter-spacing:-.02em}" +
     ".mhead b span{color:#c4411d}" +
     ".mclose{width:44px;height:44px;border:0;background:none;cursor:pointer;color:#1f1a16;display:flex;align-items:center;justify-content:center;margin-right:-10px}" +
-    ".mpanel h2{margin:26px 0 8px;padding-top:14px;border-top:1.5px solid #1f1a16;font-size:14px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#6a5f54}" +
+    ".mpanel h2{margin:26px 0 8px;padding-top:14px;border-top:1.5px solid #1f1a16;font-size:15px;font-weight:600;color:#6a5f54}" +
     ".mpanel ul{list-style:none;margin:0;padding:0}" +
     ".mpanel li a{display:block;padding:11px 0;font-size:20px;font-weight:600;color:#1f1a16;text-decoration:none;border-bottom:1px solid rgba(31,26,22,.12)}" +
     ".mpanel .mcities{display:flex;flex-wrap:wrap;gap:4px 22px}" +

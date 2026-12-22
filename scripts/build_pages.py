@@ -39,31 +39,30 @@ CATEGORIES = {
 WEST_END = {"Adelphi Theatre","London Palladium","Dominion Theatre","Theatre Royal Drury Lane","Apollo Theatre","Prince Edward Theatre","Wyndham's Theatre","Noël Coward Theatre","Criterion Theatre","Vaudeville Theatre","St Martin's Theatre","Ambassadors Theatre","Palace Theatre","Playhouse Theatre","Sondheim Theatre","Novello Theatre","Gielgud Theatre","His Majesty's Theatre","Duke of York's Theatre","Phoenix Theatre","Prince of Wales Theatre","Apollo Victoria Theatre","Trafalgar Theatre","Garrick Theatre","Harold Pinter Theatre","Savoy Theatre","Piccadilly Theatre","London Coliseum","Peacock Theatre","Aldwych Theatre","Cambridge Theatre","Gillian Lynne Theatre","Lyceum Theatre","Victoria Palace Theatre","Fortune Theatre","Shaftesbury Theatre","Theatre Royal Haymarket","Sadler's Wells Theatre","The Old Vic"}
 
 CSS = """
-:root{--bg:#faf6ef;--surface:#fff;--surface-2:#f1eadf;--line:#ded3c2;--fg:#1f1a16;--muted:#6a5f54;--accent:#e4572e;--accent-fg:#fff;--rose:#b8185a;
+:root{--bg:#faf6ef;--surface:#fff;--surface-2:#f1eadf;--line:#ded3c2;--fg:#1f1a16;--muted:#6a5f54;--accent:#c4411d;--accent-fg:#fff;--link:#a8391a;--r:8px;
 --font-display:"Outfit","Helvetica Neue",Arial,sans-serif;--font-body:"Outfit","Helvetica Neue",Arial,sans-serif;--font-small:"Outfit","Helvetica Neue",Arial,sans-serif;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 var(--font-body);-webkit-text-size-adjust:100%}
-a{color:var(--rose)}
+a{color:var(--link)}
 .wrap{max-width:860px;margin:0 auto;padding:0 16px 56px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0 6px}
 .brand{font-family:var(--font-display);font-weight:800;font-size:26px;letter-spacing:-.02em;color:var(--fg);text-decoration:none}
-.brand b{color:var(--accent);font-weight:400}
-.top a.home{font-family:var(--font-small);font-weight:600;font-size:15px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--fg);border:0;border-bottom:1.5px solid var(--fg);padding:2px 0;border-radius:0}
+.brand b{color:var(--accent);font-weight:800}
+.top a.home{font-family:var(--font-small);font-weight:600;font-size:15px;letter-spacing:0;text-decoration:none;color:var(--fg);border:0;border-bottom:1.5px solid var(--fg);padding:2px 0;border-radius:0}
 .crumbs{font-size:14px;color:var(--muted);margin:14px 0 0}
 .crumbs a{color:var(--muted)}
 h1{margin:6px 0 0;font-family:var(--font-display);font-weight:800;font-size:clamp(34px,7vw,54px);line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
 .lede{color:var(--muted);margin:10px 0 0;max-width:62ch}
-h2{margin:30px 0 8px;font-family:var(--font-display);font-weight:700;font-size:22px;letter-spacing:-.01em;color:var(--accent)}
-h2 a{color:inherit;text-decoration:none}
+h2{margin:30px 0 8px;font-family:var(--font-display);font-weight:700;font-size:24px;letter-spacing:-.01em;color:var(--fg)}
+h2 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
 .card{padding:16px 0;margin:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
 .card .act{flex-wrap:nowrap;justify-content:flex-end}
-.card .btn{background:none;border:0;border-radius:0;min-height:0;padding:0;color:#a8391a;font-weight:600;font-size:15px;min-width:0}
-.card .btn::after{content:" \\2192"}
+.card .btn{background:none;border:0;border-radius:0;min-height:0;padding:0;color:#a8391a;font-weight:600;font-size:15px;min-width:0;display:inline-flex;align-items:center;min-height:44px}
 .card .btn:hover{text-decoration:underline}
 .btn{white-space:nowrap;text-align:center}
-@media(max-width:560px){.card{grid-template-columns:1fr}.card .act{justify-content:flex-start}}
-.card h3{margin:0;font-size:19px;font-weight:700;line-height:1.25;letter-spacing:-.01em}
-.meta{margin:2px 0 0;color:var(--muted);font-size:14px}
+@media(max-width:560px){.card{grid-template-columns:1fr;gap:0;padding:14px 0 4px}.card .act{justify-content:flex-start}}
+.card h3{margin:0;font-size:20px;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+.meta{margin:2px 0 0;color:var(--muted);font-size:15px}
 .act{display:flex;gap:8px;flex-wrap:wrap}
 .btn{display:inline-block;font-family:var(--font-small);font-weight:600;font-size:15px;letter-spacing:0;text-transform:none;text-decoration:underline;text-underline-offset:3px;padding:0;border-radius:0;background:none;color:#a8391a}
 .btn.ghost{background:transparent;color:var(--fg);border:1.5px solid var(--fg)}
@@ -73,30 +72,34 @@ h2 a{color:inherit;text-decoration:none}
 .ncount{font-size:15px;color:var(--muted)}
 .nrow[hidden],.nday[hidden],.nvc[hidden],.nvwrap[hidden]{display:none}
 .nvc{color:var(--fg);text-decoration:none;font-size:15px;font-weight:500}
-.nvc small{color:var(--muted);font-size:13px}
+.nvc small{color:var(--muted);font-size:14px}
 .nvc:hover{color:#a8391a;text-decoration:underline}
-.flag{display:inline-block;vertical-align:middle;margin-left:6px;font-size:13px;font-weight:600;letter-spacing:0;color:#7d2a12;border-bottom:1.5px solid #c4411d;line-height:1.3}
+.flag{display:inline-block;vertical-align:middle;margin-left:6px;font-size:14px;font-weight:600;letter-spacing:0;color:#7d2a12;border-bottom:1.5px solid #c4411d;line-height:1.3}
 .cta{margin:28px 0 0;padding:20px 0 0;border-top:1.5px solid var(--fg)}
 .cta p{margin:0 0 10px}
-.chips{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:8px 0 0;padding:0}
-.chips a{display:inline-block;padding:2px 0;border:0;background:none;color:var(--fg);text-decoration:none;font-size:15px;font-weight:500}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:2px 24px;list-style:none;margin:8px 0 0;padding:0}
+.chips a{display:block;padding:7px 0;line-height:1.35;border:0;background:none;color:var(--fg);text-decoration:none;font-size:15px;font-weight:500}
 .chips a:hover{color:#a8391a;text-decoration:underline}
-.chips small{color:var(--muted)}
-.note{font-size:13px;color:var(--muted);margin-top:26px}
+.chips small{color:var(--muted);font-size:14px;font-weight:400}
+.az{display:flex;flex-wrap:wrap;gap:0;margin:18px 0 0 -10px}
+.az a{min-width:33px;min-height:44px;display:inline-flex;align-items:center;justify-content:center;color:var(--link);font-weight:600;text-decoration:none}
+.az a:hover{text-decoration:underline}
+@media(max-width:560px){.chips{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 16px}.az a{min-width:44px}}
+.note{font-size:14px;color:var(--muted);margin-top:26px}
 footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 footer a{color:var(--muted)}
 .faq h3{margin:20px 0 4px;font-size:17px}
 .faq p{margin:0;color:var(--muted)}
-.alerts{display:flex;gap:32px;align-items:center;margin:36px 0 0;padding:24px;background:var(--surface-2);border:1px solid var(--line);border-radius:16px}
+.alerts{display:flex;gap:32px;align-items:center;margin:36px 0 0;padding:24px;background:var(--surface-2);border-radius:var(--r)}
 .alerts-text{flex:1;min-width:0}
 .alerts h2{margin:0;font-size:22px;font-weight:700;color:var(--fg)}
 .alerts-text p{margin:6px 0 0;color:var(--muted);font-size:15px;line-height:1.4}
 .alerts form{flex:1.2;min-width:0}
-.alerts label{display:block;margin-bottom:4px;font-size:13px;color:var(--muted)}
+.alerts label{display:block;margin-bottom:4px;font-size:14px;color:var(--muted)}
 .alerts-row{display:flex;gap:12px}
-.alerts-row input[type=email]{flex:1;min-width:0;min-height:44px;padding:0 14px;font:inherit;font-size:16px;border:1px solid rgba(31,26,22,.18);border-radius:12px;background:#fff;color:var(--fg)}
-.alerts-btn{min-height:44px;padding:0 20px;border:0;border-radius:10px;background:var(--accent);color:#fff;font:inherit;font-weight:600;font-size:15px;cursor:pointer}
-.alerts-note{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.alerts-row input[type=email]{flex:1;min-width:0;min-height:44px;padding:0 14px;font:inherit;font-size:16px;border:1px solid rgba(31,26,22,.18);border-radius:var(--r);background:#fff;color:var(--fg)}
+.alerts-btn{min-height:44px;padding:0 20px;border:0;border-radius:var(--r);background:var(--accent);color:#fff;font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.alerts-note{margin:10px 0 0;font-size:14px;color:var(--muted)}
 .alerts-note.ok{color:#1f6b3a;font-weight:600}.alerts-note.bad{color:#a8391a}
 .top .alertlink{margin-left:auto;margin-right:16px;font-size:14px;color:var(--muted)}
 @media(max-width:700px){.alerts{flex-direction:column;align-items:stretch;gap:16px;padding:20px}.alerts form{flex:none}.top .alertlink{display:none}}
@@ -353,6 +356,17 @@ def write(path, text):
 def chips(items):
     return '<ul class="chips">' + "".join(
         f'<li><a href="{esc(h)}">{esc(t)} <small>{esc(n)}</small></a></li>' for h, t, n in items) + "</ul>"
+
+
+def venue_index(by_venue, vslug):
+    """All venues, grouped A to Z with jump links."""
+    groups = defaultdict(list)
+    for v in sorted(by_venue, key=str.casefold):
+        groups[v[0].upper() if v[0].isascii() and v[0].isalpha() else "0-9"].append(v)
+    ids = {k: "az-" + k.lower() for k in groups}
+    nav = '<nav class="az" aria-label="Venues by letter">' + "".join(f'<a href="#{ids[k]}">{k}</a>' for k in groups) + "</nav>"
+    return nav + "".join(
+        f'<h2 id="{ids[k]}">{k}</h2>' + chips((f"/venues/{vslug[v]}/", v, len(by_venue[v])) for v in vs) for k, vs in groups.items())
 
 
 def main():
@@ -628,7 +642,7 @@ c.addEventListener("change",run);v.addEventListener("change",run);}})();</script
     # ---- Email alerts page (the sign-up band is added by page())
     abody = """<p class="crumbs"><a href="/">Home</a></p>
 <h1>Email alerts</h1>
-<p class="lede">One short email a week with the newest shows added to Find a Show. No spam, and you can unsubscribe in one click.</p>"""
+<p class="lede">One email a week with the newest shows added to Find a Show. You can unsubscribe in one click.</p>"""
     write("/email-alerts/", page("Email alerts: new shows each week | Find a Show", "Sign up for a weekly email of newly listed shows and venues across the UK from Find a Show.", "/email-alerts/", abody))
     urls.append(("/email-alerts/", "monthly"))
 
@@ -665,7 +679,7 @@ c.addEventListener("change",run);v.addEventListener("change",run);}})();</script
     urls.append(("/cities/", "daily"))
     write("/venues/", page("Venues across the UK | Find a Show", "Browse UK theatres, arenas and venues and see what is on.", "/venues/",
         '<p class="crumbs"><a href="/">Home</a></p><h1>Venues across the UK</h1><p class="lede">Every venue we cover that has shows listed right now.</p>'
-        + chips((f"/venues/{vslug[v]}/", v, len(by_venue[v])) for v in sorted(by_venue))))
+        + venue_index(by_venue, vslug)))
     urls.append(("/venues/", "daily"))
     write("/categories/", page("Browse shows by type | Find a Show", "Comedy, pantomime, musicals, concerts and more across the UK.", "/categories/",
         '<p class="crumbs"><a href="/">Home</a></p><h1>Browse shows by type</h1><p class="lede">Pick a type of show.</p>' + chips(season_hub + cats + ([("/west-end-shows/", "West End shows", len(we))] if len(we) >= 5 else []))))

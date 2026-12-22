@@ -43,13 +43,11 @@
   --line: #ded3c2;
   --fg: #1f1a16;
   --muted: #6a5f54;
-  --accent: #e4572e;
+  --accent: #c4411d;
   --accent-fg: #ffffff;
-  --rose: #b8185a;
-  --accent-rgb: 228, 87, 46;
-  --rose-rgb: 184, 24, 90;
-  --glow-1: rgba(255, 196, 150, .55);
-  --glow-2: rgba(228, 87, 46, .10);
+  --link: #a8391a;
+  --r: 8px;
+  --accent-rgb: 196, 65, 29;
   --focus: #1f1a16;
   --shadow: rgba(60, 40, 20, .18);
   --backdrop: rgba(30, 20, 10, .55);
@@ -63,8 +61,6 @@ html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0; color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.5;
   background-color: var(--bg);
-  background-image: radial-gradient(900px 420px at 12% -8%, var(--glow-1), transparent 62%), radial-gradient(700px 360px at 92% 0%, var(--glow-2), transparent 60%);
-  background-repeat: no-repeat;
   padding-block: 0 48px;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
@@ -79,7 +75,6 @@ button { cursor: pointer; }
 .brand svg { width: 28px; height: 28px; flex: none; color: var(--accent); }
 .hero { display: flex; flex-direction: column; gap: 10px; padding-top: 14px; }
 h1 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(46px, 9vw, 76px); line-height: .94; letter-spacing: .015em; text-wrap: balance; }
-h1 em { font-style: normal; color: var(--accent); }
 .lede { margin: 0; color: var(--muted); font-size: 17px; max-width: 46ch; }
 
 .search { position: relative; }
@@ -143,7 +138,6 @@ h2 { margin: 14px 0 0; font-family: var(--font-display); font-weight: 400; font-
 .when { font-size: 15px; color: var(--muted); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .tag { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
-.tag.live { background: rgba(var(--rose-rgb), .16); color: var(--rose); }
 .tag.near { background: rgba(var(--accent-rgb), .16); color: var(--accent); }
 .act { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 14px 16px 14px 0; }
 .more { align-self: center; margin-top: 8px; min-height: 50px; padding: 0 28px; }
@@ -243,7 +237,7 @@ dialog::backdrop { background: var(--backdrop); }
 .field label { font-size: 14px; font-weight: 600; }
 .field input { min-height: 48px; padding: 0 12px; font-size: 16px; border: 1.5px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--fg); }
 .field input:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 4px rgba(var(--accent-rgb), .2); }
-.field .err { color: var(--rose); font-size: 13px; min-height: 0; }
+.field .err { color: var(--link); font-size: 13px; min-height: 0; }
 .field .err:empty { display: none; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .fine { font-size: 13px !important; }
@@ -251,34 +245,23 @@ dialog::backdrop { background: var(--backdrop); }
 .thanks strong { font-family: var(--font-display); font-weight: 400; font-size: 34px; letter-spacing: .04em; color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 
-/* Desktop hero: an animated stage scene behind the header (curtains, moving spotlights, dust) */
+/* Hero: auditorium photo behind the header */
 .stage { display: none; }
 .wrap.top { margin-bottom: 22px; }
 @media (min-width: 761px) {
   .wrap.top { margin-bottom: 0; }
   body { padding-inline: 0; padding-top: 0; }
   .stagewrap { position: relative; background: #1a0b14; margin-bottom: 18px; isolation: isolate; }
-  .stagewrap::after { content: ""; position: absolute; inset: auto 0 0 0; height: 3px; background: linear-gradient(90deg, transparent, #e4572e, #b8185a, #e4572e, transparent); opacity: .8; }
   .wrap { padding-inline: 24px; width: 100%; box-sizing: border-box; max-width: 1248px; }
   .wrap.top { position: relative; z-index: 2; padding-top: 14px; padding-bottom: 34px; }
-  .stage { display: block; position: absolute; inset: 0; z-index: 0; overflow: hidden; background: radial-gradient(900px 260px at 50% 115%, #5b1630 0%, rgba(91,22,48,0) 70%), linear-gradient(180deg, #2b1020 0%, #160a12 100%); }
-  .cur { position: absolute; top: 0; bottom: 0; width: min(19vw, 300px); background: repeating-linear-gradient(90deg, #7c1233 0 26px, #5a0d27 26px 44px, #911a3e 44px 68px); box-shadow: inset 0 0 60px rgba(0,0,0,.55); animation: sway 9s ease-in-out infinite alternate; }
-  .cl { left: 0; transform-origin: left center; clip-path: polygon(0 0, 100% 0, 62% 100%, 0 100%); }
-  .cr { right: 0; transform-origin: right center; clip-path: polygon(0 0, 100% 0, 100% 100%, 38% 100%); animation-delay: -4s; }
-  .beam { position: absolute; top: -30px; width: 380px; height: 150%; transform-origin: 50% 0; mix-blend-mode: screen; clip-path: polygon(46% 0, 54% 0, 100% 100%, 0 100%); filter: blur(3px); opacity: .9; }
-  .b1 { left: 22%; background: linear-gradient(180deg, rgba(255,214,160,.62), rgba(255,214,160,0) 80%); animation: swing1 8s ease-in-out infinite alternate; }
-  .b2 { left: 54%; background: linear-gradient(180deg, rgba(255,120,160,.5), rgba(255,120,160,0) 80%); animation: swing2 10s ease-in-out infinite alternate; }
-  .b3 { left: 38%; width: 300px; background: linear-gradient(180deg, rgba(255,255,255,.3), rgba(255,255,255,0) 70%); animation: swing3 12s ease-in-out infinite alternate; }
-  .floor { position: absolute; left: 10%; right: 10%; bottom: -60px; height: 120px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,190,130,.45), rgba(255,190,130,0)); }
-  .dust i { position: absolute; bottom: -10px; left: var(--x); width: var(--s); height: var(--s); border-radius: 50%; background: #ffe2c0; opacity: 0; animation: rise var(--t) linear infinite; animation-delay: var(--d); }
+  .stage { display: block; position: absolute; inset: 0; z-index: 0; overflow: hidden; }
   .brand, .hero h1 { color: #fff; }
-  .hero h1 em { color: #ff8a5c; }
   .lede { color: rgba(255,255,255,.82); }
   .suggest strong { color: rgba(255,255,255,.78); }
   .suggest .btn { background: #cf4a22; border-color: #cf4a22; color: #fff; }
   .suggest .btn.ghost { background: transparent; border-color: rgba(255,255,255,.75); color: #fff; }
   .hero { padding: 26px 0 0; }
-  .hero h1 { font-size: 58px; text-shadow: 0 2px 24px rgba(0,0,0,.45); }
+  .hero h1 { font-size: 58px; }
   .wrap.main { padding-top: 0; }
   .resultbar { grid-row: 1; }
   .group { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: stretch; }
@@ -300,19 +283,8 @@ dialog::backdrop { background: var(--backdrop); }
 }
 @media (max-width: 760px) {
   .stagewrap { position: relative; background: #1a0b14; margin-bottom: 18px; isolation: isolate; }
-  .stagewrap::after { content: ""; position: absolute; inset: auto 0 0 0; height: 3px; background: linear-gradient(90deg, transparent, #e4572e, #b8185a, #e4572e, transparent); opacity: .8; }
-  .stage { display: block; position: absolute; inset: 0; z-index: 0; overflow: hidden; background: radial-gradient(900px 260px at 50% 115%, #5b1630 0%, rgba(91,22,48,0) 70%), linear-gradient(180deg, #2b1020 0%, #160a12 100%); }
-  .cur { position: absolute; top: 0; bottom: 0; width: min(19vw, 300px); background: repeating-linear-gradient(90deg, #7c1233 0 26px, #5a0d27 26px 44px, #911a3e 44px 68px); box-shadow: inset 0 0 60px rgba(0,0,0,.55); animation: sway 9s ease-in-out infinite alternate; }
-  .cl { left: 0; transform-origin: left center; clip-path: polygon(0 0, 100% 0, 62% 100%, 0 100%); }
-  .cr { right: 0; transform-origin: right center; clip-path: polygon(0 0, 100% 0, 100% 100%, 38% 100%); animation-delay: -4s; }
-  .beam { position: absolute; top: -30px; width: 380px; height: 150%; transform-origin: 50% 0; mix-blend-mode: screen; clip-path: polygon(46% 0, 54% 0, 100% 100%, 0 100%); filter: blur(3px); opacity: .9; }
-  .b1 { left: 22%; background: linear-gradient(180deg, rgba(255,214,160,.62), rgba(255,214,160,0) 80%); animation: swing1 8s ease-in-out infinite alternate; }
-  .b2 { left: 54%; background: linear-gradient(180deg, rgba(255,120,160,.5), rgba(255,120,160,0) 80%); animation: swing2 10s ease-in-out infinite alternate; }
-  .b3 { left: 38%; width: 300px; background: linear-gradient(180deg, rgba(255,255,255,.3), rgba(255,255,255,0) 70%); animation: swing3 12s ease-in-out infinite alternate; }
-  .floor { position: absolute; left: 10%; right: 10%; bottom: -60px; height: 120px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,190,130,.45), rgba(255,190,130,0)); }
-  .dust i { position: absolute; bottom: -10px; left: var(--x); width: var(--s); height: var(--s); border-radius: 50%; background: #ffe2c0; opacity: 0; animation: rise var(--t) linear infinite; animation-delay: var(--d); }
+  .stage { display: block; position: absolute; inset: 0; z-index: 0; overflow: hidden; }
   .brand, .hero h1 { color: #fff; }
-  .hero h1 em { color: #ff8a5c; }
   .lede { color: rgba(255,255,255,.82); }
   .suggest strong { color: rgba(255,255,255,.78); }
   .suggest .btn { background: #cf4a22; border-color: #cf4a22; color: #fff; }
@@ -323,7 +295,7 @@ dialog::backdrop { background: var(--backdrop); }
   .wrap.top { position: relative; z-index: 2; padding-top: 4px; padding-bottom: 0; margin-bottom: 0; gap: 14px; }
   .brand { order: 1; padding-top: max(14px, env(safe-area-inset-top, 0px)); }
   .hero { order: 2; padding-top: 6px; }
-  .hero h1 { font-size: 48px; text-shadow: 0 2px 20px rgba(0,0,0,.45); }
+  .hero h1 { font-size: 48px; }
   .search { order: 3; }
   .search input { border-color: transparent; border-radius: 999px; }
   .suggest { order: 4; margin: 0; padding: 0; border: 0; background: none; flex-wrap: nowrap; justify-content: flex-start; gap: 8px; }
@@ -331,8 +303,6 @@ dialog::backdrop { background: var(--backdrop); }
   .suggest .btns { flex-wrap: nowrap; }
   .suggest .btn { min-height: 38px; padding: 0 14px; border-radius: 999px; font-size: 14px; white-space: nowrap; }
   .filters { order: 5; position: relative; z-index: 2; background: var(--bg); margin: 8px -16px 0; padding: 20px 16px 2px; border-radius: 22px 22px 0 0; }
-  .cur { width: 13vw; }
-  .beam { width: 240px; }
   .stage { overflow: hidden; }
 }
 @media (max-width: 760px) {
@@ -352,12 +322,6 @@ dialog::backdrop { background: var(--backdrop); }
   .fpanel .dates, .fpanel .where, .fpanel .panel { margin-top: 12px; }
   .vsug { position: static; margin-top: 6px; box-shadow: none; }
 }
-@keyframes sway { from { transform: scaleX(1); } to { transform: scaleX(.93); } }
-@keyframes swing1 { from { transform: rotate(-16deg); } to { transform: rotate(9deg); } }
-@keyframes swing2 { from { transform: rotate(14deg); } to { transform: rotate(-8deg); } }
-@keyframes swing3 { from { transform: rotate(-6deg); } to { transform: rotate(12deg); } }
-@keyframes rise { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: .75; } 100% { transform: translateY(-260px); opacity: 0; } }
-@media (prefers-reduced-motion: reduce) { .cur, .beam, .dust i { animation: none !important; } .dust { display: none; } }
 
 /* Type: Outfit throughout (friendly, modern). These sit last so they win over the earlier display-font styling. */
 .brand { font-weight: 800; letter-spacing: -.02em; }
@@ -409,20 +373,16 @@ h2 { font-size: 20px; font-weight: 600; letter-spacing: 0; color: var(--muted); 
 .search input { border-radius: 12px; }
 .ftrig { border-radius: 12px; }
 #newLink { color: #a8391a; }
-@media (min-width: 761px) { .stagewrap::after { height: 1px; background: rgba(255,255,255,.14); opacity: 1; } }
 @media (max-width: 760px) {
   .search input { border-radius: 12px; }
   .ftrig { border-radius: 12px; }
-  .stagewrap::after { height: 1px; background: rgba(255,255,255,.14); opacity: 1; }
 }
 .lede { color: #fff; }
 
 .flag { display: inline-block; vertical-align: middle; margin-left: 6px; font-size: 13px; font-weight: 600; letter-spacing: 0; color: #7d2a12; border-bottom: 1.5px solid #c4411d; line-height: 1.3; }
 /* Hero photo: real auditorium replaces the drawn stage */
-.stage .cur, .stage .beam, .stage .floor, .stage .dust { display: none !important; }
-.stage { background: linear-gradient(90deg, rgba(22,10,18,.78) 0%, rgba(22,10,18,.4) 50%, rgba(22,10,18,.1) 100%), linear-gradient(180deg, rgba(22,10,18,.45) 0%, rgba(22,10,18,0) 40%, rgba(22,10,18,.6) 100%), url(/assets/hero.jpg) center 30% / cover no-repeat, #160a12 !important; }
-@media (max-width: 760px) { .stage { background: linear-gradient(180deg, rgba(22,10,18,.7) 0%, rgba(22,10,18,.5) 55%, rgba(22,10,18,.75) 100%), url(/assets/hero-m.jpg) 30% 40% / cover no-repeat, #160a12 !important; } }
-.lede { text-shadow: none; }
+.stage { background: linear-gradient(90deg, rgba(22,10,18,.78) 0%, rgba(22,10,18,.4) 50%, rgba(22,10,18,.1) 100%), linear-gradient(180deg, rgba(22,10,18,.45) 0%, rgba(22,10,18,0) 40%, rgba(22,10,18,.6) 100%), url(/assets/hero.jpg) center 92% / cover no-repeat, #160a12 !important; }
+@media (max-width: 760px) { .stage { background: linear-gradient(180deg, rgba(22,10,18,.7) 0%, rgba(22,10,18,.5) 55%, rgba(22,10,18,.75) 100%), url(/assets/hero-m.jpg) 100% 75% / auto 150% no-repeat, #160a12 !important; } }
 
 /* Open layout: grouped by month, no boxes, text links instead of buttons */
 .list { gap: 0; }
@@ -442,7 +402,6 @@ h2 { font-size: 20px; font-weight: 600; letter-spacing: 0; color: var(--muted); 
 .venue span { color: var(--muted); }
 .act { padding: 0 0 0 12px; }
 .act .btn { min-height: 0; padding: 0; border: 0; background: none; color: #a8391a; font-weight: 600; font-size: 15px; border-radius: 0; }
-.act .btn::after { content: " \2192"; }
 .act .btn:hover { filter: none; text-decoration: underline; }
 .btn.ghost.more { border: 0; background: none; color: #a8391a; min-height: 0; padding: 18px 0; font-size: 16px; }
 @media (max-width: 760px) {
@@ -469,21 +428,47 @@ h2 { font-size: 20px; font-weight: 600; letter-spacing: 0; color: var(--muted); 
   .info { padding: 14px 16px 14px 0; }
 }
 .suggest .btn, .suggest .btn.ghost { background: none; border: 0; border-radius: 0; min-height: 0; padding: 0; color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Design rules: one corner radius, accent only on things you can press, no text under 14px */
+.chip, .venue-in, .where select, .dates input, .panel, .pcrow input, .btn, .opts select, .vsug, .vsug li, .fpanel, dialog, .dlg-x, .field input, .alerts, .alerts-row input[type=email], #alertLink, footer details, .empty { border-radius: var(--r); }
+.panel { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 14px 0 0; }
+footer details { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 0; }
+.alerts { border: 0; }
+.empty { align-items: flex-start; text-align: left; background: none; border: 0; padding: 28px 0; }
+.stub { justify-content: flex-start; align-self: start; }
+.brand svg { color: #ff8a5c; }
+.browse a { color: var(--link); }
+.stub .dow { display: block; margin-bottom: 2px; font-size: 14px; color: var(--muted); }
+.stub .mon { font-size: 14px; font-weight: 500; color: var(--fg); }
+.group-label, .fk, .dates label, .panel label, .alerts label, .alerts-note, .field .err, .flag { font-size: 14px; }
+.fine { font-size: 14px !important; }
+.linkbtn { color: var(--link); }
+.act .btn { min-height: 44px; }
+.suggest .btn, .suggest .btn.ghost { min-height: 44px; }
+.suggest strong { font-size: 15px; font-weight: 400; letter-spacing: 0; color: #fff; }
+#newLink { display: inline-flex; align-items: center; min-height: 44px; }
+#newLink[hidden] { display: none; }
+#alertLink { display: inline-flex; align-items: center; min-height: 40px; }
+@media (min-width: 761px) {
+  .hero { padding-top: 44px; }
+  .ftrig::after { border-color: #fff; }
+  .wrap.top { padding-bottom: 44px; }
+}
+@media (max-width: 760px) {
+  .filters { border-radius: 0; margin-top: 4px; }
+  .card { grid-template-columns: 48px minmax(0, 1fr); }
+  .act { padding-bottom: 4px; }
+}
 </style>
 </head>
 <body>
 <div class="stagewrap">
-<div class="stage" aria-hidden="true">
-  <span class="cur cl"></span><span class="cur cr"></span>
-  <span class="beam b1"></span><span class="beam b2"></span><span class="beam b3"></span>
-  <span class="floor"></span>
-  <span class="dust"><i style="--x:8%;--s:3px;--t:11s;--d:-1s"></i><i style="--x:15%;--s:2px;--t:14s;--d:-6s"></i><i style="--x:23%;--s:4px;--t:12s;--d:-3s"></i><i style="--x:31%;--s:2px;--t:16s;--d:-9s"></i><i style="--x:39%;--s:3px;--t:13s;--d:-2s"></i><i style="--x:47%;--s:2px;--t:15s;--d:-7s"></i><i style="--x:55%;--s:4px;--t:11s;--d:-5s"></i><i style="--x:62%;--s:2px;--t:17s;--d:-10s"></i><i style="--x:70%;--s:3px;--t:12s;--d:-4s"></i><i style="--x:77%;--s:2px;--t:14s;--d:-8s"></i><i style="--x:84%;--s:4px;--t:13s;--d:-0s"></i><i style="--x:91%;--s:3px;--t:15s;--d:-6s"></i><i style="--x:96%;--s:2px;--t:12s;--d:-11s"></i><i style="--x:43%;--s:3px;--t:18s;--d:-12s"></i></span>
-</div>
+<div class="stage" aria-hidden="true"></div>
 <div class="wrap top">
   <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 14h24l-6 16h-12z" fill="currentColor"/><path d="M24 34h16l10 18H14z" fill="currentColor" opacity=".45"/></svg><span>Find a <b class="brand-s">Show</b></span></div>
 
   <header class="hero">
-    <h1>Live shows, all in <em>one place</em></h1>
+    <h1>Live shows, all in one place</h1>
     <p class="lede" id="lede">Theatre, comedy, music, pantomime and more at venues across the UK.</p>
   </header>
 
@@ -495,7 +480,7 @@ h2 { font-size: 20px; font-weight: 600; letter-spacing: 0; color: var(--muted); 
   <div class="search">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <label class="sr" for="q">Search shows, artists or venues</label>
-    <input id="q" type="search" placeholder="Search" autocomplete="off" enterkeyhint="search">
+    <input id="q" type="search" placeholder="Show, artist or venue" autocomplete="off" enterkeyhint="search">
   </div>
 
   <section class="filters" id="filters" aria-label="Filter shows">
@@ -573,7 +558,7 @@ h2 { font-size: 20px; font-weight: 600; letter-spacing: 0; color: var(--muted); 
     <p>Some ticket buttons are affiliate links. If you buy a ticket through one, we may earn a commission at no extra cost to you.</p>
     <p class="browse" style="margin:0 0 14px;font-size:14px;color:var(--muted)">Browse: <a href="/cities/">shows by city</a> &middot; <a href="/venues/">all venues</a> &middot; <a href="/categories/">shows by type</a> &middot; <a href="/pantomime/">pantomime</a> &middot; <a href="/christmas-shows/">Christmas shows</a></p>
     <details id="privacy"><summary>Privacy and about</summary><div>
-      <p><strong>Find a Show is an independent listings guide.</strong> It is not run by or affiliated with the theatres and venues listed. Each "View show" button takes you to the venue's own page, where you can book.</p>
+      <p><strong>Find a Show is an independent listings guide.</strong> It is not run by or affiliated with the theatres and venues listed. Each ticket link takes you to the venue or its ticket seller, where you can book.</p>
       <p><strong>No accounts or tracking cookies.</strong> You don't need an account to use the site, and we don't use advertising cookies. We use Cloudflare Web Analytics to count visits and popular pages. It sets no cookies and does not track you across sites or build a profile of you. We also count how many times each ticket link is clicked, with the venue and show name only, so we can tell venues how many people we send them. No personal data is stored.</p>
       <p><strong>Email alerts.</strong> If you sign up for our weekly email, your address is stored by MailerLite, our email provider, and used only to send you new-show emails. We send a confirmation email first, every email has an unsubscribe link, and you can unsubscribe at any time.</p>
       <p><strong>Your location.</strong> If you use "Near me", your location or postcode is used in your browser to work out distances. A postcode is looked up with postcodes.io, and your location is never stored by us.</p>
@@ -786,13 +771,13 @@ h2 { font-size: 20px; font-weight: 600; letter-spacing: 0; color: var(--muted); 
       if (key !== lastKey) { if (lastKey) html += "</div></div>"; html += '<div class="group"><h2>' + esc(key) + '</h2><div class="rows">'; lastKey = key; }
       var city = cityOf(s.theatre), dm = dist(s.theatre), cat = catName(bucket(s, true));
       var sd = running && s.start !== s.end ? parse(s.end) : d, until = sd !== d;
-      html += '<article class="card"><div class="stub"><span class="dow">' + (until ? "Until" : DOW3[sd.getDay()]) + '</span><span class="day">' + sd.getDate() + '</span><span class="mon">' + MON3[sd.getMonth()] + "</span></div>" +
-        '<div class="info"><h3>' + esc(s.title) + (s.soldout ? ' <span class="flag">Sold out</span>' : s.cancelled ? ' <span class="flag">Cancelled</span>' : "") + '</h3><div class="venue">' + esc(nameOf(s.theatre)) + (city ? ", <span>" + esc(city) + "</span>" : "") + '</div><div class="when">' + esc(whenText(s)) + "</div>" +
-        '<div class="tags">' + (cat ? '<span class="tag">' + esc(cat) + "</span>" : "") + (running && s.start !== s.end ? '<span class="tag live">On now</span>' : "") + (dm != null ? '<span class="tag near">' + Math.round(dm) + " miles away</span>" : "") + "</div></div>" +
+      html += '<article class="card"><div class="stub">' + (until ? '<span class="dow">Until</span>' : "") + '<span class="day">' + sd.getDate() + '</span><span class="mon">' + MON3[sd.getMonth()] + "</span></div>" +
+        '<div class="info"><h3>' + esc(s.title) + (s.soldout ? ' <span class="flag">Sold out</span>' : s.cancelled ? ' <span class="flag">Cancelled</span>' : "") + '</h3><div class="venue">' + esc(nameOf(s.theatre)) + (city ? ", <span>" + esc(city) + "</span>" : "") + '</div><div class="when">' + esc(whenText(s)) + (cat ? " &middot; " + esc(cat) : "") + (dm != null ? " &middot; " + Math.round(dm) + (Math.round(dm) === 1 ? " mile away" : " miles away") : "") + "</div>" +
+        '</div>' +
         '<div class="act">' + mainButton(s) + '</div></article>';
     });
     html += "</div></div>";
-    if (n > shown.length) html += '<button class="btn ghost more" id="more" type="button">Show more (' + (n - shown.length) + " left)</button>";
+    if (n > shown.length) html += '<button class="btn ghost more" id="more" type="button">Show more (' + (n - shown.length).toLocaleString("en-GB") + " left)</button>";
     $("list").innerHTML = html;
     var m = $("more"); if (m) m.addEventListener("click", function () { visible += 40; render(); });
   }

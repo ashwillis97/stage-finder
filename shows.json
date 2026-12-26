@@ -1,6 +1,6 @@
 {
  "sample": false,
- "updated": "2026-12-26T13:53+00:00",
+ "updated": "2026-12-26T22:35+00:00",
  "coverage": {
   "none": [],
   "partial": {
@@ -660,7 +660,14 @@
    "ExCeL London": "Not updated automatically yet, so these listings may be out of date.",
    "Warwick Racecourse": "Not updated automatically yet, so these listings may be out of date.",
    "The Foundry": "Not updated automatically yet, so these listings may be out of date.",
-   "Richmond Athletic Ground": "Not updated automatically yet, so these listings may be out of date."
+   "Richmond Athletic Ground": "Not updated automatically yet, so these listings may be out of date.",
+   "Ipswich Regent Theatre": "Not updated automatically yet, so these listings may be out of date.",
+   "Lancaster Grand Theatre": "Not updated automatically yet, so these listings may be out of date.",
+   "The Old Rep Theatre": "Not updated automatically yet, so these listings may be out of date.",
+   "Middlesbrough Town Hall": "Not updated automatically yet, so these listings may be out of date.",
+   "Dubrek Studios": "Not updated automatically yet, so these listings may be out of date.",
+   "Theatre Royal Newcastle": "Not updated automatically yet, so these listings may be out of date.",
+   "Exeter Northcott Theatre": "Not updated automatically yet, so these listings may be out of date."
   }
  },
  "shows": [
@@ -1074,6 +1081,15 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Chuckl Comedy Club - Headliner to be confirmed",
+   "theatre": "Theatr Brycheiniog",
+   "genre": "Comedy",
+   "start": "2026-12-05",
+   "end": "2027-02-19",
+   "url": "https://theatrbrycheiniog.ticketsolve.com/shows/873665917/events/128667242/seats",
+   "gsrc": "guess"
+  },
+  {
    "title": "Hey! Christmas Tree",
    "theatre": "Chichester Minerva Theatre",
    "genre": "Play",
@@ -1232,15 +1248,6 @@
    "added": "2026-12-14"
   },
   {
-   "title": "Robin Hood",
-   "theatre": "The Baths Hall",
-   "genre": "Pantomime",
-   "start": "2026-12-23",
-   "end": "2026-12-31",
-   "url": "https://www.scunthorpetheatres.co.uk/whats-on/robin-hood/",
-   "gsrc": "guess"
-  },
-  {
    "title": "Scrooge Cirque",
    "theatre": "ExCeL London",
    "genre": "",
@@ -1258,49 +1265,12 @@
    "gsrc": "guess"
   },
   {
-   "title": "Aladdin",
-   "theatre": "The Hawth",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2026-12-31",
-   "url": "https://www.parkwoodtheatres.co.uk/the-hawth/whats-on/aladdin",
-   "gsrc": "guess"
-  },
-  {
    "title": "Beauty And The Beast",
    "theatre": "De Montfort Hall",
    "genre": "Pantomime",
    "start": "2026-12-26",
    "end": "2027-01-03",
    "url": "https://www.demontforthall.co.uk/event/beauty-and-the-beast"
-  },
-  {
-   "title": "Beauty And The Beast",
-   "theatre": "New Theatre Cardiff",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2027-01-03",
-   "url": "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/pantomime/beauty-and-the-beast-tickets",
-   "added": "2026-11-15"
-  },
-  {
-   "title": "Beauty and the Beast",
-   "theatre": "The Anvil",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://www.anvilarts.org.uk/events/beauty-the-beast",
-   "gsrc": "guess",
-   "added": "2026-11-21"
-  },
-  {
-   "title": "Beauty and the Beast 2026",
-   "theatre": "Theatre Royal",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://www.theatreroyalwakefield.co.uk/events/beauty-and-the-beast-2026",
-   "gsrc": "guess"
   },
   {
    "title": "Beetlejuice",
@@ -1350,52 +1320,6 @@
    "url": "https://www.skiddle.com/whats-on/Northampton/Silverstone-Circuit/Christmas-at-Silverstone/42793830/",
    "src": "skiddle",
    "added": "2026-11-16"
-  },
-  {
-   "title": "Cinderella",
-   "theatre": "London Palladium",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2027-01-10",
-   "url": "https://lwtheatres.co.uk/whats-on/cinderella/"
-  },
-  {
-   "title": "Cinderella",
-   "theatre": "The Orchard Theatre",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://www.orchardtheatre.co.uk/orchard-theatre-dartford/en-GB/event/pantomime/cinderella-tickets"
-  },
-  {
-   "title": "Cinderella",
-   "theatre": "Devonshire Park Theatre",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://www.eastbournetheatres.co.uk/eastbourne-theatres-eastbourne/en-GB/event/pantomime/cinderella-tickets",
-   "gsrc": "guess",
-   "added": "2026-11-22"
-  },
-  {
-   "title": "Cinderella",
-   "theatre": "Eden Court Theatre",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://eden-court.co.uk/event/cinderella",
-   "gsrc": "guess",
-   "added": "2026-11-12"
-  },
-  {
-   "title": "Cinderella",
-   "theatre": "Theatre Royal Plymouth",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2027-01-03",
-   "url": "https://theatreroyal.com/whats-on/cinderella-2026/",
-   "gsrc": "guess",
-   "added": "2026-11-06"
   },
   {
    "title": "Cirque Alice",
@@ -1498,16 +1422,6 @@
    "added": "2026-12-10"
   },
   {
-   "title": "Goldilocks and the Three Bears",
-   "theatre": "Aberdeen Music Hall",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2027-01-03",
-   "url": "https://www.aberdeenperformingarts.com/whats-on/goldilocks/#book",
-   "gsrc": "guess",
-   "added": "2026-11-21"
-  },
-  {
    "title": "Hamilton",
    "theatre": "Victoria Palace Theatre",
    "genre": "Musical",
@@ -1527,32 +1441,12 @@
    "url": "https://www.delfontmackintosh.co.uk/whats-on/into-the-woods"
   },
   {
-   "title": "It's A Wonderful Life....Mostly",
-   "theatre": "Oran Mor",
-   "genre": "Play",
-   "start": "2026-12-26",
-   "end": "2027-01-03",
-   "url": "https://www.universe.com/events/its-a-wonderful-life-mostly-tickets-CYW185?ref=ticketmaster",
-   "tm": "https://www.universe.com/events/its-a-wonderful-life-mostly-tickets-CYW185?ref=ticketmaster",
-   "gsrc": "tm"
-  },
-  {
    "title": "Jack and the Beanstalk",
    "theatre": "Theatre Royal Nottingham",
    "genre": "Family",
    "start": "2026-12-26",
    "end": "2026-12-26",
    "url": "https://www.trch.co.uk/whats-on/jack-and-the-beanstalk-n2df"
-  },
-  {
-   "title": "Jesus Christ Superstar",
-   "theatre": "Theatre Royal Drury Lane",
-   "genre": "Musical",
-   "start": "2026-12-26",
-   "end": "2027-01-09",
-   "url": "https://lwtheatres.co.uk/whats-on/jesus-christ-superstar-trdl/",
-   "gsrc": "tm",
-   "tm": "https://theatre.ticketmaster.co.uk/book/1JA9W-jesus-christ-superstar/#perf=1JA9W-28&date=2026-12-26&time=7.30PM"
   },
   {
    "title": "JohnsysShots Presents:",
@@ -1572,14 +1466,6 @@
    "end": "2027-10-02",
    "url": "https://www.delfontmackintosh.co.uk/whats-on/les-miserables",
    "gsrc": "guess"
-  },
-  {
-   "title": "Little Lyric",
-   "theatre": "Lyric Hammersmith Theatre",
-   "genre": "",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://lyric.co.uk/seasons/little-lyric/"
   },
   {
    "title": "Low Steppa Live at Gloria's",
@@ -1610,16 +1496,6 @@
    "url": "https://www.delfontmackintosh.co.uk/whats-on/mamma-mia",
    "gsrc": "tm",
    "tm": "https://theatre.ticketmaster.co.uk/book/1H4KU-mamma-mia-sept-25/#perf=1H4KU-20O&date=2026-12-26&time=7.30PM"
-  },
-  {
-   "title": "Manchester Storm vs Guildford Flames",
-   "theatre": "AO Arena",
-   "genre": "",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://www.ao-arena.com/events/detail/storm-vs-flames-december",
-   "added": "2026-11-07",
-   "tm": "https://www.ticketmaster.co.uk/manchester-storm-vs-guildford-flames-venue-manchester-26-12-2026/event/1F006541AC6F3506"
   },
   {
    "title": "Matthew Bourne's New Adventures - Cinderella",
@@ -1662,14 +1538,6 @@
    "tm": "https://theatre.ticketmaster.co.uk/book/1H4KN-oliver/#perf=1H4KN-22O&date=2026-12-27&time=2.30PM"
   },
   {
-   "title": "One Tiny Penguin",
-   "theatre": "Birmingham Hippodrome",
-   "genre": "Family & Pantomime, Musicals",
-   "start": "2026-12-26",
-   "end": "2027-01-03",
-   "url": "https://www.birminghamhippodrome.com/calendar/one-tiny-penguin/"
-  },
-  {
    "title": "Operation Mincemeat: A New Musical",
    "theatre": "Fortune Theatre",
    "genre": "Musical",
@@ -1690,26 +1558,6 @@
    "gsrc": "tm"
   },
   {
-   "title": "Peter Pan",
-   "theatre": "Wycombe Swan",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://www.wycombeswan.co.uk/wycombe-swan-theatre/en-GB/event/pantomime/peter-pan-tickets",
-   "gsrc": "guess"
-  },
-  {
-   "title": "Peter Pan on Ice",
-   "theatre": "Bath Forum",
-   "genre": "Event",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://www.bathforum.co.uk/whats-on/peter-pan-on-ice-dsl9",
-   "gsrc": "tm",
-   "added": "2026-12-08",
-   "tm": "https://www.ticketmaster.co.uk/peter-pan-on-ice-relaxed-performance-bath-26-12-2026/event/37006565AAB05CD2"
-  },
-  {
    "title": "Phantom of the Opera",
    "theatre": "His Majesty's Theatre",
    "genre": "Musical",
@@ -1718,15 +1566,6 @@
    "url": "https://www.delfontmackintosh.co.uk/whats-on/phantom-of-the-opera",
    "gsrc": "tm",
    "tm": "https://theatre.ticketmaster.co.uk/book/1FU7R-the-phantom-of-the-opera/#perf=1FU7R-380&date=2027-01-04&time=7.30PM"
-  },
-  {
-   "title": "Pinocchio",
-   "theatre": "Theatr Clwyd",
-   "genre": "",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://www.theatrclwyd.com/event/pinocchio",
-   "added": "2026-11-05"
   },
   {
    "title": "RENT",
@@ -1738,32 +1577,13 @@
    "gsrc": "guess"
   },
   {
-   "title": "Rapunzel: The Rock 'n' Roll Panto",
-   "theatre": "Leeds Grand Theatre",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2027-01-10",
-   "url": "https://leedsheritagetheatres.com/whats-on/the-rock-n-roll-panto-2026-27/",
-   "gsrc": "guess",
-   "added": "2026-11-12"
-  },
-  {
-   "title": "Raymond Briggs' Father Christmas",
-   "theatre": "Theatre Royal Plymouth",
-   "genre": "Christmas",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
-   "url": "https://theatreroyal.com/whats-on/father-christmas-2026/"
-  },
-  {
    "title": "Robin Hood",
-   "theatre": "Mayflower Theatre",
+   "theatre": "The Baths Hall",
    "genre": "Pantomime",
    "start": "2026-12-26",
-   "end": "2027-01-03",
-   "url": "https://www.mayflower.org.uk/whats-on/robin-hood-2026/",
-   "gsrc": "guess",
-   "added": "2026-11-14"
+   "end": "2026-12-31",
+   "url": "https://www.scunthorpetheatres.co.uk/whats-on/robin-hood/",
+   "gsrc": "guess"
   },
   {
    "title": "Robin Hood: Family Panto",
@@ -1794,14 +1614,6 @@
    "url": "https://www.skiddle.com/whats-on/London/City-Comedy-CLub-%7C-Trapeze-Bar/SAT-800PM-Includes-free-drink/42305386/",
    "src": "skiddle",
    "added": "2026-11-09"
-  },
-  {
-   "title": "Sadler's Wells East",
-   "theatre": "Sadler's Wells Theatre",
-   "genre": "",
-   "start": "2026-12-26",
-   "end": "2027-03-18",
-   "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/#book"
   },
   {
    "title": "Santa's Wondrous Workshop",
@@ -1845,23 +1657,6 @@
   },
   {
    "title": "Sleeping Beauty",
-   "theatre": "Birmingham Hippodrome",
-   "genre": "Family & Pantomime",
-   "start": "2026-12-26",
-   "end": "2027-01-31",
-   "url": "https://www.birminghamhippodrome.com/calendar/sleeping-beauty/"
-  },
-  {
-   "title": "Sleeping Beauty",
-   "theatre": "Churchill Theatre",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2027-01-03",
-   "url": "https://trafalgartickets.com/churchill-theatre-bromley/en-GB/event/pantomime/sleeping-beauty-tickets",
-   "added": "2026-11-23"
-  },
-  {
-   "title": "Sleeping Beauty",
    "theatre": "Exeter Northcott Theatre",
    "genre": "Pantomime",
    "start": "2026-12-26",
@@ -1879,15 +1674,6 @@
    "url": "https://theatre.ticketmaster.co.uk/book/1HUXR-sleeping-beauty/#perf=1HUXR-I&date=2026-12-26&time=6.00PM",
    "tm": "https://theatre.ticketmaster.co.uk/book/1HUXR-sleeping-beauty/#perf=1HUXR-I&date=2026-12-26&time=6.00PM",
    "gsrc": "tm"
-  },
-  {
-   "title": "Snow White and the Seven Dwarfs",
-   "theatre": "Cliffs Pavilion",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://southendtheatres.org.uk/southend-theatres/en-GB/event/pantomime/snow-white-and-the-seven-dwarfs-tickets",
-   "gsrc": "guess"
   },
   {
    "title": "Snow White – A Wickedly Fun Family Pantomime",
@@ -1908,15 +1694,6 @@
    "added": "2026-11-23"
   },
   {
-   "title": "Steelers v Panthers",
-   "theatre": "Utilita Arena Sheffield",
-   "genre": "",
-   "start": "2026-12-26",
-   "end": "2026-12-26",
-   "url": "https://www.utilitaarenasheffield.co.uk/event/steelers-v-panthers/tm_1agzkfagkdqxfw5/",
-   "tm": "https://www.ticketmaster.co.uk/steelers-v-panthers-sheffield-26-12-2026/event/35006505DAF94F4B"
-  },
-  {
    "title": "THE FURTHER PANTOMIME ADVENTURES OF PETER PAN: THE RETURN OF CPT HOOK",
    "theatre": "Dunfermline Alhambra Theatre",
    "genre": "Variety",
@@ -1925,16 +1702,6 @@
    "url": "https://www.ticketmaster.co.uk/the-further-pantomime-adventures-of-peter-dunfermline-26-12-2026/event/36006434EAF09499",
    "tm": "https://www.ticketmaster.co.uk/the-further-pantomime-adventures-of-peter-dunfermline-26-12-2026/event/36006434EAF09499",
    "gsrc": "tm"
-  },
-  {
-   "title": "The All New Adventures of Peter Pan Pantomime 2026",
-   "theatre": "Norwich Theatre Royal",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2027-01-03",
-   "url": "https://norwichtheatre.org/whats-on/peter-pan/",
-   "gsrc": "guess",
-   "added": "2026-11-13"
   },
   {
    "title": "The Book of Mormon",
@@ -2028,14 +1795,6 @@
    "added": "2026-11-09"
   },
   {
-   "title": "Treasure Island",
-   "theatre": "Wolverhampton Grand Theatre",
-   "genre": "Pantomime",
-   "start": "2026-12-26",
-   "end": "2027-01-03",
-   "url": "https://www.grandtheatre.co.uk/whats-on/treasure-island/"
-  },
-  {
    "title": "Triple Headline Christmas Comedy Special",
    "theatre": "Hot Water Comedy Club (Blackstock Market)",
    "genre": "Comedy",
@@ -2123,6 +1882,15 @@
    "gsrc": "tm"
   },
   {
+   "title": "Aladdin",
+   "theatre": "The Hawth",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2026-12-31",
+   "url": "https://www.parkwoodtheatres.co.uk/the-hawth/whats-on/aladdin",
+   "gsrc": "guess"
+  },
+  {
    "title": "Assault on Precinct 13",
    "theatre": "Eden Court Theatre",
    "genre": "",
@@ -2142,6 +1910,15 @@
    "added": "2026-12-11"
   },
   {
+   "title": "Beauty And The Beast",
+   "theatre": "New Theatre Cardiff",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "url": "https://trafalgartickets.com/new-theatre-cardiff/en-GB/event/pantomime/beauty-and-the-beast-tickets",
+   "added": "2026-11-15"
+  },
+  {
    "title": "Beauty and the Beast",
    "theatre": "Salisbury Playhouse",
    "genre": "Play",
@@ -2150,6 +1927,25 @@
    "url": "https://www.skiddle.com/whats-on/Salisbury/Salisbury-Playhouse/Beauty-and-the-Beast/42607210/",
    "src": "skiddle",
    "added": "2026-11-09"
+  },
+  {
+   "title": "Beauty and the Beast",
+   "theatre": "The Anvil",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.anvilarts.org.uk/events/beauty-the-beast",
+   "gsrc": "guess",
+   "added": "2026-11-21"
+  },
+  {
+   "title": "Beauty and the Beast 2026",
+   "theatre": "Theatre Royal",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.theatreroyalwakefield.co.uk/events/beauty-and-the-beast-2026",
+   "gsrc": "guess"
   },
   {
    "title": "Bon Jovi Forever - One Wild Night",
@@ -2214,6 +2010,52 @@
    "gsrc": "tm",
    "added": "2026-12-18",
    "tm": "https://www.ticketmaster.co.uk/christmas-rocks-2-day-ticket-newcastle-upon-tyne-27-12-2026/event/3E006451E48257E5"
+  },
+  {
+   "title": "Cinderella",
+   "theatre": "London Palladium",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2027-01-10",
+   "url": "https://lwtheatres.co.uk/whats-on/cinderella/"
+  },
+  {
+   "title": "Cinderella",
+   "theatre": "The Orchard Theatre",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.orchardtheatre.co.uk/orchard-theatre-dartford/en-GB/event/pantomime/cinderella-tickets"
+  },
+  {
+   "title": "Cinderella",
+   "theatre": "Devonshire Park Theatre",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.eastbournetheatres.co.uk/eastbourne-theatres-eastbourne/en-GB/event/pantomime/cinderella-tickets",
+   "gsrc": "guess",
+   "added": "2026-11-22"
+  },
+  {
+   "title": "Cinderella",
+   "theatre": "Eden Court Theatre",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://eden-court.co.uk/event/cinderella",
+   "gsrc": "guess",
+   "added": "2026-11-12"
+  },
+  {
+   "title": "Cinderella",
+   "theatre": "Theatre Royal Plymouth",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "url": "https://theatreroyal.com/whats-on/cinderella-2026/",
+   "gsrc": "guess",
+   "added": "2026-11-06"
   },
   {
    "title": "Ciyaal Fish & Chips : The Somali Comedy Night in London",
@@ -2284,6 +2126,16 @@
    "added": "2026-12-11"
   },
   {
+   "title": "Goldilocks and the Three Bears",
+   "theatre": "Aberdeen Music Hall",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "url": "https://www.aberdeenperformingarts.com/whats-on/goldilocks/#book",
+   "gsrc": "guess",
+   "added": "2026-11-21"
+  },
+  {
    "title": "Hexed",
    "theatre": "Leeds Grand Theatre",
    "genre": "",
@@ -2314,6 +2166,16 @@
    "tm": "https://www.ticketmaster.co.uk/into-the-woods-london-27-12-2026/event/Z3r9uZKbZL4Zef7Q2Z7d"
   },
   {
+   "title": "It's A Wonderful Life....Mostly",
+   "theatre": "Oran Mor",
+   "genre": "Play",
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "url": "https://www.universe.com/events/its-a-wonderful-life-mostly-tickets-CYW185?ref=ticketmaster",
+   "tm": "https://www.universe.com/events/its-a-wonderful-life-mostly-tickets-CYW185?ref=ticketmaster",
+   "gsrc": "tm"
+  },
+  {
    "title": "Jenny Greene",
    "theatre": "Dolans Warehouse",
    "genre": "Music",
@@ -2322,6 +2184,24 @@
    "url": "https://www.skiddle.com/whats-on/Ireland/Dolans-Warehouse/Jenny-Greene/43238428/",
    "src": "skiddle",
    "added": "2026-12-11"
+  },
+  {
+   "title": "Jesus Christ Superstar",
+   "theatre": "Theatre Royal Drury Lane",
+   "genre": "Musical",
+   "start": "2026-12-27",
+   "end": "2027-01-09",
+   "url": "https://lwtheatres.co.uk/whats-on/jesus-christ-superstar-trdl/",
+   "gsrc": "tm",
+   "tm": "https://theatre.ticketmaster.co.uk/book/1JA9W-jesus-christ-superstar/#perf=1JA9W-29&date=2026-12-27&time=2.30PM"
+  },
+  {
+   "title": "Little Lyric",
+   "theatre": "Lyric Hammersmith Theatre",
+   "genre": "",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://lyric.co.uk/seasons/little-lyric/"
   },
   {
    "title": "Liverpool Basketball vs Caledonia Gladiators",
@@ -2404,6 +2284,14 @@
    "added": "2026-12-11"
   },
   {
+   "title": "One Tiny Penguin",
+   "theatre": "Birmingham Hippodrome",
+   "genre": "Family & Pantomime, Musicals",
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "url": "https://www.birminghamhippodrome.com/calendar/one-tiny-penguin/"
+  },
+  {
    "title": "Open Age Early Session",
    "theatre": "Rollernation",
    "genre": "Family",
@@ -2422,6 +2310,15 @@
    "url": "https://www.skiddle.com/whats-on/London/Rollernation/Open-Age-Late-Session/43146700/",
    "src": "skiddle",
    "added": "2026-11-09"
+  },
+  {
+   "title": "Peter Pan",
+   "theatre": "Wycombe Swan",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.wycombeswan.co.uk/wycombe-swan-theatre/en-GB/event/pantomime/peter-pan-tickets",
+   "gsrc": "guess"
   },
   {
    "title": "Peter Pan",
@@ -2444,6 +2341,17 @@
    "added": "2026-11-15"
   },
   {
+   "title": "Peter Pan on Ice",
+   "theatre": "Bath Forum",
+   "genre": "Event",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.bathforum.co.uk/whats-on/peter-pan-on-ice-dsl9",
+   "gsrc": "tm",
+   "added": "2026-12-08",
+   "tm": "https://www.ticketmaster.co.uk/peter-pan-on-ice-bath-27-12-2026/event/37006565AAB55CEE"
+  },
+  {
    "title": "Phil Campbell",
    "theatre": "The Blue Dog",
    "genre": "Music",
@@ -2452,6 +2360,15 @@
    "url": "https://www.skiddle.com/whats-on/Glasgow/The-Blue-Dog/Phil-Campbell/42418728/",
    "src": "skiddle",
    "added": "2026-11-23"
+  },
+  {
+   "title": "Pinocchio",
+   "theatre": "Theatr Clwyd",
+   "genre": "",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://www.theatrclwyd.com/event/pinocchio",
+   "added": "2026-11-05"
   },
   {
    "title": "Porkpie SKA Band",
@@ -2505,6 +2422,24 @@
    "gsrc": "tm"
   },
   {
+   "title": "Rapunzel: The Rock 'n' Roll Panto",
+   "theatre": "Leeds Grand Theatre",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2027-01-10",
+   "url": "https://leedsheritagetheatres.com/whats-on/the-rock-n-roll-panto-2026-27/",
+   "gsrc": "guess",
+   "added": "2026-11-12"
+  },
+  {
+   "title": "Raymond Briggs' Father Christmas",
+   "theatre": "Theatre Royal Plymouth",
+   "genre": "Christmas",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://theatreroyal.com/whats-on/father-christmas-2026/"
+  },
+  {
    "title": "Return Of The Mac [Fleetwood Mac tribute] EVENING SHOW",
    "theatre": "The Black Prince",
    "genre": "Music",
@@ -2533,6 +2468,16 @@
    "url": "https://www.skiddle.com/whats-on/London/St-James-Piccadilly-Trading-Ltd/Rhapsody-in-Blue-at-Christmas-by-Candlelight/42680456/",
    "src": "skiddle",
    "added": "2026-12-11"
+  },
+  {
+   "title": "Robin Hood",
+   "theatre": "Mayflower Theatre",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "url": "https://www.mayflower.org.uk/whats-on/robin-hood-2026/",
+   "gsrc": "guess",
+   "added": "2026-11-14"
   },
   {
    "title": "Rockabilly Bootleggers Presents: The Sureshots",
@@ -2564,6 +2509,14 @@
    "added": "2026-11-09"
   },
   {
+   "title": "Sadler's Wells East",
+   "theatre": "Sadler's Wells Theatre",
+   "genre": "",
+   "start": "2026-12-27",
+   "end": "2027-03-18",
+   "url": "https://www.sadlerswells.com/whats-on/ebony-scrooge-zoonation-2026/#book"
+  },
+  {
    "title": "Scrooge the Musical",
    "theatre": "SEC Armadillo",
    "genre": "Musical",
@@ -2573,6 +2526,23 @@
    "gsrc": "tm",
    "added": "2026-12-06",
    "tm": "https://www.ticketmaster.co.uk/scrooge-the-musical-bslcap-performance-glasgow-27-12-2026/event/3600636BA3F868D8"
+  },
+  {
+   "title": "Sleeping Beauty",
+   "theatre": "Birmingham Hippodrome",
+   "genre": "Family & Pantomime",
+   "start": "2026-12-27",
+   "end": "2027-01-31",
+   "url": "https://www.birminghamhippodrome.com/calendar/sleeping-beauty/"
+  },
+  {
+   "title": "Sleeping Beauty",
+   "theatre": "Churchill Theatre",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "url": "https://trafalgartickets.com/churchill-theatre-bromley/en-GB/event/pantomime/sleeping-beauty-tickets",
+   "added": "2026-11-23"
   },
   {
    "title": "Snow White",
@@ -2601,6 +2571,15 @@
    "url": "https://portsmouthguildhall.org.uk/whats-on/event/snow-white-relaxed-performance/",
    "gsrc": "guess",
    "added": "2026-11-22"
+  },
+  {
+   "title": "Snow White and the Seven Dwarfs",
+   "theatre": "Cliffs Pavilion",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "url": "https://southendtheatres.org.uk/southend-theatres/en-GB/event/pantomime/snow-white-and-the-seven-dwarfs-tickets",
+   "gsrc": "guess"
   },
   {
    "title": "Springsteen Spectacular",
@@ -2677,6 +2656,16 @@
    "url": "https://www.skiddle.com/whats-on/Hull/Rio-Music-Bar/The-Airwaves/43196837/",
    "src": "skiddle",
    "added": "2026-12-11"
+  },
+  {
+   "title": "The All New Adventures of Peter Pan Pantomime 2026",
+   "theatre": "Norwich Theatre Royal",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "url": "https://norwichtheatre.org/whats-on/peter-pan/",
+   "gsrc": "guess",
+   "added": "2026-11-13"
   },
   {
    "title": "The Annual Holiday Hangover gig The Fat Spaniels & Roll The Dice",
@@ -2802,6 +2791,14 @@
    "end": "2026-12-27",
    "url": "https://www.thenec.co.uk/events/toy-collectors-fair/",
    "gsrc": "guess"
+  },
+  {
+   "title": "Treasure Island",
+   "theatre": "Wolverhampton Grand Theatre",
+   "genre": "Pantomime",
+   "start": "2026-12-27",
+   "end": "2027-01-03",
+   "url": "https://www.grandtheatre.co.uk/whats-on/treasure-island/"
   },
   {
    "title": "Wind Song Theatre And The Palace Theatre presents The Nutcracker: Magic and Mischief",
@@ -3896,15 +3893,6 @@
    "url": "https://www.skiddle.com/whats-on/Manchester/Creatures-Comedy-Club/One-Pound-Comedy-Wednesday--Creatures-Comedy-Club/42501440/",
    "src": "skiddle",
    "added": "2026-11-09"
-  },
-  {
-   "title": "Pay What You Can Christmas Film: Elf",
-   "theatre": "Theatr Brycheiniog",
-   "genre": "",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "url": "https://theatrbrycheiniog.ticketsolve.com/shows/873669161/events/128675910",
-   "added": "2026-11-17"
   },
   {
    "title": "Peter And The Test Tube Babies",
@@ -9486,6 +9474,15 @@
    "url": "https://www.skiddle.com/whats-on/London/St-Mary-Le-Strand/Virtuoso-Piano-by-Candlelight---feat-Flight-of-the-Bumblebee/42719223/",
    "src": "skiddle",
    "added": "2026-12-14"
+  },
+  {
+   "title": "Welsh National Opera: A New Year's Celebration",
+   "theatre": "Theatr Brycheiniog",
+   "genre": "Classical",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "url": "https://theatrbrycheiniog.ticketsolve.com/shows/873668192/events/128667225/seats",
+   "gsrc": "guess"
   },
   {
    "title": "West Side Story",
@@ -18542,7 +18539,7 @@
    "genre": "",
    "start": "2027-01-30",
    "end": "2027-01-30",
-   "url": "https://www.manchesteracademy.net/order/gateway/13380498/ashley-cooke-manchester-club-academy-2027-01-30-19-30-00",
+   "url": "https://www.manchesteracademy.net/order/gateway/13380570/ashley-cooke-manchester-academy-2-2027-01-30-19-30-00",
    "added": "2026-12-04"
   },
   {
@@ -21242,6 +21239,16 @@
    "added": "2026-11-06"
   },
   {
+   "title": "Queen of the Night - A Tribute to Whitney Houston",
+   "theatre": "Pyramid and Parr Hall",
+   "genre": "Music",
+   "start": "2027-02-04",
+   "end": "2027-02-04",
+   "url": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-warrington-04-02-2027/event/370064A694382DE8",
+   "tm": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-warrington-04-02-2027/event/370064A694382DE8",
+   "gsrc": "tm"
+  },
+  {
    "title": "REVIVING HER",
    "theatre": "Leeds Playhouse",
    "genre": "",
@@ -21371,16 +21378,6 @@
    "end": "2027-02-04",
    "url": "https://www.atgtickets.com/shows/wearing-cheryl-baker/norman-bragg-studio-aylesbury/",
    "added": "2026-11-24"
-  },
-  {
-   "title": "Whitney Queen of the Night",
-   "theatre": "Pyramid and Parr Hall",
-   "genre": "Music",
-   "start": "2027-02-04",
-   "end": "2027-02-04",
-   "url": "https://www.ticketmaster.co.uk/whitney-queen-of-the-night-warrington-04-02-2027/event/370064A694382DE8",
-   "tm": "https://www.ticketmaster.co.uk/whitney-queen-of-the-night-warrington-04-02-2027/event/370064A694382DE8",
-   "gsrc": "tm"
   },
   {
    "title": "A Night at the Musicals",
@@ -27632,16 +27629,6 @@
    "gsrc": "tm"
   },
   {
-   "title": "Chuckl. Comedy Club with Headliner Russell Kane",
-   "theatre": "Theatr Brycheiniog",
-   "genre": "Comedy",
-   "start": "2027-02-19",
-   "end": "2027-02-19",
-   "url": "https://theatrbrycheiniog.ticketsolve.com/shows/873665917/events/128655504/seats",
-   "gsrc": "guess",
-   "added": "2026-11-11"
-  },
-  {
    "title": "Clinton Baptiste: Spectral Intercourse",
    "theatre": "Nottingham Playhouse",
    "genre": "Comedy",
@@ -29193,6 +29180,16 @@
    "start": "2027-02-23",
    "end": "2027-02-27",
    "url": "https://www.goh.co.uk/whats-on/come-from-away"
+  },
+  {
+   "title": "Deep Purple",
+   "theatre": "AO Arena",
+   "genre": "Music",
+   "start": "2027-02-23",
+   "end": "2027-02-23",
+   "url": "https://www.ao-arena.com/events/detail/deep-purple-2",
+   "tm": "https://www.ticketmaster.co.uk/deep-purple-manchester-23-02-2027/event/1F0064BDABD177CA",
+   "gsrc": "tm"
   },
   {
    "title": "Delta Goodrem",
@@ -41810,7 +41807,7 @@
    "url": "https://www.atgtickets.com/shows/bianca-del-rio/the-alexandra-theatre-birmingham/"
   },
   {
-   "title": "Bjorn Again",
+   "title": "Björn Again",
    "theatre": "The Glasshouse International Centre for Music",
    "genre": "Music",
    "start": "2027-04-01",
@@ -42075,6 +42072,15 @@
    "start": "2027-04-02",
    "end": "2027-04-02",
    "url": "https://www.theatreroyal.org.uk/events/agatha-christie-queen-of-crime/",
+   "gsrc": "guess"
+  },
+  {
+   "title": "An Evening Without Kate Bush",
+   "theatre": "Theatr Brycheiniog",
+   "genre": "Talk",
+   "start": "2027-04-02",
+   "end": "2027-04-02",
+   "url": "https://theatrbrycheiniog.ticketsolve.com/shows/873668198/events/128667247/seats",
    "gsrc": "guess"
   },
   {
@@ -42813,7 +42819,7 @@
    "gsrc": "guess"
   },
   {
-   "title": "Bjorn Again",
+   "title": "Björn Again",
    "theatre": "Pavilion Theatre Glasgow",
    "genre": "Music",
    "start": "2027-04-04",
@@ -46760,6 +46766,17 @@
    "tm": "https://www.ticketmaster.co.uk/aurie-styla-maverick-nottingham-18-04-2027/event/350065366E830DC0"
   },
   {
+   "title": "Café del Mar Classical",
+   "theatre": "O2 Academy Birmingham",
+   "genre": "Music",
+   "start": "2027-04-18",
+   "end": "2027-04-18",
+   "url": "https://www.academymusicgroup.com/o2academybirmingham/events/café-del-mar-classical-tickets-ae1720428",
+   "added": "2026-12-11",
+   "tm": "https://www.ticketmaster.co.uk/cafe-del-mar-classical-birmingham-18-04-2027/event/3E006584F1D99C18",
+   "gsrc": "tm"
+  },
+  {
    "title": "Count Arthur Strong - And it's Goodnight from Me!",
    "theatre": "Pavilion Theatre Glasgow",
    "genre": "Comedy",
@@ -50039,6 +50056,16 @@
    "url": "https://www.capitaltheatres.com/shows/phil-wang-uh-oh/"
   },
   {
+   "title": "Queen of the Night - A Tribute to Whitney Houston",
+   "theatre": "Kings Theatre Glasgow",
+   "genre": "Music",
+   "start": "2027-05-02",
+   "end": "2027-05-02",
+   "url": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-glasgow-02-05-2027/event/370065889D821F04",
+   "tm": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-glasgow-02-05-2027/event/370065889D821F04",
+   "gsrc": "tm"
+  },
+  {
    "title": "Rare Americans",
    "theatre": "O2 Academy Bristol",
    "genre": "Music",
@@ -50144,16 +50171,6 @@
    "url": "https://www.skiddle.com/whats-on/Coventry/Warwick-Racecourse/Warwick-Social-Rodeo-Festival-2027/43395987/",
    "src": "skiddle",
    "added": "2026-12-24"
-  },
-  {
-   "title": "Whitney Queen of the Night",
-   "theatre": "Kings Theatre Glasgow",
-   "genre": "Music",
-   "start": "2027-05-02",
-   "end": "2027-05-02",
-   "url": "https://www.ticketmaster.co.uk/whitney-queen-of-the-night-glasgow-02-05-2027/event/370065889D821F04",
-   "tm": "https://www.ticketmaster.co.uk/whitney-queen-of-the-night-glasgow-02-05-2027/event/370065889D821F04",
-   "gsrc": "tm"
   },
   {
    "title": "A Play, A Pie and A Pint: Leave Only Footprints",
@@ -50631,15 +50648,6 @@
    "start": "2027-05-06",
    "end": "2027-05-06",
    "url": "https://www.oldrep.co.uk/event-details/351931AJRMDDPCQQBPHLVTNBQGBLKRCKM/eurovision-your-decision/"
-  },
-  {
-   "title": "Forbidden Nights",
-   "theatre": "Theatr Brycheiniog",
-   "genre": "",
-   "start": "2027-05-06",
-   "end": "2027-05-06",
-   "url": "https://theatrbrycheiniog.ticketsolve.com/shows/873667206/events/128663744/seats",
-   "added": "2026-12-12"
   },
   {
    "title": "Francis Rossi",
@@ -53083,6 +53091,16 @@
    "gsrc": "tm"
   },
   {
+   "title": "Queen of the Night - A Tribute to Whitney Houston",
+   "theatre": "Chelmsford Theatre",
+   "genre": "Music",
+   "start": "2027-05-16",
+   "end": "2027-05-16",
+   "url": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-chelmsford-16-05-2027/event/3500656ACD1963F6",
+   "tm": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-chelmsford-16-05-2027/event/3500656ACD1963F6",
+   "gsrc": "tm"
+  },
+  {
    "title": "Rend Collective",
    "theatre": "Corn Exchange Ipswich",
    "genre": "Music",
@@ -53101,16 +53119,6 @@
    "url": "https://www.skiddle.com/festivals/road-to-nashville-norwich/",
    "src": "skiddle",
    "added": "2026-11-09"
-  },
-  {
-   "title": "Whitney Queen of the Night",
-   "theatre": "Chelmsford Theatre",
-   "genre": "Music",
-   "start": "2027-05-16",
-   "end": "2027-05-16",
-   "url": "https://www.ticketmaster.co.uk/whitney-queen-of-the-night-chelmsford-16-05-2027/event/3500656ACD1963F6",
-   "tm": "https://www.ticketmaster.co.uk/whitney-queen-of-the-night-chelmsford-16-05-2027/event/3500656ACD1963F6",
-   "gsrc": "tm"
   },
   {
    "title": "Wittering Whitehalls : Recollections May Vary",
@@ -53431,7 +53439,7 @@
    "gsrc": "tm"
   },
   {
-   "title": "Mon Rovia",
+   "title": "Mon Rovîa",
    "theatre": "Manchester New Century Hall",
    "genre": "Music",
    "start": "2027-05-19",
@@ -53615,7 +53623,7 @@
    "gsrc": "tm"
   },
   {
-   "title": "Mon Rovia",
+   "title": "Mon Rovîa",
    "theatre": "Barrowland Ballroom",
    "genre": "Music",
    "start": "2027-05-20",
@@ -55804,7 +55812,8 @@
    "genre": "Tribute",
    "start": "2027-05-30",
    "end": "2027-05-30",
-   "url": "https://www.grandtheatre.co.uk/whats-on/queen-of-the-night-2/"
+   "url": "https://www.grandtheatre.co.uk/whats-on/queen-of-the-night-2/",
+   "tm": "https://www.ticketmaster.co.uk/queen-of-the-night-a-tribute-wolverhampton-30-05-2027/event/3700655093E42494"
   },
   {
    "title": "Sensational 60s",
@@ -56260,7 +56269,7 @@
    "added": "2026-11-24"
   },
   {
-   "title": "Roni Size & Reprazent",
+   "title": "Roni Size Reprazent",
    "theatre": "O2 Academy Bournemouth",
    "genre": "Music",
    "start": "2027-06-03",
@@ -58106,7 +58115,7 @@
    "genre": "Comedy",
    "start": "2027-06-17",
    "end": "2027-06-17",
-   "url": "https://bristolbeacon.org/whats-on/al-murray-2027/",
+   "url": "https://bristolbeacon.org/whats-on/al-murray-all-you-need-is-guv/book/850601",
    "gsrc": "tm",
    "tm": "https://www.ticketmaster.co.uk/al-murray-all-you-need-is-bristol-17-06-2027/event/370064E2EA5518F5"
   },
@@ -68589,7 +68598,7 @@
    "url": "https://www.academymusicgroup.com/o2shepherdsbushempire/events/devon-allman-tickets-ae1732030",
    "gsrc": "tm",
    "added": "2026-12-15",
-   "tm": "https://www.ticketmaster.co.uk/the-devon-allman-band-london-07-11-2027/event/3E00658BD5B56B80"
+   "tm": "https://www.ticketmaster.co.uk/devon-allman-london-07-11-2027/event/3E00658BD5B56B80"
   },
   {
    "title": "Fisherman's Friends",
@@ -70446,6 +70455,16 @@
    "gsrc": "tm"
   },
   {
+   "title": "Lightning Seeds",
+   "theatre": "Barrowland Ballroom",
+   "genre": "Music",
+   "start": "2027-12-05",
+   "end": "2027-12-05",
+   "url": "https://www.ticketmaster.co.uk/lightning-seeds-glasgow-05-12-2027/event/36006557DF1A9522",
+   "tm": "https://www.ticketmaster.co.uk/lightning-seeds-glasgow-05-12-2027/event/36006557DF1A9522",
+   "gsrc": "tm"
+  },
+  {
    "title": "Love Actually Live in Concert - Film with Orchestra",
    "theatre": "Eventim Apollo",
    "genre": "Classical",
@@ -70473,16 +70492,6 @@
    "url": "https://www.yorkbarbican.co.uk/whats-on/christmas-sing-a-long/",
    "gsrc": "tm",
    "tm": "https://www.ticketmaster.co.uk/the-big-christmas-sing-along-with-york-05-12-2027/event/3600658B350E3CD7"
-  },
-  {
-   "title": "The Lightning Seeds",
-   "theatre": "Barrowland Ballroom",
-   "genre": "Music",
-   "start": "2027-12-05",
-   "end": "2027-12-05",
-   "url": "https://www.ticketmaster.co.uk/the-lightning-seeds-glasgow-05-12-2027/event/36006557DF1A9522",
-   "tm": "https://www.ticketmaster.co.uk/the-lightning-seeds-glasgow-05-12-2027/event/36006557DF1A9522",
-   "gsrc": "tm"
   },
   {
    "title": "Walter Trout",
@@ -70589,6 +70598,16 @@
    "added": "2026-12-10"
   },
   {
+   "title": "Lightning Seeds",
+   "theatre": "O2 Academy Oxford",
+   "genre": "Music",
+   "start": "2027-12-09",
+   "end": "2027-12-09",
+   "url": "https://www.ticketmaster.co.uk/lightning-seeds-oxford-09-12-2027/event/3E006557B9CD6226",
+   "tm": "https://www.ticketmaster.co.uk/lightning-seeds-oxford-09-12-2027/event/3E006557B9CD6226",
+   "gsrc": "tm"
+  },
+  {
    "title": "Peter Hook and The Light",
    "theatre": "O2 Academy Glasgow",
    "genre": "Music",
@@ -70608,16 +70627,6 @@
    "gsrc": "tm",
    "added": "2026-12-16",
    "tm": "https://www.ticketmaster.co.uk/the-big-christmas-sing-along-with-newcastle-upon-tyne-09-12-2027/event/3E00658ABCCE486C"
-  },
-  {
-   "title": "The Lightning Seeds",
-   "theatre": "O2 Academy Oxford",
-   "genre": "Music",
-   "start": "2027-12-09",
-   "end": "2027-12-09",
-   "url": "https://www.ticketmaster.co.uk/the-lightning-seeds-oxford-09-12-2027/event/3E006557B9CD6226",
-   "tm": "https://www.ticketmaster.co.uk/the-lightning-seeds-oxford-09-12-2027/event/3E006557B9CD6226",
-   "gsrc": "tm"
   },
   {
    "title": "The Nutcracker",
@@ -70822,6 +70831,16 @@
    "tm": "https://www.ticketmaster.co.uk/jimmy-carr-killing-jokes-venue-premium-york-16-12-2027/event/36006553D02D6C0F"
   },
   {
+   "title": "Lightning Seeds",
+   "theatre": "O2 Institute Birmingham",
+   "genre": "Music",
+   "start": "2027-12-16",
+   "end": "2027-12-16",
+   "url": "https://www.ticketmaster.co.uk/lightning-seeds-birmingham-16-12-2027/event/3E006557B4945C7F",
+   "tm": "https://www.ticketmaster.co.uk/lightning-seeds-birmingham-16-12-2027/event/3E006557B4945C7F",
+   "gsrc": "tm"
+  },
+  {
    "title": "Relaxed Performance: The Nutcracker",
    "theatre": "Edinburgh Festival Theatre",
    "genre": "Dance",
@@ -70839,16 +70858,6 @@
    "end": "2027-12-16",
    "url": "https://www.atgtickets.com/shows/snow-white-and-the-seven-dwarfs-pantomime-relaxed-performance/bristol-hippodrome/",
    "added": "2026-12-04"
-  },
-  {
-   "title": "The Lightning Seeds",
-   "theatre": "O2 Institute Birmingham",
-   "genre": "Music",
-   "start": "2027-12-16",
-   "end": "2027-12-16",
-   "url": "https://www.ticketmaster.co.uk/the-lightning-seeds-birmingham-16-12-2027/event/3E006557B4945C7F",
-   "tm": "https://www.ticketmaster.co.uk/the-lightning-seeds-birmingham-16-12-2027/event/3E006557B4945C7F",
-   "gsrc": "tm"
   },
   {
    "title": "A Ticket to Ride: Christmas Special",
@@ -74255,6 +74264,7 @@
   "Quarry": "2026-11-28",
   "RIVERSIDE STUDIOS": "2026-12-19",
   "Radisson Red": "2026-12-13",
+  "Richmond Athletic Ground": "2026-12-26",
   "Ripon Arts Hub": "2026-12-02",
   "Rivendell": "2026-12-11",
   "Rochester Castle": "2026-12-17",
@@ -74342,7 +74352,6 @@
   "Viva Blackpool   The Show And Party Venue": "2026-12-13",
   "Voodoo Belfast": "2026-11-29",
   "Warout Stadium Function Suite": "2026-12-13",
-  "Warwick Racecourse": "2026-12-24",
-  "Richmond Athletic Ground": "2026-12-26"
+  "Warwick Racecourse": "2026-12-24"
  }
 }

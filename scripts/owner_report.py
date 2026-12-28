@@ -114,11 +114,25 @@ def section(title, inner):
     return f'<tr><td style="padding:18px 28px 0;font-family:Arial,sans-serif"><div style="font-size:16px;font-weight:bold;color:#a8391a;margin-bottom:6px">{E(title)}</div>{inner}</td></tr>'
 
 
+def venue_health(health, today=None):
+    """List only venues that have been failing for days; short blips clear by themselves."""
+    today = today or dt.date.today()
+    since = health.get("since") or {}
+    long, short = [], []
+    for n in health.get("broken") or []:
+        days = (today - dt.date.fromisoformat(since[n])).days if n in since else 0
+        (long if days >= 3 else short).append((f"{days} days", n))
+    p = '<p style="margin:4px 0;color:#6a5f54">%s</p>'
+    out = table(sorted(long, key=lambda r: -int(r[0].split()[0]))) if long else p % "None. No venue has been failing for more than a couple of days."
+    if short:
+        out += p % f"{len(short)} more could not be read on the last check. Their listings are kept and they are tried again every few hours, so there is nothing to do."
+    return out
+
+
 def build():
     stats, health = site_stats()
     parts = [section("The site", table([(v, k) for k, v in stats.items()]))]
-    broken = health.get("broken") or []
-    parts.append(section("Venues needing attention", table([("", b) for b in broken]) if broken else '<p style="margin:4px 0;color:#1f1a16">All venue readers are working.</p>'))
+    parts.append(section("Venues needing attention", venue_health(health)))
     v = visitors()
     parts.append(section("Visitors (Cloudflare)", table([(f"{a:,} visits", f"{lbl} ({b:,} page views)") for lbl, (a, b) in v.items()]) if v else '<p style="margin:4px 0;color:#6a5f54">Unavailable. The Cloudflare token probably needs "Account Analytics: Read" permission.</p>'))
     g = gsc()

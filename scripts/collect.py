@@ -695,6 +695,58 @@ def read_generic(prefix, theatre, base, match=None):
     return merge_runs([r for r in out if r])
 
 
+NEWCASTLE_CLASSES = re.compile(r"^TRY (Stage|Musical)|^Adult (Acting|Ensemble)|Youth Theatre|^Theatre Tours", re.I)
+
+
+def read_newcastle(slug="theatre-royal-newcastle-newcastle-upon-tyne", pages=5):
+    """Theatre Royal Newcastle spreads its shows over several pages.
+
+    Returns nothing unless every page was read, so one refused page cannot drop half the season.
+    """
+    out, total = {}, None
+    for n in range(1, pages + 1):
+        s = soup(f"{slug}-{n}.html")
+        if total is not None and n > total:
+            break
+        if s is None:
+            return []
+        for t in s.find_all(["nav", "header", "footer", "script", "style"]):
+            if t.name != "nav" or not re.search(r"\bpage \d+ of \d+", text(t), re.I):
+                t.decompose()
+        if total is None:
+            m = re.search(r"\bpage \d+ of (\d+)", text(s), re.I)
+            nums = [int(text(a)) for a in s.select("a.page-numbers") if text(a).isdigit()]
+            total = min(pages, int(m.group(1)) if m else max(nums, default=1))
+        hits = 0
+        for h in s.find_all(["h2", "h3", "h4"]):
+            card = h
+            for _ in range(5):
+                card = card.parent
+                if card is None or card.name in ("body", "main", "html"):
+                    card = None
+                    break
+                if card.find("a", href=re.compile(r"/whats-on/.")) and DATE_RX.search(_jt(card)):
+                    break
+            else:
+                card = None
+            if card is None or len(_jt(card)) > 700:
+                continue
+            slugs = {m.group(1) for a in card.find_all("a", href=True)
+                     for m in [re.search(r"/whats-on/(?:\?show=)?([a-z0-9-]+)/?(?:#.*)?$", a["href"])] if m}
+            if len(slugs) != 1:  # not a single show's card
+                continue
+            hits += 1
+            sl, title = slugs.pop(), text(h)
+            if sl not in out and not NEWCASTLE_CLASSES.search(title):
+                out[sl] = row(title, "Theatre Royal Newcastle", parse_dates(DATE_RX.search(_jt(card)).group(0)),
+                              f"https://www.theatreroyal.co.uk/whats-on/{sl}/")
+        if not hits:
+            return []
+    return list(out.values())
+
+
+READERS["Theatre Royal Newcastle"] = read_newcastle
+
 GENERIC_SKIP = re.compile(r"private (christmas )?part(y|ies)|workshop|backstage tour|building tour|heritage tour|\btours?\b|voucher|gift card|membership|\bhire\b|youth|\bclass(es)?\b|storytelling session|sensory stories|stay and play|rehearsal|private (hire|event)|open day|donat", re.I)
 
 
@@ -842,8 +894,14 @@ def main():
     had = {r["theatre"] for r in old_live}
     broken = sorted(n for n in stale if n in had)
     never = sorted(n for n in stale if n not in had)
+    # Remember when each venue started failing: most refusals clear by themselves within a day or two
+    try:
+        since0 = json.loads((ROOT / "health.json").read_text(encoding="utf-8")).get("since", {})
+    except (OSError, ValueError):
+        since0 = {}
+    since = {n: since0.get(n, TODAY.isoformat()) for n in broken}
     health = {"readers": len(READERS), "shows_before": len(old_live), "shows_now": len(merged),
-              "broken": broken, "never_worked": never}
+              "broken": broken, "since": since, "never_worked": never}
     (ROOT / "health.json").write_text(json.dumps(health, indent=1, ensure_ascii=False), encoding="utf-8")
     summ = os.environ.get("GITHUB_STEP_SUMMARY")
     if summ:

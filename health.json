@@ -1,32 +1,16 @@
 {
  "readers": 173,
- "shows_before": 7552,
- "shows_now": 7553,
+ "shows_before": 7529,
+ "shows_now": 7535,
  "broken": [
   "Derby Arena",
-  "Exeter Northcott Theatre",
-  "Ipswich Regent Theatre",
-  "Lancaster Grand Theatre",
-  "Middlesbrough Town Hall",
-  "Millennium Forum",
-  "Sheffield City Hall",
-  "The Old Rep Theatre",
-  "Theatre Royal Newcastle",
-  "Utilita Arena Sheffield",
-  "Vaillant Live"
+  "ExCeL London",
+  "Theatre Royal Newcastle"
  ],
  "since": {
   "Derby Arena": "2026-12-19",
-  "Exeter Northcott Theatre": "2026-12-27",
-  "Ipswich Regent Theatre": "2026-12-27",
-  "Lancaster Grand Theatre": "2026-12-27",
-  "Middlesbrough Town Hall": "2026-12-27",
-  "Millennium Forum": "2026-12-28",
-  "Sheffield City Hall": "2026-12-28",
-  "The Old Rep Theatre": "2026-12-27",
-  "Theatre Royal Newcastle": "2026-12-26",
-  "Utilita Arena Sheffield": "2026-12-28",
-  "Vaillant Live": "2026-12-28"
+  "ExCeL London": "2026-12-29",
+  "Theatre Royal Newcastle": "2026-12-26"
  },
  "never_worked": [
   "Big Top Arena",
@@ -35,7 +19,7 @@
  ],
  "ticketmaster": {
   "venues_found": 662,
-  "shows_matched": 3221,
+  "shows_matched": 3219,
   "errors": 0
  }
 }

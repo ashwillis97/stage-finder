@@ -1,39 +1,44 @@
 {
  "readers": 173,
- "shows_before": 7560,
- "shows_now": 7551,
+ "shows_before": 7536,
+ "shows_now": 7433,
  "broken": [
-  "Cambridge Corn Exchange",
   "Dundee Rep Theatre",
   "ExCeL London",
   "Hackney Empire",
+  "Harold Pinter Theatre",
   "Lyceum Theatre Sheffield",
+  "New Wimbledon Theatre",
   "Symphony Hall",
   "The Anvil",
   "The Octagon Theatre",
   "Theatr Clwyd",
-  "Theatre Royal"
+  "Theatre Royal",
+  "Theatre Royal Newcastle"
  ],
  "since": {
-  "Cambridge Corn Exchange": "2026-12-31",
   "Dundee Rep Theatre": "2026-12-30",
   "ExCeL London": "2026-12-29",
   "Hackney Empire": "2026-12-30",
+  "Harold Pinter Theatre": "2027-01-01",
   "Lyceum Theatre Sheffield": "2026-12-30",
+  "New Wimbledon Theatre": "2027-01-01",
   "Symphony Hall": "2026-12-30",
   "The Anvil": "2026-12-30",
   "The Octagon Theatre": "2026-12-30",
   "Theatr Clwyd": "2026-12-30",
-  "Theatre Royal": "2026-12-30"
+  "Theatre Royal": "2026-12-30",
+  "Theatre Royal Newcastle": "2027-01-01"
  },
  "never_worked": [
   "Big Top Arena",
+  "Cambridge Corn Exchange",
   "Leicester O2 Academy",
   "Trafalgar Theatre"
  ],
  "ticketmaster": {
-  "venues_found": 667,
-  "shows_matched": 3221,
+  "venues_found": 668,
+  "shows_matched": 3190,
   "errors": 0
  }
 }

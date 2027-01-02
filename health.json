@@ -1,30 +1,48 @@
 {
  "readers": 173,
- "shows_before": 7447,
- "shows_now": 7445,
+ "shows_before": 7438,
+ "shows_now": 7437,
  "broken": [
+  "Derby Arena",
   "Dundee Rep Theatre",
-  "ExCeL London",
+  "Exeter Northcott Theatre",
   "Hackney Empire",
+  "Ipswich Regent Theatre",
+  "Lancaster Grand Theatre",
   "Lyceum Theatre Sheffield",
+  "Middlesbrough Town Hall",
+  "Millennium Forum",
+  "Sheffield City Hall",
   "Symphony Hall",
   "The Anvil",
   "The Octagon Theatre",
+  "The Old Rep Theatre",
   "Theatr Clwyd",
   "Theatre Royal",
-  "Theatre Royal Newcastle"
+  "Theatre Royal Newcastle",
+  "Utilita Arena Sheffield",
+  "Vaillant Live"
  ],
  "since": {
+  "Derby Arena": "2027-01-02",
   "Dundee Rep Theatre": "2026-12-30",
-  "ExCeL London": "2026-12-29",
+  "Exeter Northcott Theatre": "2027-01-02",
   "Hackney Empire": "2026-12-30",
+  "Ipswich Regent Theatre": "2027-01-02",
+  "Lancaster Grand Theatre": "2027-01-02",
   "Lyceum Theatre Sheffield": "2026-12-30",
+  "Middlesbrough Town Hall": "2027-01-02",
+  "Millennium Forum": "2027-01-02",
+  "Sheffield City Hall": "2027-01-02",
   "Symphony Hall": "2026-12-30",
   "The Anvil": "2026-12-30",
   "The Octagon Theatre": "2026-12-30",
+  "The Old Rep Theatre": "2027-01-02",
   "Theatr Clwyd": "2026-12-30",
   "Theatre Royal": "2026-12-30",
-  "Theatre Royal Newcastle": "2027-01-01"
+  "Theatre Royal Newcastle": "2027-01-01",
+  "Utilita Arena Sheffield": "2027-01-02",
+  "Vaillant Live": "2027-01-02"
  },
  "never_worked": [
   "Big Top Arena",
@@ -34,7 +52,7 @@
  ],
  "ticketmaster": {
   "venues_found": 670,
-  "shows_matched": 3198,
+  "shows_matched": 3199,
   "errors": 0
  }
 }
